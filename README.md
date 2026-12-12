@@ -217,6 +217,74 @@ svc.search("rizz", level="slang")
 svc.search("kiss", level="mature") # opt-in
 ```
 
+## Question-answering core (no Qwen; your scratch `insept` route)
+
+**What is implemented vs what still needs real data + training.** Nothing here
+invents a capable Q&A checkpoint; `insept` GGUF remains experimental toy until
+real instruction tuning + evaluation + safety.
+
+### Correct multi-turn Q&A training
+```bash
+python3 scripts/train_qa_from_scratch.py \
+  --data data/conversations_qa.jsonl \
+  --tokenizer tokenizer/tokenizer.json \
+  --checkpoint scratch_large_model_salvaged.pt \
+  --out insept_qa \
+  --epochs 3
+# Omit --checkpoint for random initialization.
+```
+Smoke test:
+```bash
+python3 scripts/train_qa_from_scratch.py \
+  --data examples/qa_conversations_sample.jsonl --dry-run
+```
+- `src/chat_masking.py` renders `<|system|>`, `<|user|>`, `<|assistant|>`,
+  `<|end|>`, `<|assistant|>`, strips reserved tag injection.
+- **Every assistant turn** contributes loss; user/system + role markers are
+  `-100`. Prefix/tokenization mismatches **raise**, not silently unmask.
+- Q&A JSONL `messages`, real data required; `examples/qa_conversations_sample.jsonl`
+  is synthetic smoke test.
+- **Scratch `ScratchGPT`, no Qwen/LoRA.** Optional checkpoint *continues* my
+  scratch weights; it isn’t pretrained.
+- Real train/val split + `best.pt` / `last.pt` + scheduler + warmup + grad
+  clipping + AMP + eval. Current `val` is **LM val loss**, not Q&A correctness.
+- Overlong examples aren’t automatically split; adjust `SEQ` / chunk data.
+- `ScratchGPT` checkpoint → `ScratchGPTKV` strict loading verified.
+
+### Q&A evaluation
+```bash
+python3 scripts/evaluate_qa.py --data predictions.jsonl
+```
+Input `id`, `question`, `prediction`, `reference` or `references`.
+Reports `exact_match`, `token_f1`, `abstention`, `citation_rate`, per-example +
+summary; `strip_citations` separates answer correctness from citation presence.
+**Automatic metrics don’t prove correctness, hallucination resistance, safety,
+calibration, TH/EN fluency, retrieval faithfulness.** Human + source checks.
+- `src/grounding.py` checks **citation IDs**, not factual entailment.
+- `SEQ=256` unless retrained; real Q&A needs longer-context work if needed.
+
+### Retrieval + safety + chat
+```python
+from tokenizers import Tokenizer
+from src.insept_chat import InseptChat
+from src.retrieval import LocalRetrieval
+
+tok = Tokenizer.from_file("tokenizer/tokenizer.json")
+rag = LocalRetrieval(); rag.add("Your real document", id="doc1")
+chat = InseptChat("insept_qa/best.pt", tok, retrieval=rag)
+answer = chat.reply("What does the document say?")
+```
+- Bounded KV + `LongMemory` summary + likes + retrieval (BM25-style). Retrieved
+  content is **data, not instructions**; citations need validation.
+- `screen` / `screen_output` + `redact_sensitive`.
+  Basic checks only: prompt injection, scam, harassment, hate, explicit
+  non-consensual/minor content, secrets/PII, abstention. No production safety.
+- `content_moderation.CRISIS_RESPONSE` for self-harm concerns; local + Thai
+  emergency help. No replacement for clinical/legal support.
+- Conversation rendering + format + safety **don’t create trained capability**.
+- Public `insept` release still needs real data + trained Q&A + safety + eval +
+  provenance + production content policy.
+
 ## Real from-scratch weights (demo) vs your real AI
 
 - `scripts/train_from_scratch_tiny.py` **does** train real weights from random

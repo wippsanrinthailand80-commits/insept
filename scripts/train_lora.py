@@ -50,29 +50,35 @@ def render_text(messages: list[dict[str, str]], tok, add_generation_prompt: bool
 
 
 def encode_messages(messages: list[dict[str, str]], tok, max_len: int) -> dict[str, list[int]]:
-    """Return input_ids + assistant-only labels for single-turn / multi-turn chats."""
-    # Multi-turn: mask everything except tokens produced after the last user msg
-    # by rendering `prefix + generation_prompt` vs `full`; Qwen templates preserve prefix.
-    if messages and messages[-1].get("role") == "assistant":
-        prefix_msgs = messages[:-1]
-        prefix = render_text(prefix_msgs, tok, add_generation_prompt=True)
-        full = render_text(messages, tok, add_generation_prompt=False)
-    else:
-        prefix = ""
-        full = render_text(messages, tok, add_generation_prompt=False)
+    """Return input_ids + assistant-only labels; train EVERY assistant turn.
 
+    Multi-turn masking finds each assistant response separately. Prefix or
+    tokenization-boundary mismatches raise instead of silently unmasking user
+    or system tokens.
+    """
+    full = render_text(messages, tok, add_generation_prompt=False)
     full_ids = tok(full, add_special_tokens=False)["input_ids"]
-    if prefix:
+    labels = [-100] * len(full_ids)
+
+    for i, m in enumerate(messages):
+        if m.get("role") != "assistant":
+            continue
+        prefix = render_text(messages[:i], tok, add_generation_prompt=True)
+        end = render_text(messages[: i + 1], tok, add_generation_prompt=False)
         prefix_ids = tok(prefix, add_special_tokens=False)["input_ids"]
-        if full_ids[: len(prefix_ids)] == prefix_ids:
-            labels = [-100] * len(prefix_ids) + full_ids[len(prefix_ids):]
-        else:
-            labels = list(full_ids)  # template prefix wasn't stable; don't mask wrongly
-    else:
-        labels = list(full_ids)
+        end_ids = tok(end, add_special_tokens=False)["input_ids"]
+
+        if end_ids[: len(prefix_ids)] != prefix_ids:
+            raise ValueError(f"assistant {i}: rendered prefix is not tokenization-stable")
+        if full_ids[: len(end_ids)] != end_ids:
+            raise ValueError(f"assistant {i}: full conversation does not match rendered prefix")
+        start = len(prefix_ids); stop = len(end_ids)
+        labels[start:stop] = full_ids[start:stop]
 
     input_ids = full_ids[:max_len]
     labels = labels[:max_len]
+    if not any(x != -100 for x in labels):
+        raise ValueError("No assistant-only tokens after truncation/rendering")
     return {"input_ids": input_ids, "labels": labels}
 
 

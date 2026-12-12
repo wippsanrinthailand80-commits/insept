@@ -1,0 +1,4 @@
+{"metadata_note":"SYNTHETIC SMOKE TEST ONLY - replace with real licensed Q&A","messages":[{"role":"system","content":"Answer accurately; say you don't know."},{"role":"user","content":"2 + 2 เท่ากับเท่าไร?"},{"role":"assistant","content":"2 + 2 = 4."}]}
+{"metadata_note":"SYNTHETIC SMOKE TEST ONLY","messages":[{"role":"user","content":"What does `**x**` mean in markdown?"},{"role":"assistant","content":"It renders **x** in bold."}]}
+{"metadata_note":"SYNTHETIC SMOKE TEST ONLY","messages":[{"role":"user","content":"อะไรคือสถานะ?"},{"role":"assistant","content":"[calm] สถานะคือสภาพปัจจุบันหรือสถานะของบางสิ่งในบริบทนั้น ๆ"},{"role":"user","content":"ต้องใช้ภาษาไทยไหม?"},{"role":"assistant","content":"ได้ ใช้ภาษาไทยหรืออังกฤษตามบริบทได้"}]}
+{"metadata_note":"SYNTHETIC SMOKE TEST ONLY","messages":[{"role":"user","content":"What if you are not sure?"},{"role":"assistant","content":"I don't know / can't verify; I won't invent a source."}]}
