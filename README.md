@@ -285,6 +285,34 @@ answer = chat.reply("What does the document say?")
 - Public `insept` release still needs real data + trained Q&A + safety + eval +
   provenance + production content policy.
 
+### Combining my two scratch checkpoints without merging weights
+```text
+insept original: vocab 65,636 + dim 768 + layers 12 + seq 256 + params 186,069,504
+insept Q&A   : vocab 65,636 + dim 512 + layers 8  + seq 512 + params 92,693,504
+```
+**Can’t `average` / concatenate-merge `.pt` weights.** Only **shared tokenizer +
+full output vocabulary + output logits** match. Original `FP16` / Q4 GGUF +
+Q&A raw checkpoint aren’t same architecture.
+
+`src/dual_model.py` implements **inference-level combining**, no weight merge:
+- `checkpoint_compatible(...)`
+- `combine_logits(... mode="ensemble")` weighted logit average
+- `combine_logits(... mode="vocab_split")` first vocab shard from A + second
+  vocab shard from B; optional `vocab_split` boundary
+- `DualScratchKV(... mode="ensemble" | "vocab_split" | "router")`
+  - `router_choice="a"/"b"`, choose original vs Q&A per query
+  - `router_choice='b'` uses Q&A model + its full output vocabulary for query
+- `generate_text(... tokenizer ...)`, `generate_ids(...)`
+- `generate_text`, `render_chat`, source formatting
+
+`DualScratchKV` uses **separate KV caches + separate positions + separate
+contexts**; does not combine KV values or embeddings. Real original + Q&A test:
+`same_vocab_size=true`, `shared_state_merge_possible=false`; output generated
+but remains toy/gibberish. `vocab_split` partitions output logits, **not**
+vocabulary knowledge; output quality not proven. **MoE** would need new router +
+expert wrapping + matching dimensions + training; plain logit ensemble isn’t
+“one model represents entire vocabulary.”
+
 ## Real from-scratch weights (demo) vs your real AI
 
 - `scripts/train_from_scratch_tiny.py` **does** train real weights from random
