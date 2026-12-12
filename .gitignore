@@ -20,6 +20,9 @@ __pycache__/
 /data/found_english.txt
 /data/baseline_qwen_tokenizer.json
 
+# Real downloaded Q&A derivative; verify attribution/share-alike + content filtering before publishing.
+/data/conversations_qa.jsonl
+
 # Combined synthetic generated corpora can be rebuilt; add if desired.
 # data/seed_corpus.txt
 # data/enriched_corpus.txt
