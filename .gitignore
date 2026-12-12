@@ -26,3 +26,7 @@ __pycache__/
 # Combined synthetic generated corpora can be rebuilt; add if desired.
 # data/seed_corpus.txt
 # data/enriched_corpus.txt
+
+# Local quantized GGUFs; published to HF instead of Git (large binaries).
+/release_quants/
+/release_extra/
