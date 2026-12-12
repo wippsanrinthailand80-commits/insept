@@ -1,6 +1,6 @@
 # Publishing checklist — `insept`
 
-Repos currently created **private**. Publishing means choosing which files + claims are safe to expose.
+**Current:** HF model is **public experimental-toy**; GitHub source repo remains **private**. Public scope is not “production ready”; license/provenance + safety checklist below is not cleared. Publishing means choosing which files + claims are safe to expose.
 
 ## Current verified
 - Source repo: `https://github.com/wippsanrinthailand80-commits/insept`
