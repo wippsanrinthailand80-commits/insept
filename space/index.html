@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>insept V4 — TH/EN roleplay & QA</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 28px 20px 18px; background: linear-gradient(135deg,#6d5bd0,#3ba7a0); color:#fff; }
+  header h1 { margin:0 0 6px; font-size: 26px; }
+  header p { margin:0; opacity:.9; }
+  main { max-width: 900px; margin: 0 auto; padding: 20px; }
+  .card { border: 1px solid rgba(128,128,128,.3); border-radius: 12px; padding: 16px 18px; margin-bottom: 20px; }
+  h2 { font-size: 16px; margin: 0 0 12px; }
+  pre { overflow:auto; padding: 12px; border-radius: 8px; background: rgba(128,128,128,.12); font-size: 13px; }
+  .bubble { padding: 12px 14px; border-radius: 14px; margin: 8px 0; white-space: pre-wrap; }
+  .user { background: rgba(109,91,208,.16); }
+  .assistant { background: rgba(59,167,160,.16); }
+  .emotion { display:inline-block; padding:2px 8px; border-radius:8px; background:rgba(128,128,128,.2); font-size:12px; }
+  img { max-width: 220px; border-radius: 10px; display:block; margin-top: 8px; }
+  button { padding: 8px 14px; border-radius: 8px; border: 0; cursor: pointer; font-size: 14px; }
+  .primary { background:#6d5bd0; color:#fff; }
+  footer { padding: 16px 20px; opacity:.7; font-size: 13px; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>insept <span style="opacity:.8;font-weight:400">V4</span></h1>
+  <p>Thai + English roleplay & QA · open format, open weights</p>
+</header>
+<main>
+  <section class="card">
+    <h2>Format</h2>
+    <pre>[emotion] *action* **markdown** emoji + images
+
+<|system|>…<|end|><|user|>…<|end|><|assistant|>…<|end|></pre>
+    <p>The same file works for LoRA, QLoRA, fine-tuning and pre-tuning.</p>
+  </section>
+
+  <section class="card">
+    <h2>Preview</h2>
+    <div class="bubble user">สวัสดีครับ วันนี้เป็นอย่างไรบ้าง</div>
+    <div class="bubble assistant"><b>Aria:</b> *ยิ้มกว้าง* <b>สวัสดี!</b> ยินดีที่ได้เจอนะ 😊
+![สวนในยามเช้า](https://placehold.co/220x140?text=garden.png)</div>
+    <div class="bubble user">Do you like me?</div>
+    <div class="bubble assistant"><b>Mira:</b> *เขิน* <b>อืม…</b> ชอบอยู่นะ 🥺</div>
+  </section>
+
+  <section class="card">
+    <h2>Custom prompts</h2>
+    <label>template</label>
+    <select id="tpl">
+      <option>qa</option><option>roleplay_warm</option><option>roleplay_teen</option>
+      <option>dialect_isan</option><option>translator</option><option>poet</option>
+      <option>qramola_explain</option><option>summarizer</option>
+    </select>
+    <label>input</label>
+    <input id="txt" style="width:100%;padding:8px;border-radius:8px" value="สวัสดี">
+    <button class="primary" onclick="go()">Render</button>
+    <pre id="out"></pre>
+  </section>
+</main>
+<footer>insept V4 · open-weight demo · Gradio app for live chat is at space/app.py in the repo</footer>
+<script>
+const TPL = {
+  qa: "คุณคือผู้ช่วย QA ภาษาไทย+อังกฤษ ตอบตรงคำถาม สั้น ๆ ชัดเจน ถ้าไม่มีข้อมูลให้ตอบว่าไม่ทราบ",
+  roleplay_warm: "คุณเป็นพาร์ตเนอร์ที่อบอุ่น ใช้ [emotion] *action* **markdown** emoji ตอบสั้น อบอุ่น ไม่เป็นทางการ",
+  roleplay_teen: "คุณเป็นเพื่อนสนทนาสาววัยรุ่น ใช้คำแสลงภาษาไทย เบา ๆ ใช้ [emotion] emoji ตอบสั้น ๆ",
+  dialect_isan: "คุณเป็นคนอีสาน ตอบด้วยสำเนียงอีสานเบา ๆ และคำแสลงถิ่น ๆ ใช้ [emotion] emoji",
+  translator: "แปลข้อความต่อไปนี้เป็น{{lang}} เท่านั้น ไม่ต้องอธิบาย",
+  poet: "เขียนบทกวีสั้น 4 บรรทัด จากหัวข้อที่ผู้ใช้ให้",
+  qramola_explain: "อธิบายความหมายของบริบท QRaMola ต่อไปนี้เป็นภาษาเข้าใจง่าย",
+  summarizer: "สรุปบทสนทนาเป็นข้อความสั้น ๆ"
+};
+function go(){
+  const s = TPL[document.getElementById('tpl').value] || "";
+  const t = document.getElementById('txt').value;
+  document.getElementById('out').textContent =
+    '<|system|>' + s + '<|end|><|user|>' + t + '<|end|><|assistant|>';
+}
+</script>
+</body>
+</html>
