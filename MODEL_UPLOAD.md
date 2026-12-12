@@ -5,6 +5,7 @@
 
 ## Single-file artifacts
 ```text
+insept_FP16.gguf     376,921,248 bytes   FP16/F32 mixed GGUF, no quantization   (root project; HF upload)
 release/insept_Q4_K_M.gguf   129,286,016 bytes   preferred quality/size balance
 release/insept_Q2_K.gguf      96,929,088 bytes   smallest tested single GGUF
 ```
@@ -12,6 +13,7 @@ GGUF `general.name=insept`, architecture `gpt2`, **149 tensors**, context `256`,
 
 SHA256:
 ```text
+FP16    da68bf9c77c9d19f00a3c6d328b4888ca8b0b3e51276c562b46b945c7185edc1
 Q4_K_M  454439acda1c0a1476425ee78fb333312c7682e3c0f99ae0c7bb7aa8946274cb
 Q2_K    5436fc2c938307d9fc2aa40bb850f4cba92520c80e686287b692b624062f7c68
 ```
