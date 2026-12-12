@@ -62,7 +62,11 @@ def main():
         for text in extra:
             if len(ids)>=args.max_tokens:break
             add(text)
-    if len(ids)<args.seq+1:raise SystemExit("Not enough training tokens"); data=torch.tensor(ids[:args.max_tokens],dtype=torch.long); print("training tokens",len(data),flush=True); print("stream contains Q&A + synthetic + QRaMola + vocab etc where supplied; real provenance/eval separate.",flush=True)
+    if len(ids)<args.seq+1:
+        raise SystemExit("Not enough training tokens")
+    data=torch.tensor(ids[:args.max_tokens],dtype=torch.long)
+    print("training tokens",len(data),flush=True)
+    print("stream contains Q&A + synthetic + QRaMola + vocab etc where supplied; real provenance/eval separate.",flush=True)
     device="cuda" if torch.cuda.is_available() else "cpu"; print("device",device,flush=True); model=ScratchMoEGPT(cfg).to(device); opt=torch.optim.AdamW(model.parameters(),lr=args.lr,weight_decay=.01); scaler=torch.amp.GradScaler("cuda",enabled=device=="cuda"); model.train();t0=time.time();history=[]
     for step in range(1,args.steps+1):
         starts=torch.randint(0,len(data)-cfg.seq-1,(args.batch_size,)); x=torch.stack([data[i:i+cfg.seq] for i in starts]).to(device); y=torch.stack([data[i+1:i+cfg.seq+1] for i in starts]).to(device); lr=lr_at(step,args.steps,args.warmup_steps,args.lr); 
