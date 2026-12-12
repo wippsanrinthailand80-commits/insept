@@ -1,0 +1,39 @@
+{
+  "architecture": "ScratchGPT",
+  "version": "4.0",
+  "name": "insept-v4",
+  "vocab_size": 65636,
+  "dim": 768,
+  "layers": 12,
+  "heads": 12,
+  "seq": 2048,
+  "head_dim": 64,
+  "position_encoding": "learned absolute",
+  "output_head": "untied",
+  "activation": "gelu",
+  "norm": "LayerNorm (pre-norm)",
+  "training": {
+    "corpus": [
+      "data/thai_qa_full.jsonl",
+      "data/roleplay_full.jsonl",
+      "data/conversations.jsonl"
+    ],
+    "rows": 12047,
+    "objective": "next-token prediction with assistant-span supervision",
+    "optimizer": "AdamW(0.9,0.95)",
+    "schedule": "cosine + warmup + gradient clipping + gradient checkpointing",
+    "mixed_precision": "fp16 autocast"
+  },
+  "context_difference_from_v3": {
+    "v3_seq": 512,
+    "v4_seq": 2048,
+    "reason": "Longer context for multi-turn QA and roleplay; users can override with --seq"
+  },
+  "prompts": {
+    "template_file": "data/prompts/prompts.json",
+    "custom": true,
+    "note": "Users may add templates in data/prompts/prompts.json without retraining"
+  },
+  "open_for": ["lora", "qlora", "fine-tuning", "pre-training"],
+  "license": "MIT"
+}
