@@ -1,0 +1,4141 @@
+{
+  "ครับ": [
+    {
+      "form": "คับ",
+      "note": "informal polite particle",
+      "level": "slang"
+    },
+    {
+      "form": "ครับ",
+      "note": "Man; sentence-final politeness; questions, answers, statements, commands; shortened คับ or dropped intimately; not used by women.",
+      "level": "slang"
+    }
+  ],
+  "ค่ะ": [
+    {
+      "form": "ค่า",
+      "note": "informal polite particle (female)",
+      "level": "slang"
+    },
+    {
+      "form": "ค่ะ",
+      "note": "Woman; sentence-final politeness for answers/statements; questions/address use คะ; shortened ค่า or dropped intimately.",
+      "level": "slang"
+    }
+  ],
+  "ไหม": [
+    {
+      "form": "มั้ย",
+      "note": "casual question particle",
+      "level": "slang"
+    },
+    {
+      "form": "ไม๊",
+      "note": "very casual question particle",
+      "level": "slang"
+    }
+  ],
+  "อะไร": [
+    {
+      "form": "อ่ะไร",
+      "note": "casual 'what'",
+      "level": "slang"
+    }
+  ],
+  "ฉัน": [
+    {
+      "form": "ฉั้น",
+      "note": "casual first person",
+      "level": "slang"
+    },
+    {
+      "form": "กู",
+      "note": "rough/close-friends first person",
+      "level": "mature"
+    },
+    {
+      "form": "ฉัน",
+      "note": "Woman or shared; first-person pronoun I; common informal; contrast ผม/ดิฉัน.",
+      "level": "slang"
+    }
+  ],
+  "เธอ": [
+    {
+      "form": "นาย",
+      "note": "casual second person",
+      "level": "slang"
+    },
+    {
+      "form": "มึง",
+      "note": "rough/close-friends second person",
+      "level": "mature"
+    },
+    {
+      "form": "เธอ",
+      "note": "Either partner; informal 'you'; also pet name.",
+      "level": "slang"
+    }
+  ],
+  "ชอบ": [
+    {
+      "form": "ชอบมาก",
+      "note": "really like",
+      "level": "slang"
+    },
+    {
+      "form": "ชอบเลย",
+      "note": "like a lot",
+      "level": "slang"
+    }
+  ],
+  "เทพ": [
+    {
+      "form": "เทพมาก",
+      "note": "awesome / god-tier",
+      "level": "slang"
+    },
+    {
+      "form": "เทพ",
+      "note": "amazing / god-tier",
+      "level": "slang"
+    }
+  ],
+  "เจ๋ง": [
+    {
+      "form": "เจ๋งมาก",
+      "note": "cool / awesome",
+      "level": "slang"
+    },
+    {
+      "form": "เจ๋ง",
+      "note": "cool / awesome",
+      "level": "slang"
+    }
+  ],
+  "เริ่ด": [
+    {
+      "form": "เริ่ดมาก",
+      "note": "impressive / lit",
+      "level": "slang"
+    },
+    {
+      "form": "เริ่ด",
+      "note": "lit / impressive; colloquial praise",
+      "level": "slang"
+    }
+  ],
+  "ปัง": [
+    {
+      "form": "ปังมาก",
+      "note": "going great / successful",
+      "level": "slang"
+    },
+    {
+      "form": "ปัง",
+      "note": "going great / successful",
+      "level": "slang"
+    }
+  ],
+  "เฟล": [
+    {
+      "form": "เฟลมาก",
+      "note": "to fail / flop",
+      "level": "slang"
+    },
+    {
+      "form": "เฟล",
+      "note": "fail / flop; didn't work out",
+      "level": "slang"
+    }
+  ],
+  "จัง": [
+    {
+      "form": "จังเลย",
+      "note": "intensifier: really",
+      "level": "slang"
+    }
+  ],
+  "ฮะ": [
+    {
+      "form": "ฮะฮะ",
+      "note": "casual laughter/particle",
+      "level": "slang"
+    }
+  ],
+  "ครัช": [
+    {
+      "form": "ครัช",
+      "note": "crush (loanword)",
+      "level": "slang"
+    }
+  ],
+  "ตรู": [
+    {
+      "form": "ตรู",
+      "note": "rough first person",
+      "level": "mature"
+    },
+    {
+      "form": "ตรู",
+      "note": "rough first-person pronoun among close friends",
+      "level": "slang"
+    }
+  ],
+  "ควาย": [
+    {
+      "form": "ควาย",
+      "note": "insult (lit. buffalo)",
+      "level": "mature"
+    },
+    {
+      "form": "ควาย",
+      "note": "insult: stupid / foolish; lit. buffalo",
+      "level": "slang"
+    }
+  ],
+  "บ้า": [
+    {
+      "form": "บ้า",
+      "note": "crazy / wild",
+      "level": "mature"
+    }
+  ],
+  "เสือก": [
+    {
+      "form": "เสือก",
+      "note": "annoying / pushy",
+      "level": "mature"
+    },
+    {
+      "form": "เสือก",
+      "note": "pushy / annoyingly doing something",
+      "level": "slang"
+    }
+  ],
+  "เหี้ย": [
+    {
+      "form": "เหี้ย",
+      "note": "strong expletive",
+      "level": "mature"
+    },
+    {
+      "form": "เหี้ย",
+      "note": "strong expletive; roughly damn / shit",
+      "level": "slang"
+    }
+  ],
+  "จีบ": [
+    {
+      "form": "จีบ",
+      "note": "to flirt / court",
+      "level": "slang"
+    },
+    {
+      "form": "จีบ",
+      "note": "flirt / court",
+      "level": "slang"
+    }
+  ],
+  "คบ": [
+    {
+      "form": "คบ",
+      "note": "to date / be together",
+      "level": "slang"
+    }
+  ],
+  "แฟน": [
+    {
+      "form": "แฟน",
+      "note": "boyfriend/girlfriend/partner",
+      "level": "slang"
+    },
+    {
+      "form": "แฟน",
+      "note": "partner; boyfriend / girlfriend",
+      "level": "slang"
+    }
+  ],
+  "ตังค์": [
+    {
+      "form": "ตังค์",
+      "note": "money (casual)",
+      "level": "slang"
+    }
+  ],
+  "เซ็กซี่": [
+    {
+      "form": "เซ็กซี่",
+      "note": "sexy (loanword)",
+      "level": "mature"
+    },
+    {
+      "form": "เซ็กซี่",
+      "note": "sexy attractive; mild flirty, not explicit",
+      "level": "mature"
+    }
+  ],
+  "กอด": [
+    {
+      "form": "กอด",
+      "note": "hug (affectionate)",
+      "level": "mature"
+    },
+    {
+      "form": "กอด",
+      "note": "hug; affectionate or romantic",
+      "level": "mature"
+    }
+  ],
+  "จูบ": [
+    {
+      "form": "จูบ",
+      "note": "kiss (affectionate)",
+      "level": "mature"
+    },
+    {
+      "form": "จูบ",
+      "note": "kiss",
+      "level": "mature"
+    }
+  ],
+  "เร้าอารมณ์": [
+    {
+      "form": "เร้าอารมณ์",
+      "note": "arousing / suggestive",
+      "level": "mature"
+    }
+  ],
+  "คับ": [
+    {
+      "form": "คับ",
+      "note": "short casual form of ครับ",
+      "level": "slang"
+    }
+  ],
+  "ค่า": [
+    {
+      "form": "ค่า",
+      "note": "casual form of ค่ะ",
+      "level": "slang"
+    }
+  ],
+  "มั้ย": [
+    {
+      "form": "มั้ย",
+      "note": "casual question particle for ไหม",
+      "level": "slang"
+    }
+  ],
+  "เด๊ะ": [
+    {
+      "form": "เด๊ะ",
+      "note": "emphatic: definitely / for sure",
+      "level": "slang"
+    }
+  ],
+  "มึง": [
+    {
+      "form": "มึง",
+      "note": "rough second-person pronoun among close friends",
+      "level": "slang"
+    }
+  ],
+  "ง่าย ๆ": [
+    {
+      "form": "ง่าย ๆ",
+      "note": "easy / simple; informal repetition",
+      "level": "slang"
+    }
+  ],
+  "555": [
+    {
+      "form": "555",
+      "note": "laughter; Thai 5 sounds like ฮ่า; repetition intensifies",
+      "level": "slang"
+    }
+  ],
+  "โห": [
+    {
+      "form": "โห",
+      "note": "exclamation: wow / whoa",
+      "level": "slang"
+    }
+  ],
+  "โว้ย": [
+    {
+      "form": "โว้ย",
+      "note": "exclamation: ew / oh no / for heaven's sake",
+      "level": "slang"
+    }
+  ],
+  "เฮ้ย": [
+    {
+      "form": "เฮ้ย",
+      "note": "exclamation: hey / ouch / whoa",
+      "level": "slang"
+    }
+  ],
+  "โถ่": [
+    {
+      "form": "โถ่",
+      "note": "interjection: no way / nonsense; casual rejection",
+      "level": "slang"
+    }
+  ],
+  "โคตร": [
+    {
+      "form": "โคตร",
+      "note": "intensifier: extremely / super; informal",
+      "level": "slang"
+    }
+  ],
+  "ฟิน": [
+    {
+      "form": "ฟิน",
+      "note": "feeling great / enjoying",
+      "level": "slang"
+    }
+  ],
+  "ริบ": [
+    {
+      "form": "ริบ",
+      "note": "disastrous / ridiculous; badly messed up",
+      "level": "slang"
+    }
+  ],
+  "ป่วน": [
+    {
+      "form": "ป่วน",
+      "note": "chaotic / messed up; informal",
+      "level": "slang"
+    }
+  ],
+  "มโน": [
+    {
+      "form": "มโน",
+      "note": "overthinking / imagining things",
+      "level": "slang"
+    }
+  ],
+  "ติ่ง": [
+    {
+      "form": "ติ่ง",
+      "note": "huge fan / obsessed; informal",
+      "level": "slang"
+    }
+  ],
+  "แซ่บ": [
+    {
+      "form": "แซ่บ",
+      "note": "attractive / sexy in a light flirty sense",
+      "level": "mature"
+    }
+  ],
+  "แอบชอบ": [
+    {
+      "form": "แอบชอบ",
+      "note": "secretly have a crush / secretly like someone",
+      "level": "mature"
+    }
+  ],
+  "เดต": [
+    {
+      "form": "เดต",
+      "note": "date; go on a date",
+      "level": "mature"
+    }
+  ],
+  "จ้า": [
+    {
+      "form": "จ้า",
+      "note": "casual particle; friendly",
+      "level": "slang"
+    }
+  ],
+  "น้า": [
+    {
+      "form": "น้า",
+      "note": "soft casual particle",
+      "level": "slang"
+    }
+  ],
+  "จ๊ะ": [
+    {
+      "form": "จ๊ะ",
+      "note": "informal particle; often female / friendly",
+      "level": "slang"
+    }
+  ],
+  "จ้ะ": [
+    {
+      "form": "จ้ะ",
+      "note": "informal particle; female / friendly",
+      "level": "slang"
+    }
+  ],
+  "หน่า": [
+    {
+      "form": "หน่า",
+      "note": "casual particle; friendly / soft",
+      "level": "slang"
+    }
+  ],
+  "ไง": [
+    {
+      "form": "ไง",
+      "note": "casual question: what / how",
+      "level": "slang"
+    }
+  ],
+  "หรอ": [
+    {
+      "form": "หรอ",
+      "note": "casual question particle; really? / or?",
+      "level": "slang"
+    }
+  ],
+  "วะ": [
+    {
+      "form": "วะ",
+      "note": "emphatic casual particle",
+      "level": "slang"
+    }
+  ],
+  "ว่ะ": [
+    {
+      "form": "ว่ะ",
+      "note": "rough question / emphatic particle",
+      "level": "slang"
+    }
+  ],
+  "แม่ง": [
+    {
+      "form": "แม่ง",
+      "note": "expletive; damn / bloody; informal rough",
+      "level": "slang"
+    }
+  ],
+  "ขี้โม้": [
+    {
+      "form": "ขี้โม้",
+      "note": "braggart / boaster; casual insult",
+      "level": "slang"
+    }
+  ],
+  "ขี้เกียจ": [
+    {
+      "form": "ขี้เกียจ",
+      "note": "lazy; can't be bothered",
+      "level": "slang"
+    }
+  ],
+  "ขี้เมา": [
+    {
+      "form": "ขี้เมา",
+      "note": "drunkard / heavy drinker; informal",
+      "level": "slang"
+    }
+  ],
+  "ขี้งอน": [
+    {
+      "form": "ขี้งอน",
+      "note": "easily sulks / holds a grudge",
+      "level": "slang"
+    }
+  ],
+  "ขี้บ่น": [
+    {
+      "form": "ขี้บ่น",
+      "note": "complainer / grumbler",
+      "level": "slang"
+    }
+  ],
+  "เฟี้ยว": [
+    {
+      "form": "เฟี้ยว",
+      "note": "clever / sly / capable; colloquial",
+      "level": "slang"
+    }
+  ],
+  "โดด": [
+    {
+      "form": "โดด",
+      "note": "skip; e.g. skip class or an event",
+      "level": "slang"
+    }
+  ],
+  "โดน": [
+    {
+      "form": "โดน",
+      "note": "affected / hit / tricked; informal",
+      "level": "slang"
+    }
+  ],
+  "โดนใจ": [
+    {
+      "form": "โดนใจ",
+      "note": "charming / attractive; wins someone's heart",
+      "level": "mature"
+    }
+  ],
+  "ดราม่า": [
+    {
+      "form": "ดราม่า",
+      "note": "drama; exaggerated conflict or fuss",
+      "level": "slang"
+    }
+  ],
+  "อิน": [
+    {
+      "form": "อิน",
+      "note": "into it / feeling; informal",
+      "level": "slang"
+    }
+  ],
+  "เกิน": [
+    {
+      "form": "เกิน",
+      "note": "exaggerated / too much; informal intensifier",
+      "level": "slang"
+    }
+  ],
+  "ฮิต": [
+    {
+      "form": "ฮิต",
+      "note": "trendy / popular; hit",
+      "level": "slang"
+    }
+  ],
+  "ไวรัล": [
+    {
+      "form": "ไวรัล",
+      "note": "viral; spreading quickly",
+      "level": "slang"
+    }
+  ],
+  "มีม": [
+    {
+      "form": "มีม",
+      "note": "meme",
+      "level": "slang"
+    }
+  ],
+  "สปอย": [
+    {
+      "form": "สปอย",
+      "note": "spoiler; reveals key details",
+      "level": "slang"
+    }
+  ],
+  "จึ้ง": [
+    {
+      "form": "จึ้ง",
+      "note": "strong praise; extremely impressive",
+      "level": "slang"
+    }
+  ],
+  "ชีเสิร์ฟ": [
+    {
+      "form": "ชีเสิร์ฟ",
+      "note": "teen praise; really good; perfectly served",
+      "level": "slang"
+    },
+    {
+      "form": "ซีเสิร์ฟ",
+      "note": "spelling variant of ชีเสิร์ฟ",
+      "level": "slang"
+    },
+    {
+      "form": "ชีเซิร์ฟ",
+      "note": "spelling variant of ชีเสิร์ฟ",
+      "level": "slang"
+    },
+    {
+      "form": "ซีเซิร์ฟ",
+      "note": "spelling variant of ชีเสิร์ฟ",
+      "level": "slang"
+    }
+  ],
+  "โฮ่งมาก": [
+    {
+      "form": "โฮ่งมาก",
+      "note": "really excellent; exceeds expectations",
+      "level": "slang"
+    }
+  ],
+  "ทำถึง": [
+    {
+      "form": "ทำถึง",
+      "note": "did it really well; went all in; exceeded expectations",
+      "level": "slang"
+    }
+  ],
+  "เฟียส": [
+    {
+      "form": "เฟียส",
+      "note": "attractive, confident, fierce; teen praise",
+      "level": "slang"
+    }
+  ],
+  "ยับแม่": [
+    {
+      "form": "ยับแม่",
+      "note": "intensely bad/disastrous; shockingly messed up; playful hyperbole",
+      "level": "slang"
+    }
+  ],
+  "เหยิน": [
+    {
+      "form": "เหยิน",
+      "note": "shy smiling; teeth showing; embarrassed happiness",
+      "level": "slang"
+    }
+  ],
+  "ฮ๊อป": [
+    {
+      "form": "ฮ๊อป",
+      "note": "shyly trying not to laugh; can't-hold-in-feeling expression",
+      "level": "slang"
+    },
+    {
+      "form": "ฮ๊อพ",
+      "note": "spelling variant of ฮ๊อป",
+      "level": "slang"
+    },
+    {
+      "form": "ฮ็อป",
+      "note": "spelling variant of ฮ๊อป",
+      "level": "slang"
+    }
+  ],
+  "มันจะไอ้นั่น": [
+    {
+      "form": "มันจะไอ้นั่น",
+      "note": "shy/overwhelmed exclamation; blurted out; context-dependent",
+      "level": "slang"
+    },
+    {
+      "form": "มันจะไอนั่น",
+      "note": "spelling variant of มันจะไอ้นั่น",
+      "level": "slang"
+    }
+  ],
+  "เม็ดเยอะ": [
+    {
+      "form": "เม็ดเยอะ",
+      "note": "has lots hidden up sleeve; holding back; lots of drama; teasing",
+      "level": "slang"
+    }
+  ],
+  "แก้วมังกร": [
+    {
+      "form": "แก้วมังกร",
+      "note": "stronger form of เม็ดเยอะ; packed full; hides lots",
+      "level": "slang"
+    }
+  ],
+  "สารตั้งต้น": [
+    {
+      "form": "สารตั้งต้น",
+      "note": "source; starter; person who started it; source of drama",
+      "level": "slang"
+    }
+  ],
+  "โช๊ะ": [
+    {
+      "form": "โช๊ะ",
+      "note": "wow; extremely good; perfectly done",
+      "level": "slang"
+    }
+  ],
+  "ชั้น G": [
+    {
+      "form": "ชั้น G",
+      "note": "lowest; poor; mild teasing; G = Ground",
+      "level": "slang"
+    }
+  ],
+  "ชั้น B2": [
+    {
+      "form": "ชั้น B2",
+      "note": "even lower than ชั้น G; playful insult; underground",
+      "level": "slang"
+    }
+  ],
+  "ช่วยซัพพอร์ตผู้หญิงคนนี้หน่อยได้มั้ยคะ": [
+    {
+      "form": "ช่วยซัพพอร์ตผู้หญิงคนนี้หน่อยได้มั้ยคะ",
+      "note": "asks for support/cheer; playful request for help",
+      "level": "slang"
+    }
+  ],
+  "เทสมาก": [
+    {
+      "form": "เทสมาก",
+      "note": "exactly right; perfect match; on-type; on-spec",
+      "level": "slang"
+    }
+  ],
+  "เยี่ยวมาก": [
+    {
+      "form": "เยี่ยวมาก",
+      "note": "extremely good; can't contain excitement; strong hype",
+      "level": "slang"
+    }
+  ],
+  "เม้าแฟ่ด": [
+    {
+      "form": "เม้าแฟ่ด",
+      "note": "ranting fast; mouthy; talkative teasing",
+      "level": "slang"
+    }
+  ],
+  "ทุกคนเงียบ": [
+    {
+      "form": "ทุกคนเงียบ",
+      "note": "stay silent; don't reveal target; caption used before a reveal",
+      "level": "slang"
+    }
+  ],
+  "คุมกำเนิด": [
+    {
+      "form": "คุมกำเนิด",
+      "note": "scene-stealing; taking credit; got in first; blocked from happening",
+      "level": "slang"
+    }
+  ],
+  "โคตรเฉลย": [
+    {
+      "form": "โคตรเฉลย",
+      "note": "obviously revealed; already spoiled; too clear",
+      "level": "slang"
+    }
+  ],
+  "มองให้ลึก": [
+    {
+      "form": "มองให้ลึก",
+      "note": "trying to find good in bad; stretching positive reading",
+      "level": "slang"
+    }
+  ],
+  "ขอคนเข้าใจ": [
+    {
+      "form": "ขอคนเข้าใจ",
+      "note": "seeking sympathy; asks for someone on your side; light complaint",
+      "level": "slang"
+    }
+  ],
+  "ขอคนไม่เล่น": [
+    {
+      "form": "ขอคนไม่เล่น",
+      "note": "asks for seriousness; playfully wants real results",
+      "level": "slang"
+    }
+  ],
+  "คุณน้า": [
+    {
+      "form": "คุณน้า",
+      "note": "sentence filler; adds flair/drama",
+      "level": "slang"
+    }
+  ],
+  "แม่": [
+    {
+      "form": "แม่",
+      "note": "revered excellence; top person; called when someone outdoes themselves",
+      "level": "slang"
+    }
+  ],
+  "ตัวแม่": [
+    {
+      "form": "ตัวแม่",
+      "note": "outstanding; model; main exemplar; top in field",
+      "level": "slang"
+    }
+  ],
+  "ตัวมัม": [
+    {
+      "form": "ตัวมัม",
+      "note": "even better than ตัวแม่; top-tier",
+      "level": "slang"
+    }
+  ],
+  "ตัวมารดา": [
+    {
+      "form": "ตัวมารดา",
+      "note": "playful higher form of ตัวแม่; extremely good",
+      "level": "slang"
+    }
+  ],
+  "ตัวตึง": [
+    {
+      "form": "ตัวตึง",
+      "note": "standout; toughest/strongest in group; main contender",
+      "level": "slang"
+    }
+  ],
+  "ยืนหนึ่ง": [
+    {
+      "form": "ยืนหนึ่ง",
+      "note": "number one; unmatched; best in group",
+      "level": "slang"
+    }
+  ],
+  "ขมวดปิ้ง": [
+    {
+      "form": "ขมวดปิ้ง",
+      "note": "very attractive; vivid; strikingly good-looking",
+      "level": "slang"
+    }
+  ],
+  "อย่างเอา": [
+    {
+      "form": "อย่างเอา",
+      "note": "very cool/impressive; remarkable",
+      "level": "slang"
+    }
+  ],
+  "อิมแพคมาก": [
+    {
+      "form": "อิมแพคมาก",
+      "note": "big impact; strongly wowed or shocked; emotional punch; memorable",
+      "level": "slang"
+    }
+  ],
+  "อิมแพค": [
+    {
+      "form": "อิมแพค",
+      "note": "panic/shock; emotional jolt; strong impact; context-dependent",
+      "level": "slang"
+    }
+  ],
+  "เบียว": [
+    {
+      "form": "เบียว",
+      "note": "daydreaming; silly overthinking; acting delusional in a playful way",
+      "level": "slang"
+    }
+  ],
+  "บิด": [
+    {
+      "form": "บิด",
+      "note": "playfully changing angle; embellishing; playing up/down; context-dependent",
+      "level": "slang"
+    }
+  ],
+  "เดลูลู": [
+    {
+      "form": "เดลูลู",
+      "note": "delusional fantasizing; unrealistic self-belief; playful misreading",
+      "level": "slang"
+    },
+    {
+      "form": "Delulu",
+      "note": "English spelling of เดลูลู",
+      "level": "slang"
+    }
+  ],
+  "เสิร์ฟ": [
+    {
+      "form": "เสิร์ฟ",
+      "note": "serve; show up perfectly; teen praise",
+      "level": "slang"
+    }
+  ],
+  "อ่อม": [
+    {
+      "form": "อ่อม",
+      "note": "not fun; not hitting; failed; lowered energy; mild negative",
+      "level": "slang"
+    }
+  ],
+  "อ่อมเด่น": [
+    {
+      "form": "อ่อมเด่น",
+      "note": "energy dropped; bored; bad vibes; standout bad mood",
+      "level": "slang"
+    }
+  ],
+  "แฟ่ด": [
+    {
+      "form": "แฟ่ด",
+      "note": "a lot; intense; full-on; e.g. เม้าท์แฟ่ด / เม้าแฟ่ด",
+      "level": "slang"
+    }
+  ],
+  "เล่นกับระบบ": [
+    {
+      "form": "เล่นกับระบบ",
+      "note": "test waters; challenge rules/situation; try something risky",
+      "level": "slang"
+    }
+  ],
+  "จัดระบบ": [
+    {
+      "form": "จัดระบบ",
+      "note": "reprimand; put in line; correct someone; mild teen phrase",
+      "level": "slang"
+    }
+  ],
+  "จัดไป": [
+    {
+      "form": "จัดไป",
+      "note": "go for it; do it; proceed; enthusiastic agreement",
+      "level": "slang"
+    }
+  ],
+  "สาดไปสมาชิก": [
+    {
+      "form": "สาดไปสมาชิก",
+      "note": "encourage full participation; go all in; mild teen hype",
+      "level": "slang"
+    }
+  ],
+  "มองโบ๋": [
+    {
+      "form": "มองโบ๋",
+      "note": "ignore; cold-shoulder; not pay attention; dismissive",
+      "level": "slang"
+    }
+  ],
+  "ตุย": [
+    {
+      "form": "ตุย",
+      "note": "mild teen expression for bursting laughter; context-dependent; source also gives ตุย = เหนื่อย/ไม่ไหว in other lists",
+      "level": "slang"
+    }
+  ],
+  "ขิต": [
+    {
+      "form": "ขิต",
+      "note": "laughing hard; can't continue; bursting laughter",
+      "level": "slang"
+    }
+  ],
+  "จะบ้า": [
+    {
+      "form": "จะบ้า",
+      "note": "mild exclamation for surprise/funny scene; not necessarily insulting",
+      "level": "slang"
+    }
+  ],
+  "ตุ้ยดุ๋ย": [
+    {
+      "form": "ตุ้ยดุ๋ย",
+      "note": "slightly confused/silly scene; vague teen meme; context-dependent",
+      "level": "slang"
+    }
+  ],
+  "นอย": [
+    {
+      "form": "นอย",
+      "note": "worried; bothered; upset; pouty",
+      "level": "slang"
+    },
+    {
+      "form": "นอยด์",
+      "note": "spelling variant of นอย",
+      "level": "slang"
+    }
+  ],
+  "ช็อตฟีล": [
+    {
+      "form": "ช็อตฟีล",
+      "note": "shocked; feeling cut off; sudden mood ruin",
+      "level": "slang"
+    }
+  ],
+  "จะหลุด": [
+    {
+      "form": "จะหลุด",
+      "note": "can't hold laughter; about to crack up",
+      "level": "slang"
+    }
+  ],
+  "เอาให้โฮ่ง": [
+    {
+      "form": "เอาให้โฮ่ง",
+      "note": "make something really stand out; request for full-on praise",
+      "level": "slang"
+    }
+  ],
+  "2/10": [
+    {
+      "form": "2/10",
+      "note": "playful grading joke; can mean good/cute/cool depending context; sarcasm possible",
+      "level": "slang"
+    }
+  ],
+  "ดีย์": [
+    {
+      "form": "ดีย์",
+      "note": "mild teen verdict meaning good/cute; often playful grading slang",
+      "level": "slang"
+    }
+  ],
+  "Slay mama! 10": [
+    {
+      "form": "Slay mama! 10",
+      "note": "very impressive; perfect score; hype praise",
+      "level": "slang"
+    },
+    {
+      "form": "Slay mama",
+      "note": "short form of Slay mama! 10",
+      "level": "slang"
+    }
+  ],
+  "ปังมากแม่": [
+    {
+      "form": "ปังมากแม่",
+      "note": "very good; excellent; full hype",
+      "level": "slang"
+    }
+  ],
+  "ปังไม่ไหว": [
+    {
+      "form": "ปังไม่ไหว",
+      "note": "so good/impressive it can't handle it; exceeds expectations",
+      "level": "slang"
+    }
+  ],
+  "ปังเกินต้าน": [
+    {
+      "form": "ปังเกินต้าน",
+      "note": "too good to resist; can't restrain excitement",
+      "level": "slang"
+    }
+  ],
+  "มากแม่": [
+    {
+      "form": "มากแม่",
+      "note": "way too much; a lot; exaggerated intensifier; hype",
+      "level": "slang"
+    }
+  ],
+  "มากเวอร์": [
+    {
+      "form": "มากเวอร์",
+      "note": "way too much; exaggerated intensifier",
+      "level": "slang"
+    }
+  ],
+  "เวอร์": [
+    {
+      "form": "เวอร์",
+      "note": "over-the-top; exaggerated; dramatic",
+      "level": "slang"
+    }
+  ],
+  "สุดปัง": [
+    {
+      "form": "สุดปัง",
+      "note": "maximum goodness; eye-catching; stunning",
+      "level": "slang"
+    }
+  ],
+  "เริสมาก": [
+    {
+      "form": "เริสมาก",
+      "note": "spelling variant hype for เริ่ดมาก; very good",
+      "level": "slang"
+    },
+    {
+      "form": "เริสสส",
+      "note": "spelling variant hype; drawn-out praise",
+      "level": "slang"
+    }
+  ],
+  "ต๊าช": [
+    {
+      "form": "ต๊าช",
+      "note": "extremely good/liked; intense praise",
+      "level": "slang"
+    }
+  ],
+  "ต๊าซ": [
+    {
+      "form": "ต๊าซ",
+      "note": "wow; extremely good; exciting",
+      "level": "slang"
+    }
+  ],
+  "ต๊าซแตก": [
+    {
+      "form": "ต๊าซแตก",
+      "note": "Gen Z/Gen Alpha intensifier; extremely good/excited",
+      "level": "slang"
+    }
+  ],
+  "เท่สับ": [
+    {
+      "form": "เท่สับ",
+      "note": "really cool/stylish; intensified เท่",
+      "level": "slang"
+    }
+  ],
+  "คูล": [
+    {
+      "form": "คูล",
+      "note": "cool; stylish; different; loanword used by teens",
+      "level": "slang"
+    }
+  ],
+  "โคตรคูล": [
+    {
+      "form": "โคตรคูล",
+      "note": "extremely cool/unique",
+      "level": "slang"
+    }
+  ],
+  "ใจพัง": [
+    {
+      "form": "ใจพัง",
+      "note": "heartbroken; emotionally crushed",
+      "level": "slang"
+    }
+  ],
+  "ใจพังยับ": [
+    {
+      "form": "ใจพังยับ",
+      "note": "heartbroken harder; emotional wreck",
+      "level": "slang"
+    }
+  ],
+  "เขินตัวบิด": [
+    {
+      "form": "เขินตัวบิด",
+      "note": "embarrassed to the point body contorts; shy",
+      "level": "slang"
+    }
+  ],
+  "ใจเจ็บ": [
+    {
+      "form": "ใจเจ็บ",
+      "note": "hurt feelings; emotional pain; mild insult tone possible",
+      "level": "slang"
+    }
+  ],
+  "เอ๋อ": [
+    {
+      "form": "เอ๋อ",
+      "note": "confused; blanked; briefly spacing out",
+      "level": "slang"
+    }
+  ],
+  "เอ๋อแดก": [
+    {
+      "form": "เอ๋อแดก",
+      "note": "Gen Z/Gen Alpha confusion intensifier; totally spaced out",
+      "level": "slang"
+    }
+  ],
+  "ไม่เก็ท": [
+    {
+      "form": "ไม่เก็ท",
+      "note": "joke didn't land; didn't understand; disappointed at failed humor",
+      "level": "slang"
+    }
+  ],
+  "งงตาแตก": [
+    {
+      "form": "งงตาแตก",
+      "note": "very confused; eyes popping; can't process",
+      "level": "slang"
+    }
+  ],
+  "งงขั้นสุด": [
+    {
+      "form": "งงขั้นสุด",
+      "note": "maximum confusion",
+      "level": "slang"
+    }
+  ],
+  "งงเด้": [
+    {
+      "form": "งงเด้",
+      "note": "confused; spelling variant of งงไปเลย/งงแด้; teen exclamation",
+      "level": "slang"
+    }
+  ],
+  "แบบใหม่แบบสับ": [
+    {
+      "form": "แบบใหม่แบบสับ",
+      "note": "new but sharp; confident reset; can move on easily",
+      "level": "slang"
+    }
+  ],
+  "แบบตะโกน": [
+    {
+      "form": "แบบตะโกน",
+      "note": "extremely; shouting intensifier; e.g. อร่อยแบบตะโกน",
+      "level": "slang"
+    }
+  ],
+  "แม๊": [
+    {
+      "form": "แม๊",
+      "note": "hit teen callout; context-dependent; verified current trend term",
+      "level": "slang"
+    }
+  ],
+  "คนสวยขา": [
+    {
+      "form": "คนสวยขา",
+      "note": "friendly compliment; attractive person; ขา softens tone",
+      "level": "slang"
+    }
+  ],
+  "ลาบูต๊อง": [
+    {
+      "form": "ลาบูต๊อง",
+      "note": "playful mispronunciation of Christian Louboutin; teen meme name",
+      "level": "slang"
+    }
+  ],
+  "เฟื่อน": [
+    {
+      "form": "เฟื่อน",
+      "note": "blend of เพื่อน + แฟน; friendship-romance in-between; situationship-like",
+      "level": "slang"
+    }
+  ],
+  "คุณพรี่": [
+    {
+      "form": "คุณพรี่",
+      "note": "cute address for พี่; playful drawn-out form",
+      "level": "slang"
+    }
+  ],
+  "อรุ่มเจ๊าะ": [
+    {
+      "form": "อรุ่มเจ๊าะ",
+      "note": "playful embarrassed sweet smile; shy affectionate expression",
+      "level": "slang"
+    }
+  ],
+  "เหมียนหมา": [
+    {
+      "form": "เหมียนหมา",
+      "note": "playful negative reaction; 'not good-looking like a dog'; mild insult in joking context",
+      "level": "slang"
+    }
+  ],
+  "สู่ขิต": [
+    {
+      "form": "สู่ขิต",
+      "note": "playful phrase roughly meaning 'go die'; teen meme filler; use only jokingly",
+      "level": "slang"
+    }
+  ],
+  "ใจผมสลายฮะมุง": [
+    {
+      "form": "ใจผมสลายฮะมุง",
+      "note": "meme hyperbole; heart shattered to dust; emotional flair",
+      "level": "slang"
+    }
+  ],
+  "โว้ก": [
+    {
+      "form": "โว้ก",
+      "note": "woke; socially conscious; used in teen/online discussion",
+      "level": "slang"
+    }
+  ],
+  "สมองไหล": [
+    {
+      "form": "สมองไหล",
+      "note": "flushed/confused; too into something; can't think; meme expression",
+      "level": "slang"
+    }
+  ],
+  "แพ้เสียงในหัว": [
+    {
+      "form": "แพ้เสียงในหัว",
+      "note": "blurting out words in head; can't keep inner dialogue quiet",
+      "level": "slang"
+    }
+  ],
+  "เต็มคาราเบล": [
+    {
+      "form": "เต็มคาราเบล",
+      "note": "totally mixed up/full; everything stirred together; viral meme phrase",
+      "level": "slang"
+    }
+  ],
+  "แน่นะวิ": [
+    {
+      "form": "แน่นะวิ",
+      "note": "playful check: 'are you sure?'; meme intensifier",
+      "level": "slang"
+    }
+  ],
+  "เอาปากกามาวง": [
+    {
+      "form": "เอาปากกามาวง",
+      "note": "circle exactly what's wrong; tell me precisely; teen meme phrase",
+      "level": "slang"
+    }
+  ],
+  "ทบทวน888": [
+    {
+      "form": "ทบทวน888",
+      "note": "review/reset life joke; often meme after embarrassing moment",
+      "level": "slang"
+    },
+    {
+      "form": "ทบทวน 888",
+      "note": "spaced spelling variant of ทบทวน888",
+      "level": "slang"
+    }
+  ],
+  "วอดส์": [
+    {
+      "form": "วอดส์",
+      "note": "confused; 'what just happened?'; teen meme spelling",
+      "level": "slang"
+    }
+  ],
+  "โหม่กูยอมแล้ว": [
+    {
+      "form": "โหม่กูยอมแล้ว",
+      "note": "mild surrender; can't deny it; giving up argument",
+      "level": "slang"
+    }
+  ],
+  "อัปปรี": [
+    {
+      "form": "อัปปรี",
+      "note": "mild teasing insult; someone is unlovable/not good; use only with close friends",
+      "level": "slang"
+    }
+  ],
+  "เท": [
+    {
+      "form": "เท",
+      "note": "dumped; left hanging; no-show; called off; mild social slang",
+      "level": "slang"
+    }
+  ],
+  "ตุ๋ยตุ้ย": [
+    {
+      "form": "ตุ๋ยตุ้ย",
+      "note": "mild insult; can't handle it; not impressive; teen teasing",
+      "level": "slang"
+    }
+  ],
+  "กาก": [
+    {
+      "form": "กาก",
+      "note": "mild insult; lousy; low quality",
+      "level": "slang"
+    }
+  ],
+  "กะโหลก": [
+    {
+      "form": "กะโหลก",
+      "note": "mild insult; silly; not smart; playful teasing",
+      "level": "slang"
+    }
+  ],
+  "กะโหลกกะลา": [
+    {
+      "form": "กะโหลกกะลา",
+      "note": "playful insult; silly; not bright; close-friends teasing",
+      "level": "slang"
+    }
+  ],
+  "ไม่ไหว": [
+    {
+      "form": "ไม่ไหว",
+      "note": "can't handle; not good; failed; too much",
+      "level": "slang"
+    }
+  ],
+  "ห่วย": [
+    {
+      "form": "ห่วย",
+      "note": "mild insult; lousy; poor quality",
+      "level": "slang"
+    }
+  ],
+  "บ้ง": [
+    {
+      "form": "บ้ง",
+      "note": "failed; not good; messed up; work not passing",
+      "level": "slang"
+    }
+  ],
+  "บูด": [
+    {
+      "form": "บูด",
+      "note": "failed; poor output; not meeting standards",
+      "level": "slang"
+    }
+  ],
+  "พัง": [
+    {
+      "form": "พัง",
+      "note": "ruined; failed; can't be saved; mild negative",
+      "level": "slang"
+    }
+  ],
+  "เจ๊ง": [
+    {
+      "form": "เจ๊ง",
+      "note": "failed; broken; closed down; lost out",
+      "level": "slang"
+    }
+  ],
+  "แป้ก": [
+    {
+      "form": "แป้ก",
+      "note": "flop; joke didn't work; not viral; failed",
+      "level": "slang"
+    }
+  ],
+  "นก": [
+    {
+      "form": "นก",
+      "note": "missed; let down; didn't get what wanted; disappointment",
+      "level": "slang"
+    }
+  ],
+  "ติงต๊อง": [
+    {
+      "form": "ติงต๊อง",
+      "note": "sloppy; playfully messy; not quite right",
+      "level": "slang"
+    }
+  ],
+  "เผางาน": [
+    {
+      "form": "เผางาน",
+      "note": "sloppy work; half-baked; just getting it done",
+      "level": "slang"
+    }
+  ],
+  "ไฟไหม้": [
+    {
+      "form": "ไฟไหม้",
+      "note": "hurry; last-minute panic; make it quickly",
+      "level": "slang"
+    }
+  ],
+  "ดอง": [
+    {
+      "form": "ดอง",
+      "note": "stalled; left hanging; not pursued; not continued",
+      "level": "slang"
+    }
+  ],
+  "จุก": [
+    {
+      "form": "จุก",
+      "note": "stuck; can't answer; hurt; can't express; mild emotional slang",
+      "level": "slang"
+    }
+  ],
+  "เกรียน": [
+    {
+      "form": "เกรียน",
+      "note": "mischievous; rowdy; mild teasing; naughty teen",
+      "level": "slang"
+    }
+  ],
+  "ปลวก": [
+    {
+      "form": "ปลวก",
+      "note": "mild insult; nosy; bothers others; attention-seeking",
+      "level": "slang"
+    }
+  ],
+  "หน้าเงือก": [
+    {
+      "form": "หน้าเงือก",
+      "note": "mild insult about appearance; not good-looking; teen teasing",
+      "level": "slang"
+    }
+  ],
+  "เชย": [
+    {
+      "form": "เชย",
+      "note": "old-fashioned; outdated; uncool; awkwardly trying",
+      "level": "slang"
+    }
+  ],
+  "มุ้งมิ้ง": [
+    {
+      "form": "มุ้งมิ้ง",
+      "note": "cute; bright; softly adorable",
+      "level": "slang"
+    }
+  ],
+  "ตะมุตะมิ": [
+    {
+      "form": "ตะมุตะมิ",
+      "note": "cute; harmlessly adorable; tiny fidgety cuteness",
+      "level": "slang"
+    }
+  ],
+  "แอ๊บแบ๊ว": [
+    {
+      "form": "แอ๊บแบ๊ว",
+      "note": "playfully faking innocence/cuteness",
+      "level": "slang"
+    }
+  ],
+  "ปวดตับ": [
+    {
+      "form": "ปวดตับ",
+      "note": "touched; pained; emotionally overwhelmed by cuteness/drama",
+      "level": "slang"
+    }
+  ],
+  "ปล่อยจอย": [
+    {
+      "form": "ปล่อยจอย",
+      "note": "relax; let go; enjoy without overthinking",
+      "level": "slang"
+    }
+  ],
+  "ปิ๊ง": [
+    {
+      "form": "ปิ๊ง",
+      "note": "suddenly liked; drawn to someone; idea popped into head",
+      "level": "slang"
+    }
+  ],
+  "งับ": [
+    {
+      "form": "งับ",
+      "note": "cute/friendly sentence-ender; soft agreement; yes; context-dependent",
+      "level": "slang"
+    },
+    {
+      "form": "ง่ะ",
+      "note": "spelling variant of งับ",
+      "level": "slang"
+    },
+    {
+      "form": "แง",
+      "note": "playful/cute spelling variant; source also uses แงบ/แง๊บ in playful lines",
+      "level": "slang"
+    },
+    {
+      "form": "แง๊บ",
+      "note": "playful cute spelling variant; close-friends flavor",
+      "level": "slang"
+    }
+  ],
+  "ค๊าบ": [
+    {
+      "form": "ค๊าบ",
+      "note": "playful shortened male particle; variant of ครับ/คับ",
+      "level": "slang"
+    },
+    {
+      "form": "ค๊าบบบ",
+      "note": "drawn-out spelling variant of ค๊าบ",
+      "level": "slang"
+    },
+    {
+      "form": "ค๊ะ",
+      "note": "playful spelling variant of casual particle; friendly tone",
+      "level": "slang"
+    }
+  ],
+  "จ๋า": [
+    {
+      "form": "จ๋า",
+      "note": "affectionate address; dear; sweetheart; child/pet/close person",
+      "level": "slang"
+    }
+  ],
+  "ที่รัก": [
+    {
+      "form": "ที่รัก",
+      "note": "affectionate address; dear; sweetheart; used with loved one or close person",
+      "level": "slang"
+    }
+  ],
+  "หวานใจ": [
+    {
+      "form": "หวานใจ",
+      "note": "affectionate address; sweetheart; darling",
+      "level": "slang"
+    }
+  ],
+  "คนดี": [
+    {
+      "form": "คนดี",
+      "note": "soft affectionate address; good person; suggested address term in teen slang lists",
+      "level": "slang"
+    }
+  ],
+  "เบบ": [
+    {
+      "form": "เบบ",
+      "note": "baby/babe; affectionate address; friendly or romantic depending context",
+      "level": "slang"
+    },
+    {
+      "form": "เบบี๋",
+      "note": "spelling variant of เบบ; cute address",
+      "level": "slang"
+    },
+    {
+      "form": "บี๋",
+      "note": "short affectionate address; cute address variant",
+      "level": "slang"
+    }
+  ],
+  "Pookie": [
+    {
+      "form": "Pookie",
+      "note": "affectionate address; cute person; partner; used in teen slang",
+      "level": "slang"
+    }
+  ],
+  "Babe": [
+    {
+      "form": "Babe",
+      "note": "affectionate address; baby/babe; friend or partner",
+      "level": "slang"
+    }
+  ],
+  "Bestie": [
+    {
+      "form": "Bestie",
+      "note": "close friend; trusted pal",
+      "level": "slang"
+    }
+  ],
+  "Bro": [
+    {
+      "form": "Bro",
+      "note": "friend; brother; close teen address",
+      "level": "slang"
+    }
+  ],
+  "Brother": [
+    {
+      "form": "Brother",
+      "note": "close teen address; friend; brother",
+      "level": "slang"
+    }
+  ],
+  "Sis": [
+    {
+      "form": "Sis",
+      "note": "sister; close teen address; friend",
+      "level": "slang"
+    }
+  ],
+  "Main Character": [
+    {
+      "form": "Main Character",
+      "note": "seeing life as protagonist; self-styled main-character vibe",
+      "level": "slang"
+    }
+  ],
+  "NPC": [
+    {
+      "form": "NPC",
+      "note": "non-player character; passive/routine person; mild teasing",
+      "level": "slang"
+    }
+  ],
+  "Rizz": [
+    {
+      "form": "Rizz",
+      "note": "charisma; flirting skill; social attractiveness",
+      "level": "slang"
+    }
+  ],
+  "Aura": [
+    {
+      "form": "Aura",
+      "note": "vibe; presence; aura check; aura +1000 style praise",
+      "level": "slang"
+    }
+  ],
+  "ออร่าเบอร์ใหญ่มากกก": [
+    {
+      "form": "ออร่าเบอร์ใหญ่มากกก",
+      "note": "astronomical aura; huge good vibe; hyperbole",
+      "level": "slang"
+    }
+  ],
+  "Gyatt": [
+    {
+      "form": "Gyatt",
+      "note": "internet hype reaction; often expressing wow; use context-sensitively",
+      "level": "slang"
+    }
+  ],
+  "Bussin’": [
+    {
+      "form": "Bussin’",
+      "note": "really good; especially food; excellent; hype",
+      "level": "slang"
+    },
+    {
+      "form": "Bussin",
+      "note": "spelling variant of Bussin’",
+      "level": "slang"
+    }
+  ],
+  "No Cap": [
+    {
+      "form": "No cap",
+      "note": "no lie; honestly; for real",
+      "level": "slang"
+    }
+  ],
+  "Frfr": [
+    {
+      "form": "Frfr",
+      "note": "for real for real; emphasizes honesty",
+      "level": "slang"
+    }
+  ],
+  "Fact": [
+    {
+      "form": "Fact",
+      "note": "true; agreed; no lie; verified",
+      "level": "slang"
+    }
+  ],
+  "Bet": [
+    {
+      "form": "Bet",
+      "note": "okay; agreed; let's do it; ready",
+      "level": "slang"
+    }
+  ],
+  "Slay": [
+    {
+      "form": "Slay",
+      "note": "doing great; looks amazing; strong praise",
+      "level": "slang"
+    }
+  ],
+  "Ate": [
+    {
+      "form": "Ate",
+      "note": "did perfectly; killed it; praise",
+      "level": "slang"
+    }
+  ],
+  "Mid": [
+    {
+      "form": "Mid",
+      "note": "average; mediocre; not impressive; mild negative",
+      "level": "slang"
+    }
+  ],
+  "Nah": [
+    {
+      "form": "Nah",
+      "note": "no; not for me; rejection",
+      "level": "slang"
+    }
+  ],
+  "Cringe": [
+    {
+      "form": "Cringe",
+      "note": "awkward; embarrassing; second-hand embarrassing; mild negative",
+      "level": "slang"
+    }
+  ],
+  "Sus": [
+    {
+      "form": "Sus",
+      "note": "suspicious; questionable; mild teasing",
+      "level": "slang"
+    }
+  ],
+  "Vibe": [
+    {
+      "form": "Vibe",
+      "note": "atmosphere; feeling; mood; matching style",
+      "level": "slang"
+    }
+  ],
+  "Vibe check": [
+    {
+      "form": "Vibe check",
+      "note": "checking mood/feeling; evaluating atmosphere",
+      "level": "slang"
+    }
+  ],
+  "Tea": [
+    {
+      "form": "Tea",
+      "note": "gossip; news; drama; inside info",
+      "level": "slang"
+    }
+  ],
+  "Spill": [
+    {
+      "form": "Spill",
+      "note": "tell; reveal; share gossip",
+      "level": "slang"
+    }
+  ],
+  "Spill the tea": [
+    {
+      "form": "Spill the tea",
+      "note": "tell all; share gossip/drama",
+      "level": "slang"
+    }
+  ],
+  "Cancel": [
+    {
+      "form": "Cancel",
+      "note": "reject publicly; stop supporting; mild accountability slang",
+      "level": "slang"
+    }
+  ],
+  "Stan": [
+    {
+      "form": "Stan",
+      "note": "superfan; huge fan; loyal supporter",
+      "level": "slang"
+    }
+  ],
+  "Situationship": [
+    {
+      "form": "Situationship",
+      "note": "unclear relationship; between friend and romantic; not official",
+      "level": "slang"
+    }
+  ],
+  "Red Flag": [
+    {
+      "form": "Red flag",
+      "note": "warning sign; problematic sign",
+      "level": "slang"
+    }
+  ],
+  "Green Flag": [
+    {
+      "form": "Green flag",
+      "note": "good sign; healthy sign",
+      "level": "slang"
+    }
+  ],
+  "Ghost": [
+    {
+      "form": "Ghost",
+      "note": "suddenly disappear; stop replying; no response",
+      "level": "slang"
+    }
+  ],
+  "สุดที่รัก": [
+    {
+      "form": "สุดที่รัก",
+      "note": "Shared: 'most beloved'; stronger form of ที่รัก.",
+      "level": "mature"
+    }
+  ],
+  "ที่รักของผม": [
+    {
+      "form": "ที่รักของผม",
+      "note": "Man speaking: 'my love'.",
+      "level": "mature"
+    }
+  ],
+  "ที่รักของฉัน": [
+    {
+      "form": "ที่รักของฉัน",
+      "note": "Woman or neutral speaker: 'my love'.",
+      "level": "mature"
+    }
+  ],
+  "ที่รักจ๋า": [
+    {
+      "form": "ที่รักจ๋า",
+      "note": "Either partner; 'honey / darling'; intimate; sentence-end จ๋า.",
+      "level": "slang"
+    }
+  ],
+  "ที่รักเอย": [
+    {
+      "form": "ที่รักเอย",
+      "note": "Either partner; poetic 'my love'.",
+      "level": "mature"
+    }
+  ],
+  "เบบี๋": [
+    {
+      "form": "เบบี๋",
+      "note": "Either partner; baby / honey; informal.",
+      "level": "slang"
+    }
+  ],
+  "เบ๊บ": [
+    {
+      "form": "เบ๊บ",
+      "note": "Either partner; baby; informal variant.",
+      "level": "slang"
+    }
+  ],
+  "บี๋": [
+    {
+      "form": "บี๋",
+      "note": "Either partner; short for เบบี๋; informal.",
+      "level": "slang"
+    }
+  ],
+  "บีบี": [
+    {
+      "form": "บีบี",
+      "note": "Either partner; short 'baby'; informal.",
+      "level": "slang"
+    }
+  ],
+  "ดาร์ลิ่ง": [
+    {
+      "form": "ดาร์ลิ่ง",
+      "note": "Either partner; darling; informal loanword.",
+      "level": "slang"
+    }
+  ],
+  "ขวัญใจ": [
+    {
+      "form": "ขวัญใจ",
+      "note": "Either partner; darling / joy of my heart.",
+      "level": "mature"
+    }
+  ],
+  "ขวัญตา": [
+    {
+      "form": "ขวัญตา",
+      "note": "Either partner; poetic apple of my eye.",
+      "level": "mature"
+    }
+  ],
+  "แก้วใจ": [
+    {
+      "form": "แก้วใจ",
+      "note": "Either partner; sweetheart / precious heart.",
+      "level": "mature"
+    }
+  ],
+  "แก้วตา": [
+    {
+      "form": "แก้วตา",
+      "note": "Either partner; apple of my eye.",
+      "level": "mature"
+    }
+  ],
+  "แก้วตาขวัญใจ": [
+    {
+      "form": "แก้วตาขวัญใจ",
+      "note": "Either partner; poetic apple of my eye, joy of my heart.",
+      "level": "mature"
+    }
+  ],
+  "แก้วตาดวงใจ": [
+    {
+      "form": "แก้วตาดวงใจ",
+      "note": "Either partner; poetic apple of my eye, core of my heart.",
+      "level": "mature"
+    }
+  ],
+  "ดวงใจ": [
+    {
+      "form": "ดวงใจ",
+      "note": "Either partner; heart / sweetheart; poetic or affectionate.",
+      "level": "mature"
+    }
+  ],
+  "ดวงตา": [
+    {
+      "form": "ดวงตา",
+      "note": "Either partner; my eyes / apple of my eye; poetic.",
+      "level": "mature"
+    }
+  ],
+  "ชีวิต": [
+    {
+      "form": "ชีวิต",
+      "note": "Either partner; intimate address 'my life'.",
+      "level": "mature"
+    }
+  ],
+  "ชีวิตของผม": [
+    {
+      "form": "ชีวิตของผม",
+      "note": "Man speaking: 'my life'.",
+      "level": "mature"
+    }
+  ],
+  "ชีวิตของฉัน": [
+    {
+      "form": "ชีวิตของฉัน",
+      "note": "Woman or neutral speaker: 'my life'.",
+      "level": "mature"
+    }
+  ],
+  "ครึ่งชีวิต": [
+    {
+      "form": "ครึ่งชีวิต",
+      "note": "Either partner; my other half.",
+      "level": "mature"
+    }
+  ],
+  "อีกครึ่งชีวิต": [
+    {
+      "form": "อีกครึ่งชีวิต",
+      "note": "Either partner; my other half.",
+      "level": "mature"
+    }
+  ],
+  "คนพิเศษ": [
+    {
+      "form": "คนพิเศษ",
+      "note": "Either partner; special person.",
+      "level": "mature"
+    }
+  ],
+  "คนโปรด": [
+    {
+      "form": "คนโปรด",
+      "note": "Either partner; favorite person.",
+      "level": "mature"
+    }
+  ],
+  "คนดีของเค้า": [
+    {
+      "form": "คนดีของเค้า",
+      "note": "Informal: 'my good person'; colloquial.",
+      "level": "slang"
+    }
+  ],
+  "คนของใจ": [
+    {
+      "form": "คนของใจ",
+      "note": "Either partner; person of my heart.",
+      "level": "mature"
+    }
+  ],
+  "คนในใจ": [
+    {
+      "form": "คนในใจ",
+      "note": "Either partner; person in my heart.",
+      "level": "mature"
+    }
+  ],
+  "คนในฝัน": [
+    {
+      "form": "คนในฝัน",
+      "note": "Either partner; person in my dreams.",
+      "level": "mature"
+    }
+  ],
+  "คนสำคัญ": [
+    {
+      "form": "คนสำคัญ",
+      "note": "Either partner; important person.",
+      "level": "mature"
+    }
+  ],
+  "เนื้อคู่": [
+    {
+      "form": "เนื้อคู่",
+      "note": "Either partner; soulmate; destined match.",
+      "level": "mature"
+    }
+  ],
+  "ใจ": [
+    {
+      "form": "ใจ",
+      "note": "Either partner; short intimate heart / sweetheart.",
+      "level": "slang"
+    }
+  ],
+  "หัวใจ": [
+    {
+      "form": "หัวใจ",
+      "note": "Either partner; my heart; affectionate.",
+      "level": "mature"
+    }
+  ],
+  "หัวใจของผม": [
+    {
+      "form": "หัวใจของผม",
+      "note": "Man speaking: 'my heart'.",
+      "level": "mature"
+    }
+  ],
+  "หัวใจของฉัน": [
+    {
+      "form": "หัวใจของฉัน",
+      "note": "Woman or neutral speaker: 'my heart'.",
+      "level": "mature"
+    }
+  ],
+  "เธอคือทุกอย่าง": [
+    {
+      "form": "เธอคือทุกอย่าง",
+      "note": "Speaker saying you're my everything.",
+      "level": "mature"
+    }
+  ],
+  "คุณคือทุกอย่าง": [
+    {
+      "form": "คุณคือทุกอย่าง",
+      "note": "Either partner; polite 'you are my everything'.",
+      "level": "mature"
+    }
+  ],
+  "เธอคือที่รัก": [
+    {
+      "form": "เธอคือที่รัก",
+      "note": "Speaker saying you're my love.",
+      "level": "mature"
+    }
+  ],
+  "เธอคือคนที่ใช่": [
+    {
+      "form": "เธอคือคนที่ใช่",
+      "note": "Speaker saying you're the right person.",
+      "level": "mature"
+    }
+  ],
+  "เธอคือคนพิเศษที่สุดของฉัน": [
+    {
+      "form": "เธอคือคนพิเศษที่สุดของฉัน",
+      "note": "Speaker; you are my most special person.",
+      "level": "mature"
+    }
+  ],
+  "ชิ้น": [
+    {
+      "form": "ชิ้น",
+      "note": "Older affectionate term for loved one; historical.",
+      "level": "slang"
+    }
+  ],
+  "ตัวเอง": [
+    {
+      "form": "ตัวเอง",
+      "note": "Either partner; classic playful address.",
+      "level": "slang"
+    }
+  ],
+  "ตะเอง": [
+    {
+      "form": "ตะเอง",
+      "note": "Either partner; informal spelling/variant of ตัวเอง; couple phrase ตะเอง-เค้า occurs.",
+      "level": "slang"
+    }
+  ],
+  "เค้า": [
+    {
+      "form": "เค้า",
+      "note": "Either partner; informal address for partner.",
+      "level": "slang"
+    }
+  ],
+  "ตัว": [
+    {
+      "form": "ตัว",
+      "note": "Either partner; short for ตัวเอง.",
+      "level": "slang"
+    }
+  ],
+  "เธอของเค้า": [
+    {
+      "form": "เธอของเค้า",
+      "note": "Speaker claiming partner affectionately; informal.",
+      "level": "slang"
+    }
+  ],
+  "เด็กดื้อของเค้า": [
+    {
+      "form": "เด็กดื้อของเค้า",
+      "note": "Either partner; playful 'my naughty kid / brat'.",
+      "level": "slang"
+    }
+  ],
+  "เด็กน้อย": [
+    {
+      "form": "เด็กน้อย",
+      "note": "Either partner; playful 'little kid / baby'.",
+      "level": "slang"
+    }
+  ],
+  "จอมดื้อ": [
+    {
+      "form": "จอมดื้อ",
+      "note": "Either partner; playful 'naughty one'.",
+      "level": "slang"
+    }
+  ],
+  "จอมป่วน": [
+    {
+      "form": "จอมป่วน",
+      "note": "Either partner; playful 'troublemaker'.",
+      "level": "slang"
+    }
+  ],
+  "คนดื้อ": [
+    {
+      "form": "คนดื้อ",
+      "note": "Either partner; playful 'stubborn / naughty person'.",
+      "level": "slang"
+    }
+  ],
+  "ดื้อ": [
+    {
+      "form": "ดื้อ",
+      "note": "Either partner; affectionate teasing 'stubborn one'.",
+      "level": "slang"
+    }
+  ],
+  "ตัวแสบ": [
+    {
+      "form": "ตัวแสบ",
+      "note": "Either partner; playful 'mischievous one'.",
+      "level": "slang"
+    }
+  ],
+  "ต้าว": [
+    {
+      "form": "ต้าว",
+      "note": "Either partner; colloquial pet name.",
+      "level": "slang"
+    }
+  ],
+  "ไอ้ต้าว": [
+    {
+      "form": "ไอ้ต้าว",
+      "note": "Playful pet name; colloquial; not formal.",
+      "level": "slang"
+    }
+  ],
+  "ต้าวอ้วน": [
+    {
+      "form": "ต้าวอ้วน",
+      "note": "Either partner; playful teasing about chubbiness.",
+      "level": "slang"
+    }
+  ],
+  "ต้าวอ้วง": [
+    {
+      "form": "ต้าวอ้วง",
+      "note": "Either partner; playful cute chubby; informal.",
+      "level": "slang"
+    }
+  ],
+  "อ้วน": [
+    {
+      "form": "อ้วน",
+      "note": "Either partner; affectionate teasing 'chubby'; said in a cute tone.",
+      "level": "slang"
+    }
+  ],
+  "หมูอ้วน": [
+    {
+      "form": "หมูอ้วน",
+      "note": "Either partner; playful 'fat piggy'.",
+      "level": "slang"
+    }
+  ],
+  "หมู": [
+    {
+      "form": "หมู",
+      "note": "Either partner; playful 'piggy'; not a serious insult in couple banter.",
+      "level": "slang"
+    }
+  ],
+  "เจ้าหมู": [
+    {
+      "form": "เจ้าหมู",
+      "note": "Either partner; playful 'piggy'.",
+      "level": "slang"
+    }
+  ],
+  "หมูน้อย": [
+    {
+      "form": "หมูน้อย",
+      "note": "Either partner; playful 'little piggy'.",
+      "level": "slang"
+    }
+  ],
+  "หมูเด้ง": [
+    {
+      "form": "หมูเด้ง",
+      "note": "Either partner; playful 'bouncy piggy'.",
+      "level": "slang"
+    }
+  ],
+  "หมีน้อย": [
+    {
+      "form": "หมีน้อย",
+      "note": "Either partner; playful 'little bear'.",
+      "level": "slang"
+    }
+  ],
+  "เจ้าแมวเหมียว": [
+    {
+      "form": "เจ้าแมวเหมียว",
+      "note": "Either partner; playful 'kitty'.",
+      "level": "slang"
+    }
+  ],
+  "เจ้าหญิง": [
+    {
+      "form": "เจ้าหญิง",
+      "note": "Partner called; princess; affectionate.",
+      "level": "mature"
+    }
+  ],
+  "เจ้าชาย": [
+    {
+      "form": "เจ้าชาย",
+      "note": "Partner called; prince; affectionate.",
+      "level": "mature"
+    }
+  ],
+  "นางฟ้า": [
+    {
+      "form": "นางฟ้า",
+      "note": "Partner called; angel; affectionate.",
+      "level": "mature"
+    }
+  ],
+  "ที่พึ่ง": [
+    {
+      "form": "ที่พึ่ง",
+      "note": "Partner called; my refuge / person I rely on.",
+      "level": "mature"
+    }
+  ],
+  "เจ้าความรัก": [
+    {
+      "form": "เจ้าความรัก",
+      "note": "Either partner; playful 'dear love'.",
+      "level": "slang"
+    }
+  ],
+  "เจ้าความสุข": [
+    {
+      "form": "เจ้าความสุข",
+      "note": "Either partner; playful 'my happiness'.",
+      "level": "slang"
+    }
+  ],
+  "นายของฉัน": [
+    {
+      "form": "นายของฉัน",
+      "note": "Woman calling partner; colloquial 'my man / my person'.",
+      "level": "slang"
+    }
+  ],
+  "ลูกรัก": [
+    {
+      "form": "ลูกรัก",
+      "note": "Either partner; kinship-style affectionate address.",
+      "level": "slang"
+    }
+  ],
+  "แฟนขี้งอน": [
+    {
+      "form": "แฟนขี้งอน",
+      "note": "Either partner; playful teasing 'partner who sulks'.",
+      "level": "slang"
+    }
+  ],
+  "เหม่ง": [
+    {
+      "form": "เหม่ง",
+      "note": "Man calling wife/girlfriend; affectionate, lit. wide forehead; playful, some dislike.",
+      "level": "slang"
+    }
+  ],
+  "แสนดี": [
+    {
+      "form": "แสนดี",
+      "note": "Man calling wife/partner; affectionate kind-hearted one; older/mild style; also praise.",
+      "level": "mature"
+    }
+  ],
+  "ตัวเล็ก": [
+    {
+      "form": "ตัวเล็ก",
+      "note": "Either partner; playful teasing 'small one'.",
+      "level": "slang"
+    }
+  ],
+  "ดาว": [
+    {
+      "form": "ดาว",
+      "note": "Either partner; affectionate 'star'; personal nickname-style.",
+      "level": "slang"
+    }
+  ],
+  "แก้ว": [
+    {
+      "form": "แก้ว",
+      "note": "Either partner; short 'sweetheart'; personal nickname-style.",
+      "level": "slang"
+    }
+  ],
+  "พ่อ": [
+    {
+      "form": "พ่อ",
+      "note": "Either partner; kinship pet name lit. dad; in some couples wife calls husband พ่อ; in others it's reserved for actual parent/children; mapping varies.",
+      "level": "slang"
+    }
+  ],
+  "พ่อแม่": [
+    {
+      "form": "พ่อแม่",
+      "note": "Couple addressing each other; kinship-style address; informal.",
+      "level": "slang"
+    }
+  ],
+  "ป๊า": [
+    {
+      "form": "ป๊า",
+      "note": "Couple addressing each other; informal kinship address 'dad'.",
+      "level": "slang"
+    }
+  ],
+  "ม๊า": [
+    {
+      "form": "ม๊า",
+      "note": "Couple addressing each other; informal kinship address 'mom'.",
+      "level": "slang"
+    }
+  ],
+  "พี่": [
+    {
+      "form": "พี่",
+      "note": "Either partner; kinship address 'older sibling'; pet name; not strictly age in couples.",
+      "level": "slang"
+    }
+  ],
+  "พี่จ๋า": [
+    {
+      "form": "พี่จ๋า",
+      "note": "Either partner; honey / older sibling; intimate kinship address.",
+      "level": "slang"
+    }
+  ],
+  "พี่รัก": [
+    {
+      "form": "พี่รัก",
+      "note": "Either partner; kinship address + love.",
+      "level": "mature"
+    }
+  ],
+  "พี่รักน้อง": [
+    {
+      "form": "พี่รักน้อง",
+      "note": "Either partner; couple slogan 'older loves younger'; often used in weddings.",
+      "level": "mature"
+    }
+  ],
+  "น้อง": [
+    {
+      "form": "น้อง",
+      "note": "Either partner; kinship address 'younger sibling'; pet name; not strictly age in couples.",
+      "level": "slang"
+    }
+  ],
+  "น้องจ๋า": [
+    {
+      "form": "น้องจ๋า",
+      "note": "Either partner; honey / younger sibling; intimate.",
+      "level": "slang"
+    }
+  ],
+  "น้องรัก": [
+    {
+      "form": "น้องรัก",
+      "note": "Either partner; kinship address + love.",
+      "level": "mature"
+    }
+  ],
+  "น้องหนู": [
+    {
+      "form": "น้องหนู",
+      "note": "Either partner; playful 'little mouse / little sibling'.",
+      "level": "slang"
+    }
+  ],
+  "หนู": [
+    {
+      "form": "หนู",
+      "note": "Man calling wife/partner; pet name 'mouse'; also female speaker humbly says I; disambiguate.",
+      "level": "slang"
+    }
+  ],
+  "แฟนผม": [
+    {
+      "form": "แฟนผม",
+      "note": "Man speaking: my partner; my boyfriend or girlfriend; colloquially wife/husband.",
+      "level": "slang"
+    }
+  ],
+  "แฟนฉัน": [
+    {
+      "form": "แฟนฉัน",
+      "note": "Woman or neutral speaker: my partner.",
+      "level": "slang"
+    }
+  ],
+  "แฟนของผม": [
+    {
+      "form": "แฟนของผม",
+      "note": "Man speaking: my partner.",
+      "level": "slang"
+    }
+  ],
+  "แฟนของฉัน": [
+    {
+      "form": "แฟนของฉัน",
+      "note": "Woman or neutral speaker: my partner.",
+      "level": "slang"
+    }
+  ],
+  "แฟนหนุ่ม": [
+    {
+      "form": "แฟนหนุ่ม",
+      "note": "Shared: boyfriend; male partner.",
+      "level": "slang"
+    }
+  ],
+  "แฟนสาว": [
+    {
+      "form": "แฟนสาว",
+      "note": "Shared: girlfriend; female partner.",
+      "level": "slang"
+    }
+  ],
+  "แฟนเก่า": [
+    {
+      "form": "แฟนเก่า",
+      "note": "Shared: ex-partner; past boyfriend/girlfriend.",
+      "level": "slang"
+    }
+  ],
+  "แฟนใหม่": [
+    {
+      "form": "แฟนใหม่",
+      "note": "Shared: new partner; relationship stage.",
+      "level": "slang"
+    }
+  ],
+  "แฟนแท้": [
+    {
+      "form": "แฟนแท้",
+      "note": "Shared: serious / true partner; contrasts casual.",
+      "level": "slang"
+    }
+  ],
+  "แฟนลับ": [
+    {
+      "form": "แฟนลับ",
+      "note": "Shared: secretly dating; secret partner.",
+      "level": "slang"
+    }
+  ],
+  "แฟนควง": [
+    {
+      "form": "แฟนควง",
+      "note": "Shared: partner being shown / walking arm in arm; แฟนควง X means going out arm-in-arm.",
+      "level": "slang"
+    }
+  ],
+  "แฟนคุณ": [
+    {
+      "form": "แฟนคุณ",
+      "note": "Shared address/reference: your partner.",
+      "level": "slang"
+    }
+  ],
+  "คุณแฟน": [
+    {
+      "form": "คุณแฟน",
+      "note": "Shared polite address/reference: your partner; คุณ + แฟน.",
+      "level": "slang"
+    }
+  ],
+  "แฟนเขา": [
+    {
+      "form": "แฟนเขา",
+      "note": "Shared: his/her partner.",
+      "level": "slang"
+    }
+  ],
+  "แฟนเธอ": [
+    {
+      "form": "แฟนเธอ",
+      "note": "Shared: her/your partner; colloquial.",
+      "level": "slang"
+    }
+  ],
+  "ผัว": [
+    {
+      "form": "ผัว",
+      "note": "Wife calling husband; informal husband; can address affectionately; contrast เมีย.",
+      "level": "slang"
+    }
+  ],
+  "เมีย": [
+    {
+      "form": "เมีย",
+      "note": "Husband calling wife; informal wife; address wife; contrast ผัว.",
+      "level": "slang"
+    }
+  ],
+  "ผัวเมีย": [
+    {
+      "form": "ผัวเมีย",
+      "note": "Shared: husband and wife; couple; informal.",
+      "level": "slang"
+    }
+  ],
+  "สามี": [
+    {
+      "form": "สามี",
+      "note": "Wife calling husband; formal/polite husband.",
+      "level": "mature"
+    }
+  ],
+  "ภรรยา": [
+    {
+      "form": "ภรรยา",
+      "note": "Husband calling wife; formal/polite wife.",
+      "level": "mature"
+    }
+  ],
+  "คู่ครอง": [
+    {
+      "form": "คู่ครอง",
+      "note": "Shared: spouse / mate; formal.",
+      "level": "mature"
+    }
+  ],
+  "คู่ชีวิต": [
+    {
+      "form": "คู่ชีวิต",
+      "note": "Shared: life partner.",
+      "level": "mature"
+    }
+  ],
+  "คู่รัก": [
+    {
+      "form": "คู่รัก",
+      "note": "Shared: lovers; couple.",
+      "level": "mature"
+    }
+  ],
+  "คู่แท้": [
+    {
+      "form": "คู่แท้",
+      "note": "Shared: true match; contrasts temporary.",
+      "level": "mature"
+    }
+  ],
+  "คู่กัน": [
+    {
+      "form": "คู่กัน",
+      "note": "Shared: made for each other; used with เราเป็นคู่กัน.",
+      "level": "mature"
+    }
+  ],
+  "เหมาะกัน": [
+    {
+      "form": "เหมาะกัน",
+      "note": "Shared: suit each other; used with เราเหมาะกัน.",
+      "level": "mature"
+    }
+  ],
+  "คนรัก": [
+    {
+      "form": "คนรัก",
+      "note": "Shared: lover / sweetheart; classic term.",
+      "level": "mature"
+    }
+  ],
+  "ผู้รัก": [
+    {
+      "form": "ผู้รัก",
+      "note": "Shared: lover; older/literary form.",
+      "level": "mature"
+    }
+  ],
+  "มีแฟนยัง": [
+    {
+      "form": "มีแฟนยัง",
+      "note": "Either partner; pick-up/check-in question are you in a relationship.",
+      "level": "slang"
+    }
+  ],
+  "แอบรัก": [
+    {
+      "form": "แอบรัก",
+      "note": "Shared: secretly in love.",
+      "level": "mature"
+    }
+  ],
+  "คุย": [
+    {
+      "form": "คุย",
+      "note": "Shared: talking; pre-relationship we're talking; not official.",
+      "level": "slang"
+    }
+  ],
+  "คุยกัน": [
+    {
+      "form": "คุยกัน",
+      "note": "Shared: we're talking / getting to know each other.",
+      "level": "slang"
+    }
+  ],
+  "แฟนเปิดเผย": [
+    {
+      "form": "แฟนเปิดเผย",
+      "note": "Shared: publicly acknowledged partner; contrasts แฟนลับ.",
+      "level": "slang"
+    }
+  ],
+  "เป็นแฟนกัน": [
+    {
+      "form": "เป็นแฟนกัน",
+      "note": "Shared: we are partners; official stage.",
+      "level": "slang"
+    }
+  ],
+  "คบกัน": [
+    {
+      "form": "คบกัน",
+      "note": "Shared: dating / in a relationship; we're together.",
+      "level": "slang"
+    }
+  ],
+  "แต่งงานกัน": [
+    {
+      "form": "แต่งงานกัน",
+      "note": "Shared: married / marrying each other; we got married or let's marry by context.",
+      "level": "mature"
+    }
+  ],
+  "แต่งงานกันแล้ว": [
+    {
+      "form": "แต่งงานกันแล้ว",
+      "note": "Shared: we're married.",
+      "level": "mature"
+    }
+  ],
+  "แต่งงานกันนะ": [
+    {
+      "form": "แต่งงานกันนะ",
+      "note": "Either partner; proposal phrase will you marry me.",
+      "level": "mature"
+    }
+  ],
+  "แต่งงานกันเถอะ": [
+    {
+      "form": "แต่งงานกันเถอะ",
+      "note": "Either partner; let's get married.",
+      "level": "mature"
+    }
+  ],
+  "คู่หมั้น": [
+    {
+      "form": "คู่หมั้น",
+      "note": "Shared: fiancé / fiancée; relationship stage.",
+      "level": "mature"
+    }
+  ],
+  "ผมรักคุณ": [
+    {
+      "form": "ผมรักคุณ",
+      "note": "Man speaking politely/formally: I love you.",
+      "level": "mature"
+    }
+  ],
+  "ผมรักเธอ": [
+    {
+      "form": "ผมรักเธอ",
+      "note": "Man speaking informally: I love you.",
+      "level": "mature"
+    }
+  ],
+  "ผมรักคุณนะ": [
+    {
+      "form": "ผมรักคุณนะ",
+      "note": "Man speaking: softer I love you.",
+      "level": "mature"
+    }
+  ],
+  "ผมรักเธอคนเดียว": [
+    {
+      "form": "ผมรักเธอคนเดียว",
+      "note": "Man speaking: I love only you.",
+      "level": "mature"
+    }
+  ],
+  "ผมรักคุณตลอดไป": [
+    {
+      "form": "ผมรักคุณตลอดไป",
+      "note": "Man speaking: I will love you forever.",
+      "level": "mature"
+    }
+  ],
+  "ผมจะรักคุณตลอดไป": [
+    {
+      "form": "ผมจะรักคุณตลอดไป",
+      "note": "Man speaking: I will always love you.",
+      "level": "mature"
+    }
+  ],
+  "ผมคิดถึงคุณ": [
+    {
+      "form": "ผมคิดถึงคุณ",
+      "note": "Man speaking politely: I miss you.",
+      "level": "mature"
+    }
+  ],
+  "ผมคิดถึงเธอ": [
+    {
+      "form": "ผมคิดถึงเธอ",
+      "note": "Man speaking informally: I miss you.",
+      "level": "mature"
+    }
+  ],
+  "ผมชอบคุณ": [
+    {
+      "form": "ผมชอบคุณ",
+      "note": "Man speaking: I like you / I love you mildly.",
+      "level": "mature"
+    }
+  ],
+  "ผมชอบเธอ": [
+    {
+      "form": "ผมชอบเธอ",
+      "note": "Man speaking: I like you.",
+      "level": "mature"
+    }
+  ],
+  "ใจผมเป็นของเธอ": [
+    {
+      "form": "ใจผมเป็นของเธอ",
+      "note": "Man speaking: my heart is yours.",
+      "level": "mature"
+    }
+  ],
+  "ใจผมเป็นของคุณ": [
+    {
+      "form": "ใจผมเป็นของคุณ",
+      "note": "Man speaking: my heart is yours.",
+      "level": "mature"
+    }
+  ],
+  "ใจคุณเป็นของผม": [
+    {
+      "form": "ใจคุณเป็นของผม",
+      "note": "Man speaking: your heart is mine.",
+      "level": "mature"
+    }
+  ],
+  "เธอคือชีวิตของผม": [
+    {
+      "form": "เธอคือชีวิตของผม",
+      "note": "Man speaking: you are my life.",
+      "level": "mature"
+    }
+  ],
+  "เธอคือทุกอย่างของผม": [
+    {
+      "form": "เธอคือทุกอย่างของผม",
+      "note": "Man speaking: you are my everything.",
+      "level": "mature"
+    }
+  ],
+  "เธอเป็นคนที่ผมชอบมากที่สุด": [
+    {
+      "form": "เธอเป็นคนที่ผมชอบมากที่สุด",
+      "note": "Man speaking: you are my favorite person.",
+      "level": "mature"
+    }
+  ],
+  "คุณทำให้ผมมีความสุข": [
+    {
+      "form": "คุณทำให้ผมมีความสุข",
+      "note": "Man speaking: you make me happy.",
+      "level": "mature"
+    }
+  ],
+  "ผมจะดูแลเธอ": [
+    {
+      "form": "ผมจะดูแลเธอ",
+      "note": "Man speaking: I'll take care of you.",
+      "level": "mature"
+    }
+  ],
+  "เดี๋ยวผมไปรับเธอ": [
+    {
+      "form": "เดี๋ยวผมไปรับเธอ",
+      "note": "Man speaking: I'll pick you up.",
+      "level": "slang"
+    }
+  ],
+  "ผมรอเธออยู่": [
+    {
+      "form": "ผมรอเธออยู่",
+      "note": "Man speaking: I'm waiting for you.",
+      "level": "slang"
+    }
+  ],
+  "ผมไม่ได้หมายความแบบนั้น": [
+    {
+      "form": "ผมไม่ได้หมายความแบบนั้น",
+      "note": "Man speaking: I didn't mean it that way.",
+      "level": "slang"
+    }
+  ],
+  "ผมผิดเอง": [
+    {
+      "form": "ผมผิดเอง",
+      "note": "Man speaking: I was wrong.",
+      "level": "slang"
+    }
+  ],
+  "อย่าโกรธผมเลย": [
+    {
+      "form": "อย่าโกรธผมเลย",
+      "note": "Man speaking: don't be mad at me.",
+      "level": "slang"
+    }
+  ],
+  "ถึงบ้านแล้วบอกด้วยนะ เป็นห่วง": [
+    {
+      "form": "ถึงบ้านแล้วบอกด้วยนะ เป็นห่วง",
+      "note": "Man speaking: tell me when you're home; I'm worried.",
+      "level": "slang"
+    }
+  ],
+  "วันนี้เหนื่อยมั้ย เดี๋ยวเราดูแลเอง": [
+    {
+      "form": "วันนี้เหนื่อยมั้ย เดี๋ยวเราดูแลเอง",
+      "note": "Man speaking/shared caring phrase: are you tired today? I'll take care of it.",
+      "level": "slang"
+    }
+  ],
+  "ไม่ต้องห่วงนะ เราอยู่ตรงนี้เสมอ": [
+    {
+      "form": "ไม่ต้องห่วงนะ เราอยู่ตรงนี้เสมอ",
+      "note": "Man speaking/shared reassurance: don't worry; we're always here.",
+      "level": "mature"
+    }
+  ],
+  "กินข้าวหรือยัง เดี๋ยวพาไปกินของอร่อย": [
+    {
+      "form": "กินข้าวหรือยัง เดี๋ยวพาไปกินของอร่อย",
+      "note": "Man speaking/shared caring phrase: have you eaten? I'll take you for good food.",
+      "level": "slang"
+    }
+  ],
+  "ใส่อะไรก็สวยหมดเลย": [
+    {
+      "form": "ใส่อะไรก็สวยหมดเลย",
+      "note": "Man calling wife/partner: you look good in anything.",
+      "level": "mature"
+    }
+  ],
+  "ฉันรักคุณ": [
+    {
+      "form": "ฉันรักคุณ",
+      "note": "Woman speaking: I love you; also neutral.",
+      "level": "mature"
+    }
+  ],
+  "ดิฉันรักคุณ": [
+    {
+      "form": "ดิฉันรักคุณ",
+      "note": "Woman speaking formally: I love you.",
+      "level": "mature"
+    }
+  ],
+  "ฉันรักเธอ": [
+    {
+      "form": "ฉันรักเธอ",
+      "note": "Woman speaking informally: I love you.",
+      "level": "mature"
+    }
+  ],
+  "ฉันรักคุณค่ะ": [
+    {
+      "form": "ฉันรักคุณค่ะ",
+      "note": "Woman speaking politely: I love you.",
+      "level": "mature"
+    }
+  ],
+  "ฉันรักเธอคนเดียว": [
+    {
+      "form": "ฉันรักเธอคนเดียว",
+      "note": "Woman speaking: I love only you.",
+      "level": "mature"
+    }
+  ],
+  "ฉันคิดถึงคุณ": [
+    {
+      "form": "ฉันคิดถึงคุณ",
+      "note": "Woman speaking politely: I miss you.",
+      "level": "mature"
+    }
+  ],
+  "ฉันคิดถึงเธอ": [
+    {
+      "form": "ฉันคิดถึงเธอ",
+      "note": "Woman speaking informally: I miss you.",
+      "level": "mature"
+    }
+  ],
+  "ฉันชอบคุณ": [
+    {
+      "form": "ฉันชอบคุณ",
+      "note": "Woman speaking: I like you / I love you mildly.",
+      "level": "mature"
+    }
+  ],
+  "เธอรักฉันไหม": [
+    {
+      "form": "เธอรักฉันไหม",
+      "note": "Woman asking: do you love me.",
+      "level": "mature"
+    }
+  ],
+  "เธอคิดถึงฉันไหม": [
+    {
+      "form": "เธอคิดถึงฉันไหม",
+      "note": "Woman asking: do you miss me.",
+      "level": "mature"
+    }
+  ],
+  "อย่าไปไหน": [
+    {
+      "form": "อย่าไปไหน",
+      "note": "Woman speaking: don't go.",
+      "level": "slang"
+    }
+  ],
+  "อย่าไปให้ใคร": [
+    {
+      "form": "อย่าไปให้ใคร",
+      "note": "Woman speaking: don't leave me for anyone.",
+      "level": "mature"
+    }
+  ],
+  "เธอไปไหนมา": [
+    {
+      "form": "เธอไปไหนมา",
+      "note": "Woman or shared check-in: where have you been.",
+      "level": "slang"
+    }
+  ],
+  "เธอไปไหน": [
+    {
+      "form": "เธอไปไหน",
+      "note": "Woman or shared question: where are you going.",
+      "level": "slang"
+    }
+  ],
+  "เธอถึงบ้านยัง": [
+    {
+      "form": "เธอถึงบ้านยัง",
+      "note": "Woman checking in: are you home yet.",
+      "level": "slang"
+    }
+  ],
+  "เธอกินข้าวยัง": [
+    {
+      "form": "เธอกินข้าวยัง",
+      "note": "Woman checking in: have you eaten.",
+      "level": "slang"
+    }
+  ],
+  "กอดหน่อย": [
+    {
+      "form": "กอดหน่อย",
+      "note": "Woman or shared; hug me.",
+      "level": "mature"
+    }
+  ],
+  "จูบหน่อย": [
+    {
+      "form": "จูบหน่อย",
+      "note": "Woman or shared; kiss me.",
+      "level": "mature"
+    }
+  ],
+  "เธอทำให้ฉันมีความสุข": [
+    {
+      "form": "เธอทำให้ฉันมีความสุข",
+      "note": "Woman speaking: you make me happy.",
+      "level": "mature"
+    }
+  ],
+  "เธอเก่งที่สุด": [
+    {
+      "form": "เธอเก่งที่สุด",
+      "note": "Woman speaking: you're amazing / best.",
+      "level": "mature"
+    }
+  ],
+  "เธอน่ารัก": [
+    {
+      "form": "เธอน่ารัก",
+      "note": "Woman speaking: you're cute.",
+      "level": "mature"
+    }
+  ],
+  "เธอดีจัง": [
+    {
+      "form": "เธอดีจัง",
+      "note": "Woman speaking: you're so good / nice.",
+      "level": "mature"
+    }
+  ],
+  "ขอบคุณที่ดูแลกันเสมอนะ": [
+    {
+      "form": "ขอบคุณที่ดูแลกันเสมอนะ",
+      "note": "Woman speaking/shared gratitude: thanks for always taking care.",
+      "level": "mature"
+    }
+  ],
+  "ใจฉันเป็นของเธอ": [
+    {
+      "form": "ใจฉันเป็นของเธอ",
+      "note": "Woman speaking: my heart is yours.",
+      "level": "mature"
+    }
+  ],
+  "เธอคือบ้านของฉัน": [
+    {
+      "form": "เธอคือบ้านของฉัน",
+      "note": "Woman speaking/shared poetic; you're my home.",
+      "level": "mature"
+    }
+  ],
+  "เธอคือเซฟโซนของใจ": [
+    {
+      "form": "เธอคือเซฟโซนของใจ",
+      "note": "Woman speaking colloquial: you're my safe zone.",
+      "level": "mature"
+    }
+  ],
+  "รัก": [
+    {
+      "form": "รัก",
+      "note": "Shared: love; verb/noun; base affectionate word.",
+      "level": "mature"
+    }
+  ],
+  "รักนะ": [
+    {
+      "form": "รักนะ",
+      "note": "Either partner; love you; soft; intimate partners often add คะ/ครับ or drop politeness.",
+      "level": "mature"
+    }
+  ],
+  "รักเธอ": [
+    {
+      "form": "รักเธอ",
+      "note": "Speaker to partner; I love you.",
+      "level": "mature"
+    }
+  ],
+  "รักคุณ": [
+    {
+      "form": "รักคุณ",
+      "note": "Speaker to partner; polite I love you.",
+      "level": "mature"
+    }
+  ],
+  "รักมาก": [
+    {
+      "form": "รักมาก",
+      "note": "Either partner; love you a lot.",
+      "level": "mature"
+    }
+  ],
+  "รักมากๆ": [
+    {
+      "form": "รักมากๆ",
+      "note": "Either partner; informal love you so much.",
+      "level": "slang"
+    }
+  ],
+  "รักที่สุด": [
+    {
+      "form": "รักที่สุด",
+      "note": "Either partner; love you most.",
+      "level": "mature"
+    }
+  ],
+  "รักเธอคนเดียว": [
+    {
+      "form": "รักเธอคนเดียว",
+      "note": "Speaker; I love only you.",
+      "level": "mature"
+    }
+  ],
+  "รักแค่เธอคนเดียว": [
+    {
+      "form": "รักแค่เธอคนเดียว",
+      "note": "Speaker; I love no one but you.",
+      "level": "mature"
+    }
+  ],
+  "รักเธอตลอดไป": [
+    {
+      "form": "รักเธอตลอดไป",
+      "note": "Speaker; I'll love you forever.",
+      "level": "mature"
+    }
+  ],
+  "รักจนวันตาย": [
+    {
+      "form": "รักจนวันตาย",
+      "note": "Either partner; love you till death.",
+      "level": "mature"
+    }
+  ],
+  "คิดถึง": [
+    {
+      "form": "คิดถึง",
+      "note": "Shared: miss you.",
+      "level": "mature"
+    }
+  ],
+  "คิดถึงนะ": [
+    {
+      "form": "คิดถึงนะ",
+      "note": "Either partner; I miss you; soft.",
+      "level": "mature"
+    }
+  ],
+  "คิดถึงเธอ": [
+    {
+      "form": "คิดถึงเธอ",
+      "note": "Speaker; I miss you.",
+      "level": "mature"
+    }
+  ],
+  "คิดถึงคุณ": [
+    {
+      "form": "คิดถึงคุณ",
+      "note": "Speaker; polite I miss you.",
+      "level": "mature"
+    }
+  ],
+  "คิดถึงแฟน": [
+    {
+      "form": "คิดถึงแฟน",
+      "note": "Shared: miss my partner.",
+      "level": "mature"
+    }
+  ],
+  "คิดถึงจัง": [
+    {
+      "form": "คิดถึงจัง",
+      "note": "Either partner; I really miss you.",
+      "level": "slang"
+    }
+  ],
+  "คิดถึงเธอทุกวินาที": [
+    {
+      "form": "คิดถึงเธอทุกวินาที",
+      "note": "Speaker; I miss you every second.",
+      "level": "mature"
+    }
+  ],
+  "อยากเจอเธอ": [
+    {
+      "form": "อยากเจอเธอ",
+      "note": "Speaker; I want to see you.",
+      "level": "mature"
+    }
+  ],
+  "อยากเจอแฟน": [
+    {
+      "form": "อยากเจอแฟน",
+      "note": "Shared: want to see partner.",
+      "level": "mature"
+    }
+  ],
+  "เราอยู่ด้วยกันแบบนี้ก็ดีแล้ว": [
+    {
+      "form": "เราอยู่ด้วยกันแบบนี้ก็ดีแล้ว",
+      "note": "Either partner; just being together like this is nice.",
+      "level": "mature"
+    }
+  ],
+  "อยู่กับเธอแล้วมีความสุขมากนะ": [
+    {
+      "form": "อยู่กับเธอแล้วมีความสุขมากนะ",
+      "note": "Speaker; I'm so happy being with you.",
+      "level": "mature"
+    }
+  ],
+  "อยู่ด้วยกันไปนานๆ นะ": [
+    {
+      "form": "อยู่ด้วยกันไปนานๆ นะ",
+      "note": "Either partner; let's stay together a long time.",
+      "level": "mature"
+    }
+  ],
+  "เราจะอยู่ด้วยกันตลอดไป": [
+    {
+      "form": "เราจะอยู่ด้วยกันตลอดไป",
+      "note": "Either partner; we'll be together forever.",
+      "level": "mature"
+    }
+  ],
+  "ช่วยกัน": [
+    {
+      "form": "ช่วยกัน",
+      "note": "Shared: help each other.",
+      "level": "slang"
+    }
+  ],
+  "ดูแลกัน": [
+    {
+      "form": "ดูแลกัน",
+      "note": "Shared: take care of each other.",
+      "level": "mature"
+    }
+  ],
+  "ซัพพอร์ตกัน": [
+    {
+      "form": "ซัพพอร์ตกัน",
+      "note": "Shared informal loanword; support each other.",
+      "level": "slang"
+    }
+  ],
+  "เป็นกำลังใจให้กัน": [
+    {
+      "form": "เป็นกำลังใจให้กัน",
+      "note": "Shared: encourage each other.",
+      "level": "mature"
+    }
+  ],
+  "คิดถึงกัน": [
+    {
+      "form": "คิดถึงกัน",
+      "note": "Shared: miss each other.",
+      "level": "mature"
+    }
+  ],
+  "รักกัน": [
+    {
+      "form": "รักกัน",
+      "note": "Shared: love each other.",
+      "level": "mature"
+    }
+  ],
+  "รักกันคนเดียว": [
+    {
+      "form": "รักกันคนเดียว",
+      "note": "Shared: love only each other.",
+      "level": "mature"
+    }
+  ],
+  "คุยด้วย": [
+    {
+      "form": "คุยด้วย",
+      "note": "Either partner; talk to you / let's talk.",
+      "level": "slang"
+    }
+  ],
+  "กอดแน่น": [
+    {
+      "form": "กอดแน่น",
+      "note": "Shared: tight hug.",
+      "level": "mature"
+    }
+  ],
+  "จุ๊บ": [
+    {
+      "form": "จุ๊บ",
+      "note": "Shared informal: kiss; affectionate.",
+      "level": "slang"
+    }
+  ],
+  "จุ๊บจุ๊บ": [
+    {
+      "form": "จุ๊บจุ๊บ",
+      "note": "Shared informal: kisses; XOXO-style affection; couple message.",
+      "level": "slang"
+    }
+  ],
+  "ขอโทษ": [
+    {
+      "form": "ขอโทษ",
+      "note": "Shared: sorry.",
+      "level": "slang"
+    }
+  ],
+  "ให้อภัย": [
+    {
+      "form": "ให้อภัย",
+      "note": "Shared: forgive.",
+      "level": "mature"
+    }
+  ],
+  "กลับบ้านดีๆ นะ": [
+    {
+      "form": "กลับบ้านดีๆ นะ",
+      "note": "Either partner; come home safe.",
+      "level": "slang"
+    }
+  ],
+  "ถึงบ้านยัง": [
+    {
+      "form": "ถึงบ้านยัง",
+      "note": "Shared check-in: are you home yet.",
+      "level": "slang"
+    }
+  ],
+  "ถึงบ้านแล้ว": [
+    {
+      "form": "ถึงบ้านแล้ว",
+      "note": "Shared check-in: I'm home / have you arrived home.",
+      "level": "slang"
+    }
+  ],
+  "กินข้าวยัง": [
+    {
+      "form": "กินข้าวยัง",
+      "note": "Shared check-in: have you eaten.",
+      "level": "slang"
+    }
+  ],
+  "วันนี้เป็นไง": [
+    {
+      "form": "วันนี้เป็นไง",
+      "note": "Shared check-in: how was your day.",
+      "level": "slang"
+    }
+  ],
+  "วันนี้เหนื่อยไหม": [
+    {
+      "form": "วันนี้เหนื่อยไหม",
+      "note": "Shared check-in: are you tired today.",
+      "level": "slang"
+    }
+  ],
+  "เป็นห่วงนะ": [
+    {
+      "form": "เป็นห่วงนะ",
+      "note": "Either partner; I care / I'm worried about you.",
+      "level": "mature"
+    }
+  ],
+  "ไม่ต้องห่วง": [
+    {
+      "form": "ไม่ต้องห่วง",
+      "note": "Either partner; don't worry.",
+      "level": "slang"
+    }
+  ],
+  "ฝันดีนะ": [
+    {
+      "form": "ฝันดีนะ",
+      "note": "Either partner; sweet dreams.",
+      "level": "slang"
+    }
+  ],
+  "พักผ่อน": [
+    {
+      "form": "พักผ่อน",
+      "note": "Shared: rest.",
+      "level": "slang"
+    }
+  ],
+  "สวย": [
+    {
+      "form": "สวย",
+      "note": "Shared praising woman/partner; pretty / beautiful.",
+      "level": "mature"
+    }
+  ],
+  "สวยมาก": [
+    {
+      "form": "สวยมาก",
+      "note": "Shared: very pretty.",
+      "level": "mature"
+    }
+  ],
+  "สวยที่สุด": [
+    {
+      "form": "สวยที่สุด",
+      "note": "Shared: most beautiful.",
+      "level": "mature"
+    }
+  ],
+  "สวยหวาน": [
+    {
+      "form": "สวยหวาน",
+      "note": "Shared praising woman; pretty and sweet.",
+      "level": "mature"
+    }
+  ],
+  "งามมาก": [
+    {
+      "form": "งามมาก",
+      "note": "Shared praising woman; very beautiful / elegant.",
+      "level": "mature"
+    }
+  ],
+  "สุดสวย": [
+    {
+      "form": "สุดสวย",
+      "note": "Shared: extremely pretty.",
+      "level": "mature"
+    }
+  ],
+  "หล่อ": [
+    {
+      "form": "หล่อ",
+      "note": "Shared praising man; handsome; also stylish.",
+      "level": "mature"
+    }
+  ],
+  "หล่อมาก": [
+    {
+      "form": "หล่อมาก",
+      "note": "Shared: very handsome.",
+      "level": "mature"
+    }
+  ],
+  "หล่อที่สุด": [
+    {
+      "form": "หล่อที่สุด",
+      "note": "Shared: most handsome.",
+      "level": "mature"
+    }
+  ],
+  "สุดหล่อ": [
+    {
+      "form": "สุดหล่อ",
+      "note": "Shared: extremely handsome.",
+      "level": "mature"
+    }
+  ],
+  "เท่": [
+    {
+      "form": "เท่",
+      "note": "Shared: cool / stylish.",
+      "level": "slang"
+    }
+  ],
+  "เท่มาก": [
+    {
+      "form": "เท่มาก",
+      "note": "Shared: very cool.",
+      "level": "slang"
+    }
+  ],
+  "น่ารัก": [
+    {
+      "form": "น่ารัก",
+      "note": "Shared: cute; can praise looks or personality.",
+      "level": "mature"
+    }
+  ],
+  "น่ารักมาก": [
+    {
+      "form": "น่ารักมาก",
+      "note": "Shared: very cute.",
+      "level": "mature"
+    }
+  ],
+  "น่าเอ็นดู": [
+    {
+      "form": "น่าเอ็นดู",
+      "note": "Shared: lovable / affectionate-looking.",
+      "level": "mature"
+    }
+  ],
+  "น่ากอด": [
+    {
+      "form": "น่ากอด",
+      "note": "Shared: huggable.",
+      "level": "mature"
+    }
+  ],
+  "น่าไว้ใจ": [
+    {
+      "form": "น่าไว้ใจ",
+      "note": "Shared praising personality; trustworthy.",
+      "level": "mature"
+    }
+  ],
+  "มีเสน่ห์": [
+    {
+      "form": "มีเสน่ห์",
+      "note": "Shared: charming.",
+      "level": "mature"
+    }
+  ],
+  "หุ่นดี": [
+    {
+      "form": "หุ่นดี",
+      "note": "Shared praising mild physical attractiveness; good figure; not explicit.",
+      "level": "mature"
+    }
+  ],
+  "แข็งแรง": [
+    {
+      "form": "แข็งแรง",
+      "note": "Shared praising man/any partner; strong.",
+      "level": "mature"
+    }
+  ],
+  "ใส่อะไรก็สวย": [
+    {
+      "form": "ใส่อะไรก็สวย",
+      "note": "Man calling wife/partner; you look good in anything.",
+      "level": "mature"
+    }
+  ],
+  "ใจดี": [
+    {
+      "form": "ใจดี",
+      "note": "Shared praising personality; kind.",
+      "level": "mature"
+    }
+  ],
+  "อ่อนโยน": [
+    {
+      "form": "อ่อนโยน",
+      "note": "Shared praising personality; gentle.",
+      "level": "mature"
+    }
+  ],
+  "ดูแลได้": [
+    {
+      "form": "ดูแลได้",
+      "note": "Shared praising personality; dependable.",
+      "level": "mature"
+    }
+  ],
+  "ฉลาด": [
+    {
+      "form": "ฉลาด",
+      "note": "Shared praising personality; smart.",
+      "level": "mature"
+    }
+  ],
+  "เก่ง": [
+    {
+      "form": "เก่ง",
+      "note": "Shared praising personality; capable / amazing.",
+      "level": "mature"
+    }
+  ],
+  "เก่งมาก": [
+    {
+      "form": "เก่งมาก",
+      "note": "Shared: very capable.",
+      "level": "mature"
+    }
+  ],
+  "ขยัน": [
+    {
+      "form": "ขยัน",
+      "note": "Shared praising personality; hardworking.",
+      "level": "mature"
+    }
+  ],
+  "ตลก": [
+    {
+      "form": "ตลก",
+      "note": "Shared praising personality; funny.",
+      "level": "slang"
+    }
+  ],
+  "ขี้เล่น": [
+    {
+      "form": "ขี้เล่น",
+      "note": "Shared praising personality; playful.",
+      "level": "slang"
+    }
+  ],
+  "เป็นกันเอง": [
+    {
+      "form": "เป็นกันเอง",
+      "note": "Shared praising personality; approachable.",
+      "level": "slang"
+    }
+  ],
+  "สุภาพ": [
+    {
+      "form": "สุภาพ",
+      "note": "Shared praising personality; polite.",
+      "level": "mature"
+    }
+  ],
+  "ซื่อสัตย์": [
+    {
+      "form": "ซื่อสัตย์",
+      "note": "Shared praising personality; honest.",
+      "level": "mature"
+    }
+  ],
+  "จริงใจ": [
+    {
+      "form": "จริงใจ",
+      "note": "Shared praising personality; sincere.",
+      "level": "mature"
+    }
+  ],
+  "ใจเย็น": [
+    {
+      "form": "ใจเย็น",
+      "note": "Shared praising personality; calm.",
+      "level": "mature"
+    }
+  ],
+  "กล้าหาญ": [
+    {
+      "form": "กล้าหาญ",
+      "note": "Shared praising personality; brave.",
+      "level": "mature"
+    }
+  ],
+  "มีน้ำใจ": [
+    {
+      "form": "มีน้ำใจ",
+      "note": "Shared praising personality; generous.",
+      "level": "mature"
+    }
+  ],
+  "เป็นแรงบันดาลใจ": [
+    {
+      "form": "เป็นแรงบันดาลใจ",
+      "note": "Shared praising personality; inspiring.",
+      "level": "mature"
+    }
+  ],
+  "เติมใจ": [
+    {
+      "form": "เติมใจ",
+      "note": "Shared praising personality; heartwarming; comforts.",
+      "level": "mature"
+    }
+  ],
+  "เธอเติมเต็มในส่วนที่หายไปของฉัน": [
+    {
+      "form": "เธอเติมเต็มในส่วนที่หายไปของฉัน",
+      "note": "Woman or shared; you complete what's missing in me.",
+      "level": "mature"
+    }
+  ],
+  "ไม่มีใครเทียบได้": [
+    {
+      "form": "ไม่มีใครเทียบได้",
+      "note": "Shared; no one can match you.",
+      "level": "mature"
+    }
+  ],
+  "ไม่มีใครดีเท่าเธอ": [
+    {
+      "form": "ไม่มีใครดีเท่าเธอ",
+      "note": "Shared; no one's as good as you.",
+      "level": "mature"
+    }
+  ],
+  "ไม่มีใครสำคัญเท่าเธอ": [
+    {
+      "form": "ไม่มีใครสำคัญเท่าเธอ",
+      "note": "Shared; no one matters as much as you.",
+      "level": "mature"
+    }
+  ],
+  "เธอคือทุกอย่างของฉัน": [
+    {
+      "form": "เธอคือทุกอย่างของฉัน",
+      "note": "Woman or shared; you are my everything.",
+      "level": "mature"
+    }
+  ],
+  "ครับผม": [
+    {
+      "form": "ครับผม",
+      "note": "Man; humble/formal male politeness; ครับ + ผม.",
+      "level": "mature"
+    }
+  ],
+  "นะครับ": [
+    {
+      "form": "นะครับ",
+      "note": "Man; นะ + ครับ; softens reminder/request.",
+      "level": "slang"
+    }
+  ],
+  "คะ": [
+    {
+      "form": "คะ",
+      "note": "Woman; sentence-final politeness for questions/address; answers/statements use ค่ะ.",
+      "level": "slang"
+    }
+  ],
+  "นะคะ": [
+    {
+      "form": "นะคะ",
+      "note": "Woman; นะ + คะ; softens reminder/request/question.",
+      "level": "slang"
+    }
+  ],
+  "นะค่ะ": [
+    {
+      "form": "นะค่ะ",
+      "note": "Woman; นะ + ค่ะ; softens statement/reminder.",
+      "level": "slang"
+    }
+  ],
+  "นะจ๊ะ": [
+    {
+      "form": "นะจ๊ะ",
+      "note": "Woman; informal intimate นะ + จ๊ะ.",
+      "level": "slang"
+    }
+  ],
+  "จ๊า": [
+    {
+      "form": "จ๊า",
+      "note": "Either partner informal; variant of จ้า.",
+      "level": "slang"
+    }
+  ],
+  "น่า": [
+    {
+      "form": "น่า",
+      "note": "Either partner; casual sentence-end.",
+      "level": "slang"
+    }
+  ],
+  "นะ": [
+    {
+      "form": "นะ",
+      "note": "Either partner; sentence-end softener; request/reminder/statement.",
+      "level": "slang"
+    }
+  ],
+  "น่ะ": [
+    {
+      "form": "น่ะ",
+      "note": "Either partner; informal spelling/variant of นะ.",
+      "level": "slang"
+    }
+  ],
+  "สิ": [
+    {
+      "form": "สิ",
+      "note": "Either partner; sentence-end emphasis; suggestion/urging/answer.",
+      "level": "slang"
+    }
+  ],
+  "ซิ": [
+    {
+      "form": "ซิ",
+      "note": "Either partner; sentence-end urging/permission; e.g. ไปซิ.",
+      "level": "slang"
+    }
+  ],
+  "เด้อ": [
+    {
+      "form": "เด้อ",
+      "note": "Either partner; sentence-end reminder/emphasis; informal.",
+      "level": "slang"
+    }
+  ],
+  "เนอะ": [
+    {
+      "form": "เนอะ",
+      "note": "Either partner; sentence-end suggestion/confirmation.",
+      "level": "slang"
+    }
+  ],
+  "เน้อ": [
+    {
+      "form": "เน้อ",
+      "note": "Either partner; soft sentence-end; informal.",
+      "level": "slang"
+    }
+  ],
+  "เหอะ": [
+    {
+      "form": "เหอะ",
+      "note": "Either partner; sentence-end slight persuasion/softening.",
+      "level": "slang"
+    }
+  ],
+  "เพคะ": [
+    {
+      "form": "เพคะ",
+      "note": "Woman; politeness particle in hierarchy/subordinate contexts; not intimate-only.",
+      "level": "slang"
+    }
+  ],
+  "เพสะ": [
+    {
+      "form": "เพสะ",
+      "note": "Woman; politeness particle; variant เพคะ; formal/subordinate contexts.",
+      "level": "slang"
+    }
+  ],
+  "ขา": [
+    {
+      "form": "ขา",
+      "note": "Woman; politeness/address particle; ขานรับ; appended to address e.g. แม่ขา.",
+      "level": "slang"
+    }
+  ],
+  "ผม": [
+    {
+      "form": "ผม",
+      "note": "Man; first-person pronoun I; formal; contrast ฉัน/ดิฉัน/หนู; can drop intimately.",
+      "level": "slang"
+    }
+  ],
+  "ดิฉัน": [
+    {
+      "form": "ดิฉัน",
+      "note": "Woman; formal first-person pronoun I.",
+      "level": "mature"
+    }
+  ],
+  "คุณ": [
+    {
+      "form": "คุณ",
+      "note": "Either partner; polite second-person pronoun you; replaced by name/pet name/ที่รัก intimately.",
+      "level": "slang"
+    }
+  ],
+  "นาย": [
+    {
+      "form": "นาย",
+      "note": "Speaker addressing male; informal second-person; not polite formal.",
+      "level": "slang"
+    }
+  ],
+  "หล่อน": [
+    {
+      "form": "หล่อน",
+      "note": "Speaker addressing female; informal second-person; not common polite; not for addressing partner politely.",
+      "level": "slang"
+    }
+  ],
+  "เมียจ๊ะ": [
+    {
+      "form": "เมียจ๊ะ",
+      "note": "Man; informal address to wife + particle; colloquial.",
+      "level": "slang"
+    }
+  ],
+  "เมียครับ": [
+    {
+      "form": "เมียครับ",
+      "note": "Man; address wife + male politeness particle; informal.",
+      "level": "slang"
+    }
+  ],
+  "ผัวคะ": [
+    {
+      "form": "ผัวคะ",
+      "note": "Woman; address husband + female politeness particle; informal.",
+      "level": "slang"
+    }
+  ],
+  "ผัวค่ะ": [
+    {
+      "form": "ผัวค่ะ",
+      "note": "Woman; address husband + female politeness particle; informal.",
+      "level": "slang"
+    }
+  ],
+  "ดื่มน้ำผึ้งพระจันทร์": [
+    {
+      "form": "ดื่มน้ำผึ้งพระจันทร์",
+      "note": "Shared idiom; honeymoon.",
+      "level": "mature"
+    }
+  ],
+  "ข้าวใหม่ปลามัน": [
+    {
+      "form": "ข้าวใหม่ปลามัน",
+      "note": "Shared idiom; newlyweds.",
+      "level": "mature"
+    }
+  ],
+  "น้ำตาลใกล้มด": [
+    {
+      "form": "น้ำตาลใกล้มด",
+      "note": "Shared idiom; if a man and woman spend time together, they may fall in love.",
+      "level": "mature"
+    }
+  ],
+  "ยามรักน้ำต้มผักยังว่าหวาน": [
+    {
+      "form": "ยามรักน้ำต้มผักยังว่าหวาน",
+      "note": "Shared idiom; when in love, everything about your lover seems good.",
+      "level": "mature"
+    }
+  ],
+  "ชอบ คือ ถูกใจในข้อดี รัก คือ ยินดีรับในข้อเสีย": [
+    {
+      "form": "ชอบ คือ ถูกใจในข้อดี รัก คือ ยินดีรับในข้อเสีย",
+      "note": "Shared relationship saying; liking sees good points; loving accepts bad points.",
+      "level": "mature"
+    }
+  ],
+  "จงอยู่กับคนที่แสดงความรักให้เห็น มากกว่าคนที่แค่พูดให้ได้ยิน": [
+    {
+      "form": "จงอยู่กับคนที่แสดงความรักให้เห็น มากกว่าคนที่แค่พูดให้ได้ยิน",
+      "note": "Shared relationship saying; choose shown love, not only spoken love.",
+      "level": "mature"
+    }
+  ],
+  "รักคับ": [
+    {
+      "form": "รักคับ",
+      "note": "Man informal: 'love you' + shortened male particle คับ.",
+      "level": "slang"
+    }
+  ],
+  "รักนะครับ": [
+    {
+      "form": "รักนะครับ",
+      "note": "Man polite/informal: 'love you' + นะ + ครับ; soft.",
+      "level": "slang"
+    }
+  ],
+  "รักนะคะ": [
+    {
+      "form": "รักนะคะ",
+      "note": "Woman polite/informal: 'love you' + นะ + คะ; soft.",
+      "level": "slang"
+    }
+  ],
+  "รักจ้า": [
+    {
+      "form": "รักจ้า",
+      "note": "Either partner informal; 'love you' + soft sentence-end จ้า.",
+      "level": "slang"
+    }
+  ]
+}

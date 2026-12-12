@@ -1,0 +1,31 @@
+{
+  "model": "byte-level BPE",
+  "vocab_size": 65636,
+  "languages": [
+    "th",
+    "en"
+  ],
+  "special_tokens": [
+    "[PAD]",
+    "[UNK]",
+    "[BOS]",
+    "[EOS]",
+    "[CLS]",
+    "[SEP]",
+    "[MASK]",
+    "<|user|>",
+    "<|assistant|>",
+    "<|system|>",
+    "<|end|>",
+    "<|image|>",
+    "<|action|>",
+    "<|poem|>",
+    "<|markdown|>"
+  ],
+  "corpus": [
+    "data/seed_corpus.txt",
+    "data/enriched_corpus.txt"
+  ],
+  "emoji_tokens": 100,
+  "note": "Tokenizer trained on Thai/English word lists + synthetic compounds, poems, and expressive roleplay lines. Emojis are single non-special added tokens. Retrain on real dialogue data for a production model."
+}

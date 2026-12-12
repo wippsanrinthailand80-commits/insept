@@ -1,0 +1,18 @@
+Ours : byte-level BPE, vocab 65636
+Qwen2.5: vocab 151665
+
+lang      chars   ours   qwen  ours/qwen
+----------------------------------------
+thai         57     27     32       0.84
+thai         56     21     30       0.70
+thai         53     23     26       0.88
+english      52     14     14       1.00
+mixed        49     22     23       0.96
+emoji        32     21     21       1.00
+
+Average ours/Qwen token ratio: 0.90
+Ratio < 1 means our tokenizer uses fewer tokens (better compression).
+Note: Qwen has a much larger vocab (151k) and was trained on far more data,
+so this is a tough baseline -- smaller is still a useful signal.
+Caveat: our tokenizer was trained on the supplied Thai word list, so common
+Thai words are in-domain; expect a somewhat worse ratio on unseen text.

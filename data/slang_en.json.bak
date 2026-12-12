@@ -1,0 +1,22 @@
+{
+  "very": [{"form": "super", "note": "intensifier", "level": "slang"}, {"form": "hella", "note": "intensifier", "level": "slang"}],
+  "cool": [{"form": "lit", "note": "exciting / excellent", "level": "slang"}, {"form": "rad", "note": "cool", "level": "slang"}, {"form": "dope", "note": "cool / excellent", "level": "slang"}],
+  "awesome": [{"form": "GOAT", "note": "greatest of all time", "level": "slang"}, {"form": "slay", "note": "do something amazingly", "level": "slang"}, {"form": "bussin", "note": "really good", "level": "slang"}],
+  "friend": [{"form": "bro", "note": "brother / close friend", "level": "slang"}, {"form": "fam", "note": "close friend / family", "level": "slang"}, {"form": "dude", "note": "casual friend", "level": "slang"}],
+  "suspicious": [{"form": "sus", "note": "suspicious", "level": "slang"}],
+  "truth": [{"form": "no cap", "note": "no lie / for real", "level": "slang"}, {"form": "fr", "note": "for real", "level": "slang"}],
+  "crazy": [{"form": "wild", "note": "intense / crazy", "level": "slang"}],
+  "flirt": [{"form": "rizz", "note": "charisma / flirting skill", "level": "slang"}, {"form": "hit on", "note": "to flirt with someone", "level": "slang"}],
+  "money": [{"form": "bread", "note": "money", "level": "slang"}, {"form": "dough", "note": "money", "level": "slang"}],
+  "favorite": [{"form": "fav", "note": "favorite", "level": "slang"}],
+  "embarrassing": [{"form": "cringe", "note": "awkward / embarrassing", "level": "slang"}],
+  "leave": [{"form": "ghost", "note": "disappear / cut contact", "level": "slang"}, {"form": "bounce", "note": "leave", "level": "slang"}],
+  "okay": [{"form": "bet", "note": "okay / agreed", "level": "slang"}],
+  "laugh": [{"form": "lol", "note": "laughing out loud", "level": "slang"}, {"form": "lmao", "note": "laughing my ... off", "level": "slang"}],
+  "attractive": [{"form": "hot", "note": "physically attractive", "level": "mature"}, {"form": "fine", "note": "attractive", "level": "mature"}],
+  "sexy": [{"form": "sexy", "note": "sexually attractive", "level": "mature"}],
+  "naughty": [{"form": "naughty", "note": "playfully mischievous / risque", "level": "mature"}],
+  "intimate": [{"form": "intimate", "note": "close / affectionate", "level": "mature"}],
+  "kiss": [{"form": "kiss", "note": "affectionate kiss", "level": "mature"}],
+  "hug": [{"form": "hug", "note": "affectionate hug", "level": "mature"}]
+}

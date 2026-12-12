@@ -1,0 +1,22 @@
+Vocab size: 32768
+
+lang      chars  bytes  tokens  chars/tok  roundtrip
+----------------------------------------------------------
+thai         57    167      27       2.11  OK
+thai         56    160      22       2.55  OK
+thai         53    131      24       2.21  OK
+english      52     52      14       3.71  OK
+english      49     49      14       3.50  OK
+mixed        49     91      22       2.23  OK
+mixed        37     81      17       2.18  OK
+
+--- Example pieces ---
+TEXT : สวัสดีครับ วันนี้เป็นอย่างไรบ้าง ฉันคิดถึงเธอมากเลยรู้ไหม
+PIECES: ['à¸ªà¸§', 'à¸±', 'à¸ªà¸Ķ', 'à¸µ', 'à¸Ħà¸£', 'à¸±', 'à¸ļ', 'Ġà¸§', 'à¸±', 'à¸Ļà¸Ļ', 'à¸µà¹ī', 'à¹Ģà¸Ľ', 'à¹ĩ', 'à¸Ļà¸Ńà¸¢', 'à¹Ī', 'à¸²à¸ĩà¹Ħà¸£à¸ļ', 'à¹ī', 'à¸²à¸ĩ', 'Ġà¸ī', 'à¸±', 'à¸Ļà¸Ħ', 'à¸´', 'à¸Ķà¸ĸ', 'à¸¶', 'à¸ĩà¹Ģà¸ĺà¸Ńà¸¡à¸²à¸ģà¹Ģà¸¥à¸¢à¸£', 'à¸¹à¹ī', 'à¹Ħà¸«à¸¡']
+TEXT : Hello! How are you today? I've been waiting for you.
+PIECES: ['Hello', '!', 'ĠHow', 'Ġare', 'Ġyou', 'Ġtoday', '?', 'ĠI', "'ve", 'Ġbeen', 'Ġwaiting', 'Ġfor', 'Ġyou', '.']
+
+Thai vocab sample: 2000 words, avg 3.37 tokens/word, max 13, min 1
+
+Note: higher chars/token = better compression. Byte-level pieces can look garbled
+but they decode losslessly (roundtrip = OK).

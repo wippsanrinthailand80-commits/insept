@@ -1,0 +1,24 @@
+{
+  "model": "byte-level BPE",
+  "vocab_size": 32768,
+  "languages": [
+    "th",
+    "en"
+  ],
+  "special_tokens": [
+    "[PAD]",
+    "[UNK]",
+    "[BOS]",
+    "[EOS]",
+    "[CLS]",
+    "[SEP]",
+    "[MASK]",
+    "<|user|>",
+    "<|assistant|>",
+    "<|system|>",
+    "<|end|>"
+  ],
+  "corpus": "data/seed_corpus.txt",
+  "note": "Seed tokenizer trained from a 30k Thai word list + 30k English word list + synthetic roleplay dialogue. Retrain on real dialogue data for a production model.",
+  "variant": "32k (smaller/faster)"
+}

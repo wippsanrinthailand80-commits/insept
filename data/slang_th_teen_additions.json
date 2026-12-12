@@ -1,0 +1,540 @@
+{
+  "จึ้ง": [
+    {"form": "จึ้ง", "note": "strong praise; extremely impressive", "level": "slang"}
+  ],
+  "ชีเสิร์ฟ": [
+    {"form": "ชีเสิร์ฟ", "note": "teen praise; really good; perfectly served", "level": "slang"},
+    {"form": "ซีเสิร์ฟ", "note": "spelling variant of ชีเสิร์ฟ", "level": "slang"},
+    {"form": "ชีเซิร์ฟ", "note": "spelling variant of ชีเสิร์ฟ", "level": "slang"},
+    {"form": "ซีเซิร์ฟ", "note": "spelling variant of ชีเสิร์ฟ", "level": "slang"}
+  ],
+  "โฮ่งมาก": [
+    {"form": "โฮ่งมาก", "note": "really excellent; exceeds expectations", "level": "slang"}
+  ],
+  "ทำถึง": [
+    {"form": "ทำถึง", "note": "did it really well; went all in; exceeded expectations", "level": "slang"}
+  ],
+  "เฟียส": [
+    {"form": "เฟียส", "note": "attractive, confident, fierce; teen praise", "level": "slang"}
+  ],
+  "ยับแม่": [
+    {"form": "ยับแม่", "note": "intensely bad/disastrous; shockingly messed up; playful hyperbole", "level": "slang"}
+  ],
+  "เหยิน": [
+    {"form": "เหยิน", "note": "shy smiling; teeth showing; embarrassed happiness", "level": "slang"}
+  ],
+  "ฮ๊อป": [
+    {"form": "ฮ๊อป", "note": "shyly trying not to laugh; can't-hold-in-feeling expression", "level": "slang"},
+    {"form": "ฮ๊อพ", "note": "spelling variant of ฮ๊อป", "level": "slang"},
+    {"form": "ฮ็อป", "note": "spelling variant of ฮ๊อป", "level": "slang"}
+  ],
+  "มันจะไอ้นั่น": [
+    {"form": "มันจะไอ้นั่น", "note": "shy/overwhelmed exclamation; blurted out; context-dependent", "level": "slang"},
+    {"form": "มันจะไอนั่น", "note": "spelling variant of มันจะไอ้นั่น", "level": "slang"}
+  ],
+  "เม็ดเยอะ": [
+    {"form": "เม็ดเยอะ", "note": "has lots hidden up sleeve; holding back; lots of drama; teasing", "level": "slang"}
+  ],
+  "แก้วมังกร": [
+    {"form": "แก้วมังกร", "note": "stronger form of เม็ดเยอะ; packed full; hides lots", "level": "slang"}
+  ],
+  "สารตั้งต้น": [
+    {"form": "สารตั้งต้น", "note": "source; starter; person who started it; source of drama", "level": "slang"}
+  ],
+  "โช๊ะ": [
+    {"form": "โช๊ะ", "note": "wow; extremely good; perfectly done", "level": "slang"}
+  ],
+  "ชั้น G": [
+    {"form": "ชั้น G", "note": "lowest; poor; mild teasing; G = Ground", "level": "slang"}
+  ],
+  "ชั้น B2": [
+    {"form": "ชั้น B2", "note": "even lower than ชั้น G; playful insult; underground", "level": "slang"}
+  ],
+  "ช่วยซัพพอร์ตผู้หญิงคนนี้หน่อยได้มั้ยคะ": [
+    {"form": "ช่วยซัพพอร์ตผู้หญิงคนนี้หน่อยได้มั้ยคะ", "note": "asks for support/cheer; playful request for help", "level": "slang"}
+  ],
+  "เทสมาก": [
+    {"form": "เทสมาก", "note": "exactly right; perfect match; on-type; on-spec", "level": "slang"}
+  ],
+  "เยี่ยวมาก": [
+    {"form": "เยี่ยวมาก", "note": "extremely good; can't contain excitement; strong hype", "level": "slang"}
+  ],
+  "เม้าแฟ่ด": [
+    {"form": "เม้าแฟ่ด", "note": "ranting fast; mouthy; talkative teasing", "level": "slang"}
+  ],
+  "ทุกคนเงียบ": [
+    {"form": "ทุกคนเงียบ", "note": "stay silent; don't reveal target; caption used before a reveal", "level": "slang"}
+  ],
+  "คุมกำเนิด": [
+    {"form": "คุมกำเนิด", "note": "scene-stealing; taking credit; got in first; blocked from happening", "level": "slang"}
+  ],
+  "โคตรเฉลย": [
+    {"form": "โคตรเฉลย", "note": "obviously revealed; already spoiled; too clear", "level": "slang"}
+  ],
+  "มองให้ลึก": [
+    {"form": "มองให้ลึก", "note": "trying to find good in bad; stretching positive reading", "level": "slang"}
+  ],
+  "ขอคนเข้าใจ": [
+    {"form": "ขอคนเข้าใจ", "note": "seeking sympathy; asks for someone on your side; light complaint", "level": "slang"}
+  ],
+  "ขอคนไม่เล่น": [
+    {"form": "ขอคนไม่เล่น", "note": "asks for seriousness; playfully wants real results", "level": "slang"}
+  ],
+  "คุณน้า": [
+    {"form": "คุณน้า", "note": "sentence filler; adds flair/drama", "level": "slang"}
+  ],
+  "แม่": [
+    {"form": "แม่", "note": "revered excellence; top person; called when someone outdoes themselves", "level": "slang"}
+  ],
+  "ตัวแม่": [
+    {"form": "ตัวแม่", "note": "outstanding; model; main exemplar; top in field", "level": "slang"}
+  ],
+  "ตัวมัม": [
+    {"form": "ตัวมัม", "note": "even better than ตัวแม่; top-tier", "level": "slang"}
+  ],
+  "ตัวมารดา": [
+    {"form": "ตัวมารดา", "note": "playful higher form of ตัวแม่; extremely good", "level": "slang"}
+  ],
+  "ตัวตึง": [
+    {"form": "ตัวตึง", "note": "standout; toughest/strongest in group; main contender", "level": "slang"}
+  ],
+  "ยืนหนึ่ง": [
+    {"form": "ยืนหนึ่ง", "note": "number one; unmatched; best in group", "level": "slang"}
+  ],
+  "ขมวดปิ้ง": [
+    {"form": "ขมวดปิ้ง", "note": "very attractive; vivid; strikingly good-looking", "level": "slang"}
+  ],
+  "อย่างเอา": [
+    {"form": "อย่างเอา", "note": "very cool/impressive; remarkable", "level": "slang"}
+  ],
+  "อิมแพคมาก": [
+    {"form": "อิมแพคมาก", "note": "big impact; strongly wowed or shocked; emotional punch; memorable", "level": "slang"}
+  ],
+  "อิมแพค": [
+    {"form": "อิมแพค", "note": "panic/shock; emotional jolt; strong impact; context-dependent", "level": "slang"}
+  ],
+  "เบียว": [
+    {"form": "เบียว", "note": "daydreaming; silly overthinking; acting delusional in a playful way", "level": "slang"}
+  ],
+  "บิด": [
+    {"form": "บิด", "note": "playfully changing angle; embellishing; playing up/down; context-dependent", "level": "slang"}
+  ],
+  "เดลูลู": [
+    {"form": "เดลูลู", "note": "delusional fantasizing; unrealistic self-belief; playful misreading", "level": "slang"},
+    {"form": "Delulu", "note": "English spelling of เดลูลู", "level": "slang"}
+  ],
+  "เสิร์ฟ": [
+    {"form": "เสิร์ฟ", "note": "serve; show up perfectly; teen praise", "level": "slang"}
+  ],
+  "อ่อม": [
+    {"form": "อ่อม", "note": "not fun; not hitting; failed; lowered energy; mild negative", "level": "slang"}
+  ],
+  "อ่อมเด่น": [
+    {"form": "อ่อมเด่น", "note": "energy dropped; bored; bad vibes; standout bad mood", "level": "slang"}
+  ],
+  "แฟ่ด": [
+    {"form": "แฟ่ด", "note": "a lot; intense; full-on; e.g. เม้าท์แฟ่ด / เม้าแฟ่ด", "level": "slang"}
+  ],
+  "เล่นกับระบบ": [
+    {"form": "เล่นกับระบบ", "note": "test waters; challenge rules/situation; try something risky", "level": "slang"}
+  ],
+  "จัดระบบ": [
+    {"form": "จัดระบบ", "note": "reprimand; put in line; correct someone; mild teen phrase", "level": "slang"}
+  ],
+  "จัดไป": [
+    {"form": "จัดไป", "note": "go for it; do it; proceed; enthusiastic agreement", "level": "slang"}
+  ],
+  "สาดไปสมาชิก": [
+    {"form": "สาดไปสมาชิก", "note": "encourage full participation; go all in; mild teen hype", "level": "slang"}
+  ],
+  "มองโบ๋": [
+    {"form": "มองโบ๋", "note": "ignore; cold-shoulder; not pay attention; dismissive", "level": "slang"}
+  ],
+  "ตุย": [
+    {"form": "ตุย", "note": "mild teen expression for bursting laughter; context-dependent; source also gives ตุย = เหนื่อย/ไม่ไหว in other lists", "level": "slang"}
+  ],
+  "ขิต": [
+    {"form": "ขิต", "note": "laughing hard; can't continue; bursting laughter", "level": "slang"}
+  ],
+  "จะบ้า": [
+    {"form": "จะบ้า", "note": "mild exclamation for surprise/funny scene; not necessarily insulting", "level": "slang"}
+  ],
+  "ตุ้ยดุ๋ย": [
+    {"form": "ตุ้ยดุ๋ย", "note": "slightly confused/silly scene; vague teen meme; context-dependent", "level": "slang"}
+  ],
+  "นอย": [
+    {"form": "นอย", "note": "worried; bothered; upset; pouty", "level": "slang"},
+    {"form": "นอยด์", "note": "spelling variant of นอย", "level": "slang"}
+  ],
+  "ช็อตฟีล": [
+    {"form": "ช็อตฟีล", "note": "shocked; feeling cut off; sudden mood ruin", "level": "slang"}
+  ],
+  "จะหลุด": [
+    {"form": "จะหลุด", "note": "can't hold laughter; about to crack up", "level": "slang"}
+  ],
+  "เอาให้โฮ่ง": [
+    {"form": "เอาให้โฮ่ง", "note": "make something really stand out; request for full-on praise", "level": "slang"}
+  ],
+  "2/10": [
+    {"form": "2/10", "note": "playful grading joke; can mean good/cute/cool depending context; sarcasm possible", "level": "slang"}
+  ],
+  "ดีย์": [
+    {"form": "ดีย์", "note": "mild teen verdict meaning good/cute; often playful grading slang", "level": "slang"}
+  ],
+  "Slay mama! 10": [
+    {"form": "Slay mama! 10", "note": "very impressive; perfect score; hype praise", "level": "slang"},
+    {"form": "Slay mama", "note": "short form of Slay mama! 10", "level": "slang"}
+  ],
+  "ปังมากแม่": [
+    {"form": "ปังมากแม่", "note": "very good; excellent; full hype", "level": "slang"}
+  ],
+  "ปังไม่ไหว": [
+    {"form": "ปังไม่ไหว", "note": "so good/impressive it can't handle it; exceeds expectations", "level": "slang"}
+  ],
+  "ปังเกินต้าน": [
+    {"form": "ปังเกินต้าน", "note": "too good to resist; can't restrain excitement", "level": "slang"}
+  ],
+  "มากแม่": [
+    {"form": "มากแม่", "note": "way too much; a lot; exaggerated intensifier; hype", "level": "slang"}
+  ],
+  "มากเวอร์": [
+    {"form": "มากเวอร์", "note": "way too much; exaggerated intensifier", "level": "slang"}
+  ],
+  "เวอร์": [
+    {"form": "เวอร์", "note": "over-the-top; exaggerated; dramatic", "level": "slang"}
+  ],
+  "สุดปัง": [
+    {"form": "สุดปัง", "note": "maximum goodness; eye-catching; stunning", "level": "slang"}
+  ],
+  "เริสมาก": [
+    {"form": "เริสมาก", "note": "spelling variant hype for เริ่ดมาก; very good", "level": "slang"},
+    {"form": "เริสสส", "note": "spelling variant hype; drawn-out praise", "level": "slang"}
+  ],
+  "ต๊าช": [
+    {"form": "ต๊าช", "note": "extremely good/liked; intense praise", "level": "slang"}
+  ],
+  "ต๊าซ": [
+    {"form": "ต๊าซ", "note": "wow; extremely good; exciting", "level": "slang"}
+  ],
+  "ต๊าซแตก": [
+    {"form": "ต๊าซแตก", "note": "Gen Z/Gen Alpha intensifier; extremely good/excited", "level": "slang"}
+  ],
+  "เท่สับ": [
+    {"form": "เท่สับ", "note": "really cool/stylish; intensified เท่", "level": "slang"}
+  ],
+  "คูล": [
+    {"form": "คูล", "note": "cool; stylish; different; loanword used by teens", "level": "slang"}
+  ],
+  "โคตรคูล": [
+    {"form": "โคตรคูล", "note": "extremely cool/unique", "level": "slang"}
+  ],
+  "ใจพัง": [
+    {"form": "ใจพัง", "note": "heartbroken; emotionally crushed", "level": "slang"}
+  ],
+  "ใจพังยับ": [
+    {"form": "ใจพังยับ", "note": "heartbroken harder; emotional wreck", "level": "slang"}
+  ],
+  "เขินตัวบิด": [
+    {"form": "เขินตัวบิด", "note": "embarrassed to the point body contorts; shy", "level": "slang"}
+  ],
+  "ใจเจ็บ": [
+    {"form": "ใจเจ็บ", "note": "hurt feelings; emotional pain; mild insult tone possible", "level": "slang"}
+  ],
+  "เอ๋อ": [
+    {"form": "เอ๋อ", "note": "confused; blanked; briefly spacing out", "level": "slang"}
+  ],
+  "เอ๋อแดก": [
+    {"form": "เอ๋อแดก", "note": "Gen Z/Gen Alpha confusion intensifier; totally spaced out", "level": "slang"}
+  ],
+  "ไม่เก็ท": [
+    {"form": "ไม่เก็ท", "note": "joke didn't land; didn't understand; disappointed at failed humor", "level": "slang"}
+  ],
+  "งงตาแตก": [
+    {"form": "งงตาแตก", "note": "very confused; eyes popping; can't process", "level": "slang"}
+  ],
+  "งงขั้นสุด": [
+    {"form": "งงขั้นสุด", "note": "maximum confusion", "level": "slang"}
+  ],
+  "งงเด้": [
+    {"form": "งงเด้", "note": "confused; spelling variant of งงไปเลย/งงแด้; teen exclamation", "level": "slang"}
+  ],
+  "แบบใหม่แบบสับ": [
+    {"form": "แบบใหม่แบบสับ", "note": "new but sharp; confident reset; can move on easily", "level": "slang"}
+  ],
+  "แบบตะโกน": [
+    {"form": "แบบตะโกน", "note": "extremely; shouting intensifier; e.g. อร่อยแบบตะโกน", "level": "slang"}
+  ],
+  "แม๊": [
+    {"form": "แม๊", "note": "hit teen callout; context-dependent; verified current trend term", "level": "slang"}
+  ],
+  "คนสวยขา": [
+    {"form": "คนสวยขา", "note": "friendly compliment; attractive person; ขา softens tone", "level": "slang"}
+  ],
+  "ลาบูต๊อง": [
+    {"form": "ลาบูต๊อง", "note": "playful mispronunciation of Christian Louboutin; teen meme name", "level": "slang"}
+  ],
+  "เฟื่อน": [
+    {"form": "เฟื่อน", "note": "blend of เพื่อน + แฟน; friendship-romance in-between; situationship-like", "level": "slang"}
+  ],
+  "คุณพรี่": [
+    {"form": "คุณพรี่", "note": "cute address for พี่; playful drawn-out form", "level": "slang"}
+  ],
+  "อรุ่มเจ๊าะ": [
+    {"form": "อรุ่มเจ๊าะ", "note": "playful embarrassed sweet smile; shy affectionate expression", "level": "slang"}
+  ],
+  "เหมียนหมา": [
+    {"form": "เหมียนหมา", "note": "playful negative reaction; 'not good-looking like a dog'; mild insult in joking context", "level": "slang"}
+  ],
+  "สู่ขิต": [
+    {"form": "สู่ขิต", "note": "playful phrase roughly meaning 'go die'; teen meme filler; use only jokingly", "level": "slang"}
+  ],
+  "ใจผมสลายฮะมุง": [
+    {"form": "ใจผมสลายฮะมุง", "note": "meme hyperbole; heart shattered to dust; emotional flair", "level": "slang"}
+  ],
+  "โว้ก": [
+    {"form": "โว้ก", "note": "woke; socially conscious; used in teen/online discussion", "level": "slang"}
+  ],
+  "สมองไหล": [
+    {"form": "สมองไหล", "note": "flushed/confused; too into something; can't think; meme expression", "level": "slang"}
+  ],
+  "แพ้เสียงในหัว": [
+    {"form": "แพ้เสียงในหัว", "note": "blurting out words in head; can't keep inner dialogue quiet", "level": "slang"}
+  ],
+  "เต็มคาราเบล": [
+    {"form": "เต็มคาราเบล", "note": "totally mixed up/full; everything stirred together; viral meme phrase", "level": "slang"}
+  ],
+  "แน่นะวิ": [
+    {"form": "แน่นะวิ", "note": "playful check: 'are you sure?'; meme intensifier", "level": "slang"}
+  ],
+  "เอาปากกามาวง": [
+    {"form": "เอาปากกามาวง", "note": "circle exactly what's wrong; tell me precisely; teen meme phrase", "level": "slang"}
+  ],
+  "ทบทวน888": [
+    {"form": "ทบทวน888", "note": "review/reset life joke; often meme after embarrassing moment", "level": "slang"},
+    {"form": "ทบทวน 888", "note": "spaced spelling variant of ทบทวน888", "level": "slang"}
+  ],
+  "วอดส์": [
+    {"form": "วอดส์", "note": "confused; 'what just happened?'; teen meme spelling", "level": "slang"}
+  ],
+  "โหม่กูยอมแล้ว": [
+    {"form": "โหม่กูยอมแล้ว", "note": "mild surrender; can't deny it; giving up argument", "level": "slang"}
+  ],
+  "อัปปรี": [
+    {"form": "อัปปรี", "note": "mild teasing insult; someone is unlovable/not good; use only with close friends", "level": "slang"}
+  ],
+  "เท": [
+    {"form": "เท", "note": "dumped; left hanging; no-show; called off; mild social slang", "level": "slang"}
+  ],
+  "ตุ๋ยตุ้ย": [
+    {"form": "ตุ๋ยตุ้ย", "note": "mild insult; can't handle it; not impressive; teen teasing", "level": "slang"}
+  ],
+  "กาก": [
+    {"form": "กาก", "note": "mild insult; lousy; low quality", "level": "slang"}
+  ],
+  "กะโหลก": [
+    {"form": "กะโหลก", "note": "mild insult; silly; not smart; playful teasing", "level": "slang"}
+  ],
+  "กะโหลกกะลา": [
+    {"form": "กะโหลกกะลา", "note": "playful insult; silly; not bright; close-friends teasing", "level": "slang"}
+  ],
+  "ไม่ไหว": [
+    {"form": "ไม่ไหว", "note": "can't handle; not good; failed; too much", "level": "slang"}
+  ],
+  "ห่วย": [
+    {"form": "ห่วย", "note": "mild insult; lousy; poor quality", "level": "slang"}
+  ],
+  "บ้ง": [
+    {"form": "บ้ง", "note": "failed; not good; messed up; work not passing", "level": "slang"}
+  ],
+  "บูด": [
+    {"form": "บูด", "note": "failed; poor output; not meeting standards", "level": "slang"}
+  ],
+  "พัง": [
+    {"form": "พัง", "note": "ruined; failed; can't be saved; mild negative", "level": "slang"}
+  ],
+  "เจ๊ง": [
+    {"form": "เจ๊ง", "note": "failed; broken; closed down; lost out", "level": "slang"}
+  ],
+  "แป้ก": [
+    {"form": "แป้ก", "note": "flop; joke didn't work; not viral; failed", "level": "slang"}
+  ],
+  "นก": [
+    {"form": "นก", "note": "missed; let down; didn't get what wanted; disappointment", "level": "slang"}
+  ],
+  "ติงต๊อง": [
+    {"form": "ติงต๊อง", "note": "sloppy; playfully messy; not quite right", "level": "slang"}
+  ],
+  "เผางาน": [
+    {"form": "เผางาน", "note": "sloppy work; half-baked; just getting it done", "level": "slang"}
+  ],
+  "ไฟไหม้": [
+    {"form": "ไฟไหม้", "note": "hurry; last-minute panic; make it quickly", "level": "slang"}
+  ],
+  "ดอง": [
+    {"form": "ดอง", "note": "stalled; left hanging; not pursued; not continued", "level": "slang"}
+  ],
+  "จุก": [
+    {"form": "จุก", "note": "stuck; can't answer; hurt; can't express; mild emotional slang", "level": "slang"}
+  ],
+  "เกรียน": [
+    {"form": "เกรียน", "note": "mischievous; rowdy; mild teasing; naughty teen", "level": "slang"}
+  ],
+  "ปลวก": [
+    {"form": "ปลวก", "note": "mild insult; nosy; bothers others; attention-seeking", "level": "slang"}
+  ],
+  "หน้าเงือก": [
+    {"form": "หน้าเงือก", "note": "mild insult about appearance; not good-looking; teen teasing", "level": "slang"}
+  ],
+  "เชย": [
+    {"form": "เชย", "note": "old-fashioned; outdated; uncool; awkwardly trying", "level": "slang"}
+  ],
+  "มุ้งมิ้ง": [
+    {"form": "มุ้งมิ้ง", "note": "cute; bright; softly adorable", "level": "slang"}
+  ],
+  "ตะมุตะมิ": [
+    {"form": "ตะมุตะมิ", "note": "cute; harmlessly adorable; tiny fidgety cuteness", "level": "slang"}
+  ],
+  "แอ๊บแบ๊ว": [
+    {"form": "แอ๊บแบ๊ว", "note": "playfully faking innocence/cuteness", "level": "slang"}
+  ],
+  "ปวดตับ": [
+    {"form": "ปวดตับ", "note": "touched; pained; emotionally overwhelmed by cuteness/drama", "level": "slang"}
+  ],
+  "ปล่อยจอย": [
+    {"form": "ปล่อยจอย", "note": "relax; let go; enjoy without overthinking", "level": "slang"}
+  ],
+  "ปิ๊ง": [
+    {"form": "ปิ๊ง", "note": "suddenly liked; drawn to someone; idea popped into head", "level": "slang"}
+  ],
+  "งับ": [
+    {"form": "งับ", "note": "cute/friendly sentence-ender; soft agreement; yes; context-dependent", "level": "slang"},
+    {"form": "ง่ะ", "note": "spelling variant of งับ", "level": "slang"},
+    {"form": "แง", "note": "playful/cute spelling variant; source also uses แงบ/แง๊บ in playful lines", "level": "slang"},
+    {"form": "แง๊บ", "note": "playful cute spelling variant; close-friends flavor", "level": "slang"}
+  ],
+  "ค๊าบ": [
+    {"form": "ค๊าบ", "note": "playful shortened male particle; variant of ครับ/คับ", "level": "slang"},
+    {"form": "ค๊าบบบ", "note": "drawn-out spelling variant of ค๊าบ", "level": "slang"},
+    {"form": "ค๊ะ", "note": "playful spelling variant of casual particle; friendly tone", "level": "slang"}
+  ],
+  "จ๋า": [
+    {"form": "จ๋า", "note": "affectionate address; dear; sweetheart; child/pet/close person", "level": "slang"}
+  ],
+  "ที่รัก": [
+    {"form": "ที่รัก", "note": "affectionate address; dear; sweetheart; used with loved one or close person", "level": "slang"}
+  ],
+  "หวานใจ": [
+    {"form": "หวานใจ", "note": "affectionate address; sweetheart; darling", "level": "slang"}
+  ],
+  "คนดี": [
+    {"form": "คนดี", "note": "soft affectionate address; good person; suggested address term in teen slang lists", "level": "slang"}
+  ],
+  "เบบ": [
+    {"form": "เบบ", "note": "baby/babe; affectionate address; friendly or romantic depending context", "level": "slang"},
+    {"form": "เบบี๋", "note": "spelling variant of เบบ; cute address", "level": "slang"},
+    {"form": "บี๋", "note": "short affectionate address; cute address variant", "level": "slang"}
+  ],
+  "Pookie": [
+    {"form": "Pookie", "note": "affectionate address; cute person; partner; used in teen slang", "level": "slang"}
+  ],
+  "Babe": [
+    {"form": "Babe", "note": "affectionate address; baby/babe; friend or partner", "level": "slang"}
+  ],
+  "Bestie": [
+    {"form": "Bestie", "note": "close friend; trusted pal", "level": "slang"}
+  ],
+  "Bro": [
+    {"form": "Bro", "note": "friend; brother; close teen address", "level": "slang"}
+  ],
+  "Brother": [
+    {"form": "Brother", "note": "close teen address; friend; brother", "level": "slang"}
+  ],
+  "Sis": [
+    {"form": "Sis", "note": "sister; close teen address; friend", "level": "slang"}
+  ],
+  "Main Character": [
+    {"form": "Main Character", "note": "seeing life as protagonist; self-styled main-character vibe", "level": "slang"}
+  ],
+  "NPC": [
+    {"form": "NPC", "note": "non-player character; passive/routine person; mild teasing", "level": "slang"}
+  ],
+  "Rizz": [
+    {"form": "Rizz", "note": "charisma; flirting skill; social attractiveness", "level": "slang"}
+  ],
+  "Aura": [
+    {"form": "Aura", "note": "vibe; presence; aura check; aura +1000 style praise", "level": "slang"}
+  ],
+  "ออร่าเบอร์ใหญ่มากกก": [
+    {"form": "ออร่าเบอร์ใหญ่มากกก", "note": "astronomical aura; huge good vibe; hyperbole", "level": "slang"}
+  ],
+  "Gyatt": [
+    {"form": "Gyatt", "note": "internet hype reaction; often expressing wow; use context-sensitively", "level": "slang"}
+  ],
+  "Bussin’": [
+    {"form": "Bussin’", "note": "really good; especially food; excellent; hype", "level": "slang"},
+    {"form": "Bussin", "note": "spelling variant of Bussin’", "level": "slang"}
+  ],
+  "No Cap": [
+    {"form": "No cap", "note": "no lie; honestly; for real", "level": "slang"}
+  ],
+  "Frfr": [
+    {"form": "Frfr", "note": "for real for real; emphasizes honesty", "level": "slang"}
+  ],
+  "Fact": [
+    {"form": "Fact", "note": "true; agreed; no lie; verified", "level": "slang"}
+  ],
+  "Bet": [
+    {"form": "Bet", "note": "okay; agreed; let's do it; ready", "level": "slang"}
+  ],
+  "Slay": [
+    {"form": "Slay", "note": "doing great; looks amazing; strong praise", "level": "slang"}
+  ],
+  "Ate": [
+    {"form": "Ate", "note": "did perfectly; killed it; praise", "level": "slang"}
+  ],
+  "Mid": [
+    {"form": "Mid", "note": "average; mediocre; not impressive; mild negative", "level": "slang"}
+  ],
+  "Nah": [
+    {"form": "Nah", "note": "no; not for me; rejection", "level": "slang"}
+  ],
+  "Cringe": [
+    {"form": "Cringe", "note": "awkward; embarrassing; second-hand embarrassing; mild negative", "level": "slang"}
+  ],
+  "Sus": [
+    {"form": "Sus", "note": "suspicious; questionable; mild teasing", "level": "slang"}
+  ],
+  "Vibe": [
+    {"form": "Vibe", "note": "atmosphere; feeling; mood; matching style", "level": "slang"}
+  ],
+  "Vibe check": [
+    {"form": "Vibe check", "note": "checking mood/feeling; evaluating atmosphere", "level": "slang"}
+  ],
+  "Tea": [
+    {"form": "Tea", "note": "gossip; news; drama; inside info", "level": "slang"}
+  ],
+  "Spill": [
+    {"form": "Spill", "note": "tell; reveal; share gossip", "level": "slang"}
+  ],
+  "Spill the tea": [
+    {"form": "Spill the tea", "note": "tell all; share gossip/drama", "level": "slang"}
+  ],
+  "Cancel": [
+    {"form": "Cancel", "note": "reject publicly; stop supporting; mild accountability slang", "level": "slang"}
+  ],
+  "Stan": [
+    {"form": "Stan", "note": "superfan; huge fan; loyal supporter", "level": "slang"}
+  ],
+  "Situationship": [
+    {"form": "Situationship", "note": "unclear relationship; between friend and romantic; not official", "level": "slang"}
+  ],
+  "Red Flag": [
+    {"form": "Red flag", "note": "warning sign; problematic sign", "level": "slang"}
+  ],
+  "Green Flag": [
+    {"form": "Green flag", "note": "good sign; healthy sign", "level": "slang"}
+  ],
+  "Ghost": [
+    {"form": "Ghost", "note": "suddenly disappear; stop replying; no response", "level": "slang"}
+  ]
+}

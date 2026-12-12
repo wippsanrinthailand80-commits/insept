@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Keep source repo clean; choose which single artifact under release/ to add.
+# Built scratch checkpoints / failed recovery partials
+/scratch_large_model.pt
+/scratch_large_model.pt.download
+/scratch_large_model_recovered.pt
+/scratch_large_model_recovered2.pt
+/scratch_large_model_salvaged.pt
+/scratch_large_model_gpt2*
+/insept_fp16.gguf
+/tiny_model/model.pt
+/tiny_model_gpu.pt
+
+# Regenerable large research harvests (keep scripts + curated vocab instead)
+/data/found_thai.txt
+/data/found_english.txt
+/data/baseline_qwen_tokenizer.json
+
+# Combined synthetic generated corpora can be rebuilt; add if desired.
+# data/seed_corpus.txt
+# data/enriched_corpus.txt
