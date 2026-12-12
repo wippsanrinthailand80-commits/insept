@@ -1,0 +1,22 @@
+{
+  "thai": {
+    "unique": 145240,
+    "rejected": 0,
+    "sources": [
+      "/sdcard/thai_dialect_raw.txt",
+      "data/thai_vocab_all.txt"
+    ],
+    "out": "data/thai_vocab_rp.txt"
+  },
+  "english": {
+    "unique": 632040,
+    "rejected": 0,
+    "sources": [
+      "/sdcard/english_words_all.txt",
+      "/sdcard/english_words_raw.txt",
+      "data/english_vocab_30000.txt"
+    ],
+    "out": "data/english_vocab_rp.txt"
+  },
+  "note": "Deterministic dedup + filtering only. No LLM validation, no license/provenance clearance, no claim these are error-free. Review regional dialect entries manually."
+}

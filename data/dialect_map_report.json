@@ -1,0 +1,14 @@
+{
+  "map_source": "/sdcard/thai_dialect_map.json",
+  "regions": {
+    "standard": 20,
+    "northern": 37,
+    "isan": 25,
+    "southern": 31
+  },
+  "dialect_tokens_seen": 113,
+  "new_appended": 9,
+  "rejected": 0,
+  "thai_vocab_total": 145249,
+  "note": "Slash variants split + NFC + Thai-script filter + dedupe. No LLM validation of meaning/branch/region accuracy; review dialect entries manually."
+}

@@ -1,31 +1,30 @@
 {
-  "model": "byte-level BPE",
+  "name": "insept",
+  "version": 2,
+  "architecture": "byte-level BPE",
   "vocab_size": 65636,
   "languages": [
     "th",
     "en"
   ],
-  "special_tokens": [
-    "[PAD]",
-    "[UNK]",
-    "[BOS]",
-    "[EOS]",
-    "[CLS]",
-    "[SEP]",
-    "[MASK]",
-    "<|user|>",
-    "<|assistant|>",
-    "<|system|>",
-    "<|end|>",
-    "<|image|>",
-    "<|action|>",
-    "<|poem|>",
-    "<|markdown|>"
+  "dialects": [
+    "northern/lanna",
+    "isan",
+    "southern",
+    "standard"
   ],
+  "trained_from_scratch": true,
   "corpus": [
     "data/seed_corpus.txt",
-    "data/enriched_corpus.txt"
+    "data/enriched_corpus.txt",
+    "data/thai_vocab_rp.txt",
+    "data/english_vocab_rp.txt"
   ],
-  "emoji_tokens": 100,
-  "note": "Tokenizer trained on Thai/English word lists + synthetic compounds, poems, and expressive roleplay lines. Emojis are single non-special added tokens. Retrain on real dialogue data for a production model."
+  "thai_words": 145249,
+  "english_words": 632040,
+  "thai_tokens_per_word": 4.803,
+  "english_tokens_per_word": 2.232,
+  "roundtrip_verified": true,
+  "sha256": "fb5dd028e1e11f376a5f91f1351a0a721260c27f2c23c1bad42e52513aa8ca05",
+  "note": "v2 trained from scratch on 777k TH+EN words (incl. regional dialects + Lanna script) plus previous corpora. Old tokenizer saved as tokenizer_v1_superseded.json."
 }
