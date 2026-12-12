@@ -15,16 +15,25 @@ What does **not** work yet: reliable fluency, factual Q&A, content safety, long 
 ```text
 insept_FP16.gguf              376,921,248 bytes   mixed FP16/FP32 GGUF, original scratch checkpoint
 insept_Q4_K_M.gguf            129,286,016 bytes   Q4_K_M GGUF, original scratch checkpoint
+insept_1b.pt                  ~1.99 GB            ~1B dense scratch checkpoint (995,312,640 params)
+insept_1b_f16.gguf            1,996,693,152 bytes  llama.cpp F16/F32-mixed GGUF of insept_1b (341 tensors, ctx 256)
 insept_QA_scratch_93m.pt      ~370.8 MB           raw FP32 Q&A scratch checkpoint
 insept_QA_scratch_93m_meta.json                   Q&A config + metrics + provenance
 tokenizer.json                                    custom tokenizer inside GGUF; separate copy on HF
+quantized/scratch_large_model_gpt2_Q8_0.gguf      189.43 MiB
+quantized/scratch_large_model_gpt2_Q4_K_M.gguf    119.34 MiB
+quantized/insept_QA_scratch_93m_fp16_Q8_0.gguf     94.81 MiB
+quantized/insept_QA_scratch_93m_fp16_Q4_K_M.gguf   60.83 MiB
 ```
+- `insept_1b`: **995,312,640 params**, `dim=1536`, `layers=28`, `heads=12`, `seq=256`, FP16 weights, dense `ScratchGPT` (**not MoE**). Trained 30 SGD steps on T4 → undertrained toy, not a useful assistant. Its GGUF is validated by llama.cpp's GGUF reader (`general.name=insept_1b`, arch `gpt2`, 341 tensors).
+- The 4 `quantized/*` files are **integer block quants** (`Q8_0`, `Q4_K_M`) of the dense 186M and 93M models, not IEEE FP8/FP4; Q8_0 load + generation verified in `llama-server`. Low-bit = smaller/faster, **not smarter**.
+- The **sparse MoE** model (`src/scratch_moe.py`, `ScratchMoEGPT`, 4 experts/top-1, **356,310,576 params**) was trained 100 steps on T4 but its checkpoint lived only on the Colab runtime: **not saved locally, not published**. `src/moe.py` is output-level MoE over two dense checkpoints (router only, no weight merge).
 - FP16 = **mixed FP16/FP32** (`llama.cpp --outtype f16`); verified `50 FP16 + 99 FP32`, not pure FP16.
 - `insept_Q4_K_M.gguf`, `insept_FP16.gguf`, and Q&A checkpoint are **separate checkpoints**, **not merged**.
 - Original checkpoint is **salvaged/incomplete**: `head.weight` was injected/tied; full original remote checkpoint wasn’t retrieved; `tok.weight` + recovered tensors; no faithful complete checkpoint. 
 - Q&A checkpoint `ScratchGPT`, `vocab=65,636`, `dim=512`, `layers=8`, `heads=8`, `seq=512`, `params=92,693,504`, `epochs=1`, real Q&A data, `val_loss=0.18612` **LM loss only**.
 - `val_loss` ≠ Q&A correctness. Actual generated Q&A evaluation `n=50`, `exact_match=0`, `token_f1=0.00428`, no abstention/citations, no safety + human + hallucination eval.
-- Existing `insept` GGUF artifacts are **original scratch checkpoint**, not Q&A or MoE upgrades.
+- `insept_FP16` / `insept_Q4_K_M` / `insept_1b_f16` are **separate dense checkpoints**, not Q&A or MoE upgrades. `quantized/insept_QA_*` are quants of the separate Q&A checkpoint.
 
 **GitHub release Q4_K_M:** tag `insept-demo`, artifact `insept_Q4_K_M.gguf`.  
 **HF Q4 filename:** `insept_Q4_K_M.gguf`.
