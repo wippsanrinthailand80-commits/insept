@@ -309,9 +309,25 @@ Q&A raw checkpoint aren’t same architecture.
 contexts**; does not combine KV values or embeddings. Real original + Q&A test:
 `same_vocab_size=true`, `shared_state_merge_possible=false`; output generated
 but remains toy/gibberish. `vocab_split` partitions output logits, **not**
-vocabulary knowledge; output quality not proven. **MoE** would need new router +
-expert wrapping + matching dimensions + training; plain logit ensemble isn’t
-“one model represents entire vocabulary.”
+vocabulary knowledge; output quality not proven. **MoE is implemented as output-level mixture-of-experts** in `src/moe.py`
+(`MoEOutput`, `PromptRouter`, `combine_experts`, `train_router`, `mode=soft/top1`):
+- two **frozen** checkpoint experts + shared output vocabulary
+- learned query-conditioned router, query features
+- `weighted output logits` or `top1` expert
+- `scripts/train_moe_router.py` trains router only
+- targets `preferred_expert` **or** score `prediction_a` + `prediction_b` +
+  `reference` with token F1
+- saves `insept_moe_router.pt`; real output quality not proven
+
+Example:
+```python
+moe = MoEOutput(original, qa, "insept_moe_router.pt", mode="soft")
+answer, weights = moe.generate_text("What is...?", tok)
+```
+Router trained on actual query→which-expert-was-better data; experts aren’t
+jointly retrained. **Proper transformer MoE** would need matching hidden
+dimensions OR adapters + new `MoEFFN` + experts trained jointly + router
+balancing + checkpoint conversion; this isn’t checkpoint weight merging.
 
 ## Real from-scratch weights (demo) vs your real AI
 
