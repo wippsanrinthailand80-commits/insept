@@ -1,7 +1,7 @@
 # `insept` real Q&A experiment (from scratch on Colab T4)
 
 ## Claim boundary
-A **real** 1-epoch scratch Q&A run was performed. **Not** a useful/real-quality assistant. Low train + LM-validation loss does not mean correct Q&A, factuality, hallucination resistance, safety, or TH/EN fluency. Held-out **generated-answer** evaluation was separately run and was poor. No checkpoint retrieved locally + no public HF update + no production claims.
+A **real** 1-epoch scratch Q&A run was performed. **Not** a useful/real-quality assistant. Low train + LM-validation loss does not mean correct Q&A, factuality, hallucination resistance, safety, or TH/EN fluency. Held-out **generated-answer** evaluation was separately run and was poor. The reproducible checkpoint is uploaded **separately** to public experimental HF `insept`; it is **not merged** into `insept_FP16` / `insept_Q4_K_M`, not checkpoint-weight merging, and no production claims.
 
 ## Real dataset
 Sources + provenance `data/DATASET_SOURCES.md`, generated `data/conversations_qa.jsonl` (untracked).
@@ -66,7 +66,7 @@ No generated-answer evaluation of faithfulness + relevance + hallucination + saf
 - `scripts/evaluate_qa.py`
 - `notebooks/train_qa_from_scratch_colab.ipynb`
 - `src/chat_masking.py`, `insept_chat`, `retrieval`, `content_moderation`, `grounding`
-- Checkpoint remained remote; session stopped; not published. Existing public `insept` HF remains earlier experimental toy.
+- Checkpoint `insept_QA_scratch_93m.pt` + metadata + tokenizer uploaded to HF `Jjanklsmom/insept`. Reproduction `val_loss=0.186134`. Checkpoint format `ScratchGPT`; `ScratchGPTKV` strict-load verified. `scripts/export_scratch_to_gguf.py` can convert separately; no Q&A GGUF uploaded. Existing `insept_FP16` + `insept_Q4_K_M` remain separate original experimental checkpoint artifacts.
 
 ## Next run to become truly Q&A
 ```text
@@ -78,3 +78,12 @@ real curated TH+EN Q&A/instruction data with correct answers + source support
 + longer context + retrieval + verification + moderation + eval + checkpoint save/transfer verified
 + OR restart permitted route on pretrained base + LoRA/QLoRA (excluded by user choice here)
 ```
+
+
+### HF artifact
+```text
+insept_QA_scratch_93m.pt
+insept_QA_scratch_93m_meta.json
+tokenizer.json
+```
+`insept_QA_scratch_93m.pt` raw FP32 checkpoint + metadata; no merge.
