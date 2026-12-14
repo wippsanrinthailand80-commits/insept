@@ -17,12 +17,14 @@ instead of silently training on the wrong span.
 
 ## T4 budgets (16 GB, free Colab)
 
-| Knobs | Effective batch | Approx. step time | 1,000 steps |
-| --- | --- | --- | --- |
-| `--batch-size 4 --grad-accum 4` | 16 | ~2.5–4 s | ~45–70 min |
-| `--batch-size 2 --grad-accum 8` | 16 | ~2–3 s | ~35–55 min |
-| `--batch-size 8 --grad-accum 2` | 16 | OOM risk at seq 2048 | — |
+| Knobs | Effective batch | Tokens/step | Approx. step time | 600 steps |
+| --- | --- | --- | --- | --- |
+| `--batch-size 4 --grad-accum 4` | 16 | 32,768 | ~10–16 s | ~1.7–2.7 h |
+| `--batch-size 2 --grad-accum 8` | 16 | 32,768 | ~9–15 s | ~1.5–2.5 h |
+| `--batch-size 8 --grad-accum 2` | 16 | 32,768 | OOM risk at seq 2048 | — |
 
+~1,000 steps ≈ 3–4.5 h on a free T4. Free Colab can disconnect before that;
+`--max-steps 600 --save-every 150` is the notebook default for a reason.
 Real numbers vary with Colab host, tokenizer output length and CPU padding.
 The notebook prints elapsed minutes every 25 optimizer steps.
 
