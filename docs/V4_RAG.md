@@ -22,6 +22,25 @@ question
                     answer + citation-ID integrity check
 ```
 
+## Task type: text-to-text (not free-form text generation)
+
+This pipeline is a **text-to-text** system: it takes a question plus retrieved
+context and returns a grounded answer with citations. That is a different job
+from the rest of the repo, which builds **text generators** (next-token
+continuation: `src/insept_chat.py`, GGUF/llama.cpp, roleplay formatting).
+
+| | text generator (rest of repo) | text-to-text RAG (this pipeline) |
+| --- | --- | --- |
+| input | a prompt / chat prefix | a question + retrieved documents |
+| output | free-form continuation | answer restricted to context, with `[source:ID]` |
+| failure mode | gibberish, drift, hallucinated facts | abstain, wrong retrieval, unsupported citation |
+| quality signal | fluency / LM loss | recall@k, citation validity, abstention |
+
+The generator backend inside the pipeline (`echo`, `insept`, `transformers`)
+is a component, not the system: retrieval runs first, and the generator never
+sees the raw index. A stronger generator improves wording; it does not fix
+retrieval, and retrieval does not create knowledge the model lacks.
+
 ## Modules
 
 | Path | Role |

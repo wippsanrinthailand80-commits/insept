@@ -295,12 +295,14 @@ def main() -> None:
 
     model = ScratchGPT(mcfg["vocab_size"], dim, layers, heads, seq, grad_checkpointing=args.grad_checkpointing).to(device)
     n_params = sum(p.numel() for p in model.parameters())
-    print(f"[v4] params={n_params:,} ({n_params/1e6:.1f}M) random init, from scratch, grad_checkpointing={args.grad_checkpointing}")
+    print(f"[v4] params={n_params:,} ({n_params/1e6:.1f}M) FROM SCRATCH: random init (std=0.02), "
+          f"no pretrained weights, no LoRA/adapters, grad_checkpointing={args.grad_checkpointing}")
+    print(f"[v4] expected first-step loss ~= ln(vocab) = {math.log(mcfg['vocab_size']):.3f} (random-init signature)")
 
     if args.resume and Path(args.resume).exists():
         ck = torch.load(args.resume, map_location="cpu", weights_only=True, mmap=True)
         model.load_state_dict(ck["model"], strict=True)
-        print(f"[v4] resumed weights from {args.resume} (step={ck.get('step')})")
+        print(f"[v4] resumed OUR scratch weights from {args.resume} (step={ck.get('step')}); still from-scratch training, not fine-tuning")
 
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.01, betas=(0.9, 0.95))
     use_amp = device == "cuda"
@@ -318,6 +320,7 @@ def main() -> None:
     best_val = float("inf")
     global_step = 0
     micro = 0
+    first_loss_logged = False
     t0 = time.time()
     model.train()
     opt.zero_grad(set_to_none=True)
@@ -357,6 +360,14 @@ def main() -> None:
             scaler.scale(loss).backward()
             epoch_loss += float(loss) * args.grad_accum
             seen += 1
+            if not first_loss_logged:
+                first_loss = float(loss) * args.grad_accum
+                expected = math.log(vocab_size)
+                print(f"[v4] first loss={first_loss:.3f} (random-init expectation ~{expected:.2f}); "
+                      f"from-scratch check {'OK' if first_loss >= expected - 2.0 or args.resume else 'SUSPICIOUS'}")
+                if first_loss < expected - 2.0 and not args.resume:
+                    print("[v4][WARN] loss is far below random-init expectation — verify no pretrained weights are being loaded")
+                first_loss_logged = True
 
             if micro % args.grad_accum == 0:
                 current_lr = lr_at(global_step, total_steps, args.warmup_steps, args.lr)

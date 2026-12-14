@@ -7,6 +7,31 @@ What does **not** work yet: reliable fluency, factual Q&A, content safety, long 
 **Public experimental model:** `https://huggingface.co/Jjanklsmom/insept`  
 **Source repo (public):** `https://github.com/wippsanrinthailand80-commits/insept`
 
+### Open weights (HF)
+
+All artifacts are public and not gated: `https://huggingface.co/Jjanklsmom/insept`
+
+```bash
+hf download Jjanklsmom/insept insept_v3.pt --local-dir weights
+hf download Jjanklsmom/insept insept_Q4_K_M.gguf --local-dir weights   # llama.cpp
+```
+
+| File | Size | Notes |
+| --- | --- | --- |
+| `insept_v3.pt` | 356 MB | 186,266,112 params, seq 512, v2 tokenizer — loads with `src/scratch_kv_cache.load_kv_model` |
+| `insept_Q4_K_M.gguf` / `insept_FP16.gguf` | 129 MB / 377 MB | llama.cpp GGUFs of the original scratch checkpoint |
+| `insept_v3_f16.gguf` | 377 MB | v3 as llama.cpp GGUF, ctx 512 |
+| `insept_1b.pt` / `insept_1b_f16.gguf` | ~2 GB | 1B dense scratch run, 30 SGD steps, toy |
+| `insept_qa.pt` / `insept_QA_scratch_93m.pt` | 745 MB / 371 MB | separate Q&A scratch checkpoints |
+| `tokenizer.json` | 5.5 MB | 65,636-entry byte-level BPE |
+
+Loader note: published V3 checkpoints use the HF-GPT-2 block layout
+(`blocks.N.attn.*`, `blocks.N.ff.*`). `load_kv_model` now remaps that to the
+trainer layout (`self_attn.*`, `linear1/2.*`) so both published and freshly
+trained V4 checkpoints load with the same code
+(`tests/test_kv_checkpoint_layouts.py`). Model license is `other`; provenance
+is not fully cleared — code is MIT.
+
 ---
 
 ## V4 (current)
@@ -49,6 +74,11 @@ python3 scripts/rag_chat.py --index indexes/insept_v4_rag \
 V4 is still experimental: truthful status is "real code + real checkpoints,
 undertrained model". Retrieval quality and citation plumbing are tested; answer
 fluency and factual accuracy are not guaranteed.
+
+**Task type matters:** the V4 RAG layer is **text-to-text** (question + retrieved
+context → grounded answer with citations). The rest of the repo builds **text
+generators** (next-token continuation / roleplay formatting). See
+[`docs/V4_RAG.md`](docs/V4_RAG.md#task-type-text-to-text-not-free-form-text-generation).
 
 ---
 

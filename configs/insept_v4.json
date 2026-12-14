@@ -42,8 +42,15 @@
     "pipeline": "src/rag/",
     "order": "retrieve -> build prompt -> text-to-text generate",
     "demo_corpus": "data/rag_demo_corpus/",
-    "demo_eval": "data/rag_eval/demo_eval.jsonl"
+    "demo_eval": "data/rag_eval/demo_eval.jsonl",
+    "task": "text-to-text",
+    "not": "free-form text generation; retrieval runs before the generator"
   },
-  "open_for": ["lora", "qlora", "fine-tuning", "pre-training"],
+  "open_for": [
+    "lora",
+    "qlora",
+    "fine-tuning",
+    "pre-training"
+  ],
   "license": "MIT"
 }

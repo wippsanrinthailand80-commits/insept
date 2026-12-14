@@ -3,6 +3,21 @@
 Trainer: `scripts/train_v4.py`. Config: `configs/insept_v4.json`.
 Notebook: `notebooks/insept_v4_train_colab.ipynb`.
 
+## From scratch, not fine-tuning
+
+V4 trains from **random initialization** — `nn.init.normal_(std=0.02)` on every
+linear/embedding, no pretrained base, no LoRA/QLoRA adapters, no `from_pretrained`
+anywhere in the trainer. `--resume` only continues **our own** scratch
+checkpoint after a disconnect; it never initializes from another model.
+
+Random init has a checkable signature: first-step cross-entropy ≈ ln(65,636) =
+**11.09**. The trainer prints it and warns if the loss is far below that.
+`tests/test_train_v4_from_scratch.py` enforces the invariant (and greps the
+trainer for any pretrained-loading code).
+
+Published V3/1B/QA weights on HF are **separate checkpoints**; they are not used
+to initialize V4.
+
 ## What V4 trains on
 
 | Stream | File | Supervision |

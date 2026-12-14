@@ -123,6 +123,23 @@ class ScratchGPTKV(nn.Module):
         return total * dtype_bytes
 
 
+def _remap_legacy_keys(state: dict) -> dict:
+    """Accept both published (attn/ff) and trainer (self_attn/linear) layouts.
+
+    Published V3 checkpoints use `blocks.N.attn.*` + `blocks.N.ff.{0,2}.*`
+    (HF GPT-2 style); `ScratchGPTKV` uses `self_attn.*` + `linear1/2.*`.
+    The GGUF exporter already accepts both; the loader must too.
+    """
+    out = {}
+    for key, value in state.items():
+        new_key = key
+        if ".attn." in new_key:
+            new_key = new_key.replace(".attn.", ".self_attn.")
+        new_key = new_key.replace(".ff.0.", ".linear1.").replace(".ff.2.", ".linear2.")
+        out[new_key] = value
+    return out
+
+
 def load_kv_model(checkpoint_path: str, device: str | None = None) -> tuple[ScratchGPTKV, dict]:
     device = device or ("cuda" if torch.cuda.is_available() else "cpu")
     ck = torch.load(checkpoint_path, map_location="cpu", weights_only=True, mmap=True)
@@ -134,6 +151,6 @@ def load_kv_model(checkpoint_path: str, device: str | None = None) -> tuple[Scra
         heads=cfg["heads"],
         seq=cfg["seq"],
     ).to(device)
-    model.load_state_dict(ck["model"], strict=True)
+    model.load_state_dict(_remap_legacy_keys(ck["model"]), strict=True)
     model.eval()
     return model, cfg
