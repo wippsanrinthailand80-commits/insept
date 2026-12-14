@@ -1,0 +1,152 @@
+{
+  "_note": "English-source presets for V4 (chat + LM). Verified against the HF Hub API (metadata/license) and datasets-server (splits/first-rows) on 2026-12-14; see docs/ENGLISH_DATASETS.md for the full catalog, viewer limitations and slang caveats. Slang/Reddit sources are user-generated content. Licenses must be re-checked before release.",
+  "chat": [
+    {
+      "name": "ultrachat-200k-sft",
+      "repo": "HuggingFaceH4/ultrachat_200k",
+      "split": "train_sft",
+      "format": "messages",
+      "license": "MIT",
+      "thai_only": false
+    },
+    {
+      "name": "alpaca-cleaned",
+      "repo": "yahma/alpaca-cleaned",
+      "split": "train",
+      "format": "instruction",
+      "license": "CC-BY-4.0",
+      "thai_only": false
+    },
+    {
+      "name": "ultrafeedback-sft",
+      "repo": "HuggingFaceH4/ultrafeedback_binarized",
+      "split": "train_sft",
+      "format": "messages",
+      "license": "MIT",
+      "thai_only": false
+    },
+    {
+      "name": "squad-v2",
+      "repo": "rajpurkar/squad_v2",
+      "config": "squad_v2",
+      "split": "train",
+      "format": "squad",
+      "license": "CC-BY-SA-4.0",
+      "thai_only": false
+    },
+    {
+      "name": "xquad-en",
+      "repo": "google/xquad",
+      "config": "xquad.en",
+      "split": "validation",
+      "format": "squad",
+      "license": "CC-BY-SA-4.0",
+      "thai_only": false
+    },
+    {
+      "name": "quoref",
+      "repo": "allenai/quoref",
+      "split": "train",
+      "format": "squad",
+      "license": "CC-BY-4.0",
+      "thai_only": false
+    }
+  ],
+  "lm": [
+    {
+      "name": "wikipedia-en",
+      "repo": "wikimedia/wikipedia",
+      "config": "20231101.en",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "CC-BY-SA-3.0",
+      "thai_only": false,
+      "min_thai_ratio": 0.0
+    },
+    {
+      "name": "fineweb-10bt",
+      "repo": "HuggingFaceFW/fineweb",
+      "config": "sample-10BT",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "ODC-BY-1.0",
+      "thai_only": false,
+      "min_thai_ratio": 0.0
+    },
+    {
+      "name": "fineweb-edu-10bt",
+      "repo": "HuggingFaceFW/fineweb-edu",
+      "config": "sample-10BT",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "ODC-BY-1.0",
+      "thai_only": false,
+      "min_thai_ratio": 0.0
+    },
+    {
+      "name": "c4-en",
+      "repo": "allenai/c4",
+      "config": "en",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "ODC-BY-1.0",
+      "thai_only": false,
+      "min_thai_ratio": 0.0
+    },
+    {
+      "name": "openwebtext",
+      "repo": "Skylion007/openwebtext",
+      "config": "plain_text",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "CC0-1.0",
+      "thai_only": false,
+      "min_thai_ratio": 0.0
+    },
+    {
+      "name": "pg19-books",
+      "repo": "deepmind/pg19",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "Apache-2.0",
+      "thai_only": false,
+      "min_thai_ratio": 0.0
+    },
+    {
+      "name": "webis-tldr-17",
+      "repo": "webis/tldr-17",
+      "split": "train",
+      "format": "plain",
+      "text_key": "content",
+      "license": "CC-BY-4.0",
+      "thai_only": false,
+      "min_thai_ratio": 0.0
+    },
+    {
+      "name": "urbandictionary",
+      "repo": "georgiyozhegov/urbandictionary",
+      "split": "train",
+      "format": "plain",
+      "text_key": "definition",
+      "license": "CC-BY-SA-4.0",
+      "thai_only": false,
+      "min_thai_ratio": 0.0
+    },
+    {
+      "name": "lexicon-slang",
+      "repo": "LM-Lexicon/Slang",
+      "split": "train",
+      "format": "plain",
+      "text_key": "definition",
+      "license": "MIT",
+      "thai_only": false,
+      "min_thai_ratio": 0.0
+    }
+  ]
+}
