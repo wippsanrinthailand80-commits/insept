@@ -25,6 +25,19 @@ to initialize V4.
 | Chat QA + roleplay | `data/train_full.jsonl` (12,047 rows) | assistant turns only (`-100` elsewhere) |
 | Plain LM / QRaMola | `data/qramola_corpus.txt` (20k lines) + `data/seed_corpus.txt` | next token |
 
+The repo's existing data is the default and is enough for a run. An optional
+expansion path converts extra HF datasets into the same two streams:
+
+```bash
+pip install datasets
+python3 scripts/prepare_v4_data.py --dry-run      # inspect schema + samples
+python3 scripts/prepare_v4_data.py                # -> data/v4/{chat.jsonl,lm.txt,manifest.json}
+# then train with --data data/v4/chat.jsonl --lm-corpus data/v4/lm.txt data/qramola_corpus.txt
+```
+
+Presets live in `data/v4_sources.json`; every source records its license in
+`manifest.json`. Review licenses and samples before training on them.
+
 `--lm-prob 0.15` means ~15% of micro-batches are plain-LM windows, which keeps
 the QRaMola format and general text flow alive exactly like V3. Assistant-only
 masking comes from `src/chat_masking.py`; tokenization-prefix mismatches raise

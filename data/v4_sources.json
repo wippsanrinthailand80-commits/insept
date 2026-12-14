@@ -1,0 +1,35 @@
+{
+  "_note": "V4 data expansion presets. The curated catalog (docs/THAI_DATASETS.md) is added as sources are verified. Every entry is checked with --dry-run before use. `license` is recorded in the manifest.",
+  "chat": [
+    {
+      "name": "xquad-th",
+      "repo": "google/xquad",
+      "config": "xquad.th",
+      "split": "validation",
+      "format": "squad",
+      "license": "CC-BY-SA-4.0",
+      "thai_only": true
+    },
+    {
+      "name": "dolly-en",
+      "repo": "databricks/databricks-dolly-15k",
+      "split": "train",
+      "format": "dolly",
+      "license": "CC-BY-SA-3.0",
+      "thai_only": false
+    }
+  ],
+  "lm": [
+    {
+      "name": "wikipedia-th",
+      "repo": "wikimedia/wikipedia",
+      "config": "20231101.th",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "CC-BY-SA-4.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.3
+    }
+  ]
+}
