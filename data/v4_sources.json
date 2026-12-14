@@ -1,5 +1,5 @@
 {
-  "_note": "V4 data expansion presets. The curated catalog (docs/THAI_DATASETS.md) is added as sources are verified. Every entry is checked with --dry-run before use. `license` is recorded in the manifest.",
+  "_note": "V4 data expansion presets. The curated catalog (docs/THAI_DATASETS.md) is added as sources are verified. Every entry is checked with --dry-run before use. `license` is recorded in the manifest. Metadata verified against the HF Hub API and datasets-server on 2026-12-14; licenses must be re-checked before release.",
   "chat": [
     {
       "name": "xquad-th",
@@ -17,6 +17,94 @@
       "format": "dolly",
       "license": "CC-BY-SA-3.0",
       "thai_only": false
+    },
+    {
+      "name": "thai-qa-rag",
+      "repo": "openthaigpt/thai-qa-rag-answer-dataset",
+      "split": "train",
+      "format": "instruction",
+      "license": "Apache-2.0",
+      "thai_only": true
+    },
+    {
+      "name": "thai-wiki-summary",
+      "repo": "openthaigpt/thai-wiki-summary-dataset",
+      "split": "train",
+      "format": "instruction",
+      "license": "Apache-2.0",
+      "thai_only": true
+    },
+    {
+      "name": "lexitron2-prompt",
+      "repo": "openthaigpt/lexitron2_prompt_finetune",
+      "split": "train",
+      "format": "instruction",
+      "license": "Apache-2.0",
+      "thai_only": true
+    },
+    {
+      "name": "han-instruct-v4",
+      "repo": "pythainlp/han-instruct-dataset-v4.0",
+      "split": "train",
+      "format": "messages",
+      "license": "CC-BY-SA-4.0",
+      "thai_only": true
+    },
+    {
+      "name": "thai-idioms-instruct",
+      "repo": "pythainlp/thai-idioms-instruction",
+      "split": "train",
+      "format": "messages",
+      "license": "CC-BY-3.0",
+      "thai_only": true
+    },
+    {
+      "name": "thai-magpie-qwen3",
+      "repo": "wannaphong/thai-magpie-qwen3",
+      "split": "train",
+      "format": "messages",
+      "license": "CC-BY-3.0",
+      "thai_only": true
+    },
+    {
+      "name": "nrct-instruct-chat",
+      "repo": "wannaphong/nrct_instruction_dataset-chat",
+      "split": "train",
+      "format": "messages",
+      "license": "CC-BY-3.0",
+      "thai_only": true
+    },
+    {
+      "name": "thai-soda",
+      "repo": "wannaphong/thai-soda",
+      "split": "train",
+      "format": "messages",
+      "license": "CC-BY-3.0",
+      "thai_only": true
+    },
+    {
+      "name": "khanomtan-instruct",
+      "repo": "wannaphong/KhanomTanLLM-Instruct-dataset",
+      "split": "train",
+      "format": "messages",
+      "license": "CC-BY-SA-4.0",
+      "thai_only": true
+    },
+    {
+      "name": "suraponn-instruct-sft",
+      "repo": "Suraponn/thai_instruction_sft",
+      "split": "train",
+      "format": "messages",
+      "license": "Apache-2.0",
+      "thai_only": true
+    },
+    {
+      "name": "thai-local-dialects",
+      "repo": "JonusNattapong/Thai-Local",
+      "split": "train",
+      "format": "messages",
+      "license": "Apache-2.0",
+      "thai_only": true
     }
   ],
   "lm": [
@@ -30,6 +118,128 @@
       "license": "CC-BY-SA-4.0",
       "thai_only": true,
       "min_thai_ratio": 0.3
+    },
+    {
+      "name": "fineweb2-tha",
+      "repo": "HuggingFaceFW/fineweb-2",
+      "config": "tha_Thai",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "ODC-BY-1.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.3
+    },
+    {
+      "name": "c4-th",
+      "repo": "allenai/c4",
+      "config": "th",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "ODC-BY-1.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.2
+    },
+    {
+      "name": "thai-culturax-clean",
+      "repo": "pythainlp/thai-culturax-clean-dataset",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "ODC-BY-1.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.2
+    },
+    {
+      "name": "thai-wiki-v4",
+      "repo": "pythainlp/thai-wiki-dataset-v4",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "CC-BY-SA-3.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.3
+    },
+    {
+      "name": "thai-wikipedia-clean-2023",
+      "repo": "pythainlp/thai_wikipedia_clean_20230101",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "CC-BY-SA-3.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.3
+    },
+    {
+      "name": "prd-news",
+      "repo": "pythainlp/prd_news_30112023",
+      "split": "train",
+      "format": "plain",
+      "text_key": "Detail",
+      "license": "CC0-1.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.5
+    },
+    {
+      "name": "thaigov-corpus",
+      "repo": "pythainlp/thaigov-v2-corpus-31032024",
+      "split": "train",
+      "format": "plain",
+      "text_key": "raw",
+      "license": "CC0-1.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.5
+    },
+    {
+      "name": "tnhc2-books",
+      "repo": "pythainlp/thai-tnhc2-books",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "CC0-1.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.5
+    },
+    {
+      "name": "thai-it-books",
+      "repo": "pythainlp/thai-it-books",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "CC-BY-3.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.5
+    },
+    {
+      "name": "thai-financial",
+      "repo": "pythainlp/thai-financial-dataset",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "CC-BY-4.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.5
+    },
+    {
+      "name": "thai-oldbooks",
+      "repo": "pythainlp/thai-oldbooks",
+      "split": "train",
+      "format": "plain",
+      "text_key": "text",
+      "license": "CC0-1.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.5
+    },
+    {
+      "name": "thai-constitution",
+      "repo": "pythainlp/thai-constitution-corpus",
+      "split": "train",
+      "format": "plain",
+      "text_key": "txt",
+      "license": "CC0-1.0",
+      "thai_only": true,
+      "min_thai_ratio": 0.5
     }
   ]
 }
