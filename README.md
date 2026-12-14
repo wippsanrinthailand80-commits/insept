@@ -50,6 +50,8 @@ RAG pipeline that retrieves before it generates**.
   `notebooks/insept_v4_rag_colab.ipynb` (RAG demo + retrieval eval).
   [![Train V4 on Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wippsanrinthailand80-commits/insept/blob/master/notebooks/insept_v4_train_colab.ipynb)
   [![RAG on Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wippsanrinthailand80-commits/insept/blob/master/notebooks/insept_v4_rag_colab.ipynb)
+- HF project: [`Jjanklsmom/insept-V4`](https://huggingface.co/Jjanklsmom/insept-V4) —
+  V4 checkpoint + kit, separate from the main `insept` model repo.
 
 ```bash
 # train V4 on a T4 (Colab)
