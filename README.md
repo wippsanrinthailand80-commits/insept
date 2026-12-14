@@ -5,7 +5,48 @@ What works: real Thai + English tokenizer, huge vocabulary + slang + dictionary,
 What does **not** work yet: reliable fluency, factual Q&A, content safety, long context, or a capable trained assistant. Generated output can be gibberish/malformed/unwanted; no output safety guarantee.
 
 **Public experimental model:** `https://huggingface.co/Jjanklsmom/insept`  
-**Source repo (private):** `https://github.com/wippsanrinthailand80-commits/insept`
+**Source repo (public):** `https://github.com/wippsanrinthailand80-commits/insept`
+
+---
+
+## V4 (current)
+
+V4 = V3 recipe with **2048 context** (`configs/insept_v4.json`) and a **text-to-text
+RAG pipeline that retrieves before it generates**.
+
+- Trainer: `scripts/train_v4.py` — gradient checkpointing, FP16 autocast,
+  length-bucketed batches, resume + periodic checkpoints, assistant-only loss
+  on `data/train_full.jsonl`, **QRaMola corpus mixed into plain-LM batches**
+  (same as V3, `--lm-prob 0.15`).
+- RAG: `src/rag/` + `configs/rag_v4.json` — chunk → BM25 + dense embeddings →
+  RRF fusion → rerank → prompt → generator (`echo` | `insept` | HF) → citation
+  ID check. Docs: [`docs/V4_RAG.md`](docs/V4_RAG.md).
+- Colab: `notebooks/insept_v4_train_colab.ipynb` (T4 training) and
+  `notebooks/insept_v4_rag_colab.ipynb` (RAG demo + retrieval eval).
+- Dataset catalog: [`docs/THAI_DATASETS.md`](docs/THAI_DATASETS.md).
+
+```bash
+# train V4 on a T4 (Colab)
+python3 scripts/train_v4.py --dry-run                       # sanity check
+python3 scripts/train_v4.py --config configs/insept_v4.json \
+  --data data/train_full.jsonl --out checkpoints/insept_v4 \
+  --seq 2048 --batch-size 4 --grad-accum 4 --max-steps 1000 --save-every 250
+
+# RAG: retrieval first, then text-to-text (CPU, no model download)
+python3 scripts/build_rag_index.py --docs data/rag_demo_corpus \
+  --out indexes/insept_v4_rag --embedding-backend hash
+python3 scripts/rag_chat.py --index indexes/insept_v4_rag \
+  --ask "insept V4 ใช้ context length เท่าไร"
+
+# real generator on GPU
+python3 scripts/rag_chat.py --index indexes/insept_v4_rag \
+  --generator transformers --model Qwen/Qwen2.5-1.5B-Instruct \
+  --ask "How does the RAG pipeline combine dense and BM25 retrieval?"
+```
+
+V4 is still experimental: truthful status is "real code + real checkpoints,
+undertrained model". Retrieval quality and citation plumbing are tested; answer
+fluency and factual accuracy are not guaranteed.
 
 ---
 

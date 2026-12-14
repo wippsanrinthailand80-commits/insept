@@ -1,0 +1,78 @@
+# V4 training on Colab T4 — recipe & budgets
+
+Trainer: `scripts/train_v4.py`. Config: `configs/insept_v4.json`.
+Notebook: `notebooks/insept_v4_train_colab.ipynb`.
+
+## What V4 trains on
+
+| Stream | File | Supervision |
+| --- | --- | --- |
+| Chat QA + roleplay | `data/train_full.jsonl` (12,047 rows) | assistant turns only (`-100` elsewhere) |
+| Plain LM / QRaMola | `data/qramola_corpus.txt` (20k lines) + `data/seed_corpus.txt` | next token |
+
+`--lm-prob 0.15` means ~15% of micro-batches are plain-LM windows, which keeps
+the QRaMola format and general text flow alive exactly like V3. Assistant-only
+masking comes from `src/chat_masking.py`; tokenization-prefix mismatches raise
+instead of silently training on the wrong span.
+
+## T4 budgets (16 GB, free Colab)
+
+| Knobs | Effective batch | Approx. step time | 1,000 steps |
+| --- | --- | --- | --- |
+| `--batch-size 4 --grad-accum 4` | 16 | ~2.5–4 s | ~45–70 min |
+| `--batch-size 2 --grad-accum 8` | 16 | ~2–3 s | ~35–55 min |
+| `--batch-size 8 --grad-accum 2` | 16 | OOM risk at seq 2048 | — |
+
+Real numbers vary with Colab host, tokenizer output length and CPU padding.
+The notebook prints elapsed minutes every 25 optimizer steps.
+
+## Why these flags
+
+- `--grad-checkpointing`: recompute block activations instead of storing them.
+  ~30% slower, but seq 2048 becomes feasible on 16 GB.
+- Length-bucketed batches (`bucket_batches`): chat examples vary a lot; sorting
+  by length before batching cuts padding waste without changing the loss.
+- `--max-steps`: Colab sessions are limited; a checkpointed budget beats an
+  epoch that never finishes.
+- `--save-every`: writes `step-N.pt` so a disconnect costs minutes, not hours.
+
+## Resume semantics (honest)
+
+`--resume last.pt` restores model weights only. The optimizer state and the
+cosine position restart from step 0 of the new run. That is documented rather
+than hidden: resumed runs are fine for extending training, but they are not a
+bit-identical continuation of the original schedule.
+
+## Failure modes
+
+| Symptom | Fix |
+| --- | --- |
+| CUDA OOM during backward | `--batch-size 2 --grad-accum 8`, keep seq 2048 |
+| Loss NaN | lower `--lr` to 1e-4, keep `--grad-clip 1.0`, check data for empty rows |
+| Very slow (<1 step/s) | dataset too long per example; check token counts in `--dry-run` |
+| Disconnected | re-run with `--resume {OUT}/last.pt` |
+| Colab killed `/content` | save `--out` to `/content/drive/MyDrive/...` |
+
+## After training — what to check
+
+```bash
+# 1. checkpoint loads with the project's KV wrapper
+python3 - <<'PY'
+import sys; sys.path.insert(0, 'src')
+from tokenizers import Tokenizer
+from scratch_kv_cache import load_kv_model
+tok = Tokenizer.from_file('tokenizer/tokenizer.json')
+model, cfg = load_kv_model('checkpoints/insept_v4/best.pt')
+print(cfg, sum(p.numel() for p in model.parameters()))
+PY
+
+# 2. QRaMola prefix reuse still matches full prefill
+python3 -m pytest tests/test_qramola_kv.py -q
+
+# 3. generated Q&A eval, not just LM loss
+python3 scripts/evaluate_qa.py --data predictions.jsonl
+```
+
+LM val loss ≠ Q&A correctness. V4 is still an undertrained scratch model; the
+RAG layer (`docs/V4_RAG.md`) is what makes answers usable today when paired
+with a stronger generator.

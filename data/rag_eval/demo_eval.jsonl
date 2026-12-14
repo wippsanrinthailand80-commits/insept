@@ -1,0 +1,6 @@
+{"id": "demo-1", "question": "insept V4 ใช้ context length เท่าไร", "answers": ["2048 tokens"], "relevant_ids": ["v4-details#0"]}
+{"id": "demo-2", "question": "What is the V4 context length?", "answers": ["2048"], "relevant_ids": ["v4-details#0"]}
+{"id": "demo-3", "question": "How are dense and BM25 rankings combined?", "answers": ["Reciprocal Rank Fusion (RRF)"], "relevant_ids": ["rag-pipeline#0"]}
+{"id": "demo-4", "question": "ทำไมคำตอบต้องมี citation [source:ID]", "answers": ["เพื่อระบุแหล่งข้อมูลที่ใช้ และตรวจสอบว่า ID มีจริง"], "relevant_ids": ["rag-pipeline#0", "insept-overview#0"]}
+{"id": "demo-5", "question": "insept คืออะไร และมีข้อจำกัดอะไร", "answers": ["โปรเจกต์ AI ทดลองภาษาไทย+อังกฤษ สร้างจากศูนย์ คุณภาพยังจำกัด"], "relevant_ids": ["insept-overview#0", "insept-overview#1"]}
+{"id": "demo-6", "question": "V4 uses gradient checkpointing on which GPU?", "answers": ["Colab T4"], "relevant_ids": ["v4-details#0"]}

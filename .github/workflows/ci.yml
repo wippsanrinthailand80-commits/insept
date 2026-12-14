@@ -1,0 +1,42 @@
+name: ci
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pytest tokenizers
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Validate notebooks
+        run: |
+          python - <<'EOF'
+          import json, pathlib
+          for nb in pathlib.Path('notebooks').glob('*.ipynb'):
+              json.loads(nb.read_text(encoding='utf-8'))
+              print('ok', nb)
+          EOF
+      - name: Run tests
+        run: python -m pytest tests -q --ignore=tests/remote_kv_gpu_test.py
+      - name: RAG smoke test (hash embedder, echo generator)
+        run: |
+          python scripts/build_rag_index.py --docs data/rag_demo_corpus \
+            --out /tmp/rag_index --embedding-backend hash
+          python scripts/rag_chat.py --index /tmp/rag_index --ask "V4 context length?"
+          python scripts/rag_evaluate.py --index /tmp/rag_index \
+            --eval data/rag_eval/demo_eval.jsonl --report /tmp/rag_report.json

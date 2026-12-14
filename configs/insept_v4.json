@@ -14,15 +14,18 @@
   "norm": "LayerNorm (pre-norm)",
   "training": {
     "corpus": [
-      "data/thai_qa_full.jsonl",
-      "data/roleplay_full.jsonl",
-      "data/conversations.jsonl"
+      "data/train_full.jsonl",
+      "data/qramola_corpus.txt",
+      "data/seed_corpus.txt"
     ],
     "rows": 12047,
-    "objective": "next-token prediction with assistant-span supervision",
+    "objective": "next-token prediction with assistant-span supervision + plain-LM batches",
     "optimizer": "AdamW(0.9,0.95)",
     "schedule": "cosine + warmup + gradient clipping + gradient checkpointing",
-    "mixed_precision": "fp16 autocast"
+    "mixed_precision": "fp16 autocast",
+    "trainer": "scripts/train_v4.py",
+    "qramola_mix": 0.15,
+    "qramola_note": "Same as V3: QRaMola lines are mixed into plain-LM batches so the tokenizer/model keeps the format; KV reuse is verified by tests/test_qramola_kv.py."
   },
   "context_difference_from_v3": {
     "v3_seq": 512,
@@ -33,6 +36,13 @@
     "template_file": "data/prompts/prompts.json",
     "custom": true,
     "note": "Users may add templates in data/prompts/prompts.json without retraining"
+  },
+  "rag": {
+    "config": "configs/rag_v4.json",
+    "pipeline": "src/rag/",
+    "order": "retrieve -> build prompt -> text-to-text generate",
+    "demo_corpus": "data/rag_demo_corpus/",
+    "demo_eval": "data/rag_eval/demo_eval.jsonl"
   },
   "open_for": ["lora", "qlora", "fine-tuning", "pre-training"],
   "license": "MIT"

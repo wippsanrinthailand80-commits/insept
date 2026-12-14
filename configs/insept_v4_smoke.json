@@ -1,0 +1,15 @@
+{
+  "_comment": "Tiny config for smoke-testing scripts/train_v4.py on CPU. Not a real model.",
+  "architecture": "ScratchGPT",
+  "version": "4.0-smoke",
+  "name": "insept-v4-smoke",
+  "vocab_size": 65636,
+  "dim": 64,
+  "layers": 2,
+  "heads": 4,
+  "seq": 128,
+  "head_dim": 16,
+  "activation": "gelu",
+  "norm": "LayerNorm (pre-norm)",
+  "license": "MIT"
+}
