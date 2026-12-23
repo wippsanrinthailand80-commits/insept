@@ -34,7 +34,9 @@ def test_collate_pads_labels_with_ignore_index():
     ]
     out = collate(batch, pad_id=0, device="cpu")
     assert out["input_ids"].shape == (2, 3)
-    assert out["labels"].tolist() == [[-100, 2, 3], [4, -100, -100]]
+    # Labels are shifted right by 1 for next-token prediction (logits[i] -> token i+1),
+    # then padded with -100: [2,3,-100] and [-100,-100,-100].
+    assert out["labels"].tolist() == [[2, 3, -100], [-100, -100, -100]]
     assert out["input_ids"].tolist() == [[1, 2, 3], [4, 0, 0]]
 
 

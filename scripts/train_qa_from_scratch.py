@@ -121,7 +121,10 @@ def collate(batch, pad_id=0, device="cpu"):
     maxlen = max(len(x["input_ids"]) for x in batch); inputs, labels, attention = [], [], []
     for x in batch:
         ids = x["input_ids"]; lab = x["labels"]; pad = maxlen - len(ids); n = len(ids)
-        inputs.append(ids + [pad_id] * pad); labels.append(lab + [-100] * pad); attention.append([1] * n + [0] * pad)
+        inputs.append(ids + [pad_id] * pad)
+        # Shift labels right by 1 for next-token prediction: logits[i] predicts token i+1
+        labels.append(lab[1:] + [-100] * (pad + 1))
+        attention.append([1] * n + [0] * pad)
     return {k: torch.tensor(v, dtype=torch.long, device=device) for k, v in
             [("input_ids", inputs), ("labels", labels), ("attention_mask", attention)]}
 

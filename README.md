@@ -4,6 +4,12 @@
 What works: real Thai + English tokenizer, huge vocabulary + slang + dictionary, roleplay + emotion + markdown + emoji formats, real scratch checkpoints, KV-cache inference, QRaMola, retrieval + memory + safety scaffolding, real Q&A training + evaluation, LoRA/QLoRA recipes, GGUF + `llama.cpp`, **Dual experts + output-level MoE**.  
 What does **not** work yet: reliable fluency, factual Q&A, content safety, long context, or a capable trained assistant. Generated output can be gibberish/malformed/unwanted; no output safety guarantee.
 
+⚠️ **Bug fix note (2024)**: The `collate()` function in **all trainer scripts** (`train_v4.py`, `train_qa_from_scratch.py`, and related) was fixed to **shift labels right by 1** for next-token prediction. Previously, models learned to copy the current token instead of predicting the next one. The fix ensures:
+```python
+labels.append(lab[1:] + [-100] * (pad + 1))  # logits[i] predicts token i+1
+```
+See `tests/test_label_shift.py` for verification.
+
 **Public experimental model:** `https://huggingface.co/Jjanklsmom/insept`  
 **Source repo (public):** `https://github.com/wippsanrinthailand80-commits/insept`
 
@@ -34,7 +40,51 @@ is not fully cleared — code is MIT.
 
 ---
 
-## V4 (current)
+## V5 (trained 2026-12-23, Colab T4) — QRaMola V1 only
+
+V5 = V4 recipe/architecture (`configs/insept_v5.json`: 187,445,760 params, dim=768,
+layers=12, heads=12, seq=2048, vocab=65,636) with the **`collate()` label-shift fix**
+(logits[i] scored against token i+1). **QRaMola is V1 only**: chat data is
+`data/train_full.jsonl` (12,047 rows) and V1 lines
+(`k1=Base^Vowel(Tone)`) enter via the plain-LM corpus (`data/qramola_corpus.txt`,
+`--lm-prob 0.15`), exactly like V3/V4. QRaMola V2 is the `qramola-1b` wire format
+for **code** (H1 prefix registry) and is **not** used in insept V5 —
+`src/qramola_translate.py` is a standalone experiment kept out of V5 training data.
+
+```bash
+python3 scripts/train_v4.py --config configs/insept_v5.json \
+  --data data/train_full.jsonl --out checkpoints/insept_v5 \
+  --seq 2048 --batch-size 4 --grad-accum 4 --max-steps 1000 --warmup-steps 50 \
+  --epochs 1 --save-every 250 --lm-prob 0.15
+```
+
+Actual V1-only run (Colab T4, 15.2 min): stopped at **step 730** — one epoch
+(2,922 micro-batches ÷ grad-accum 4; train usable 11,686, val 361) ended before
+the 1,000-step cap. First loss 11.377 (random-init expectation ln(vocab)=11.092),
+**train_loss 4.088, val_loss 2.947**. Checkpoints saved on the VM at steps
+250/500 + last/best; final FP16 `checkpoints/insept_v5/insept_v5_last_fp16.pt`
+(358 MiB, sha256 `fd009fa283c422ef6e7c35b0549306d18d2ac36cd4c587f59757a51867cc3a1d`;
+log `checkpoints/insept_v5/train_v5_v1only.log`), converted to GGUF
+`checkpoints/insept_v5/insept_v5_f16.gguf` (364 MiB, 149 tensors, sha256
+`80c0a0bbfddb9035a560e32e33f057a6b6319174881d816e27c8c8a1f27209ca`) and installed
+in Ollama as `insept-v5:latest` (gpt2, ctx 2048, completion-only — no chat
+template, use raw completion with manual insept-format prompts). Not yet pushed
+to GitHub/HF.
+An earlier V5 run that mixed V2 translation pairs into the chat data (step 851,
+val_loss 2.493) is **superseded** — kept locally as
+`insept_v5_mixedv2_superseded_fp16.pt` for provenance only.
+
+Greedy generation checks (raw, honest): chat replies degenerate (`'นาย'` for both
+TH/EN questions); V1 prompts produce roleplay fragments with V1-shaped
+continuations that degenerate into repetition (`k5=8^2(1(1(1...`). Via Ollama
+(`insept-v5`) it stops after 4–41 tokens with Thai fragments (e.g.
+`'ปัยิ้ม คำว่า **มีย'`, V1 prompt echoing training-template QRaMola phrases) —
+still no correct answers. One epoch from
+scratch is toy quality — val_loss is LM loss, not correctness.
+
+---
+
+## V4 (historical)
 
 V4 = V3 recipe with **2048 context** (`configs/insept_v4.json`) and a **text-to-text
 RAG pipeline that retrieves before it generates**.
@@ -292,6 +342,7 @@ FP16 original projection 4k ~0.15 GB, 32k ~1.2 GB, 1M ~36.9 GB. **1M KV doesn’
 
 **QRaMola** `src/qramola_kv.py`: `QRaMolaPrefixKV`, `parse_qramola_line`, `render_qramola`, `QRaMolaPair`. `Key=Base^Vowel(Tone)`, `|`, one dataset/line, Base 0-9, optional vowel, Tone 0-99 / Thai 0-26, `()`.  
 Only append KV if tokenization prefix stable; rebuild otherwise. QRaMola itself isn’t KV cache. KV savings require **lower actual `C_qramola`**. `scripts/benchmark_qramola.py`, `scripts/benchmark_qramola_pairs.py`, `scripts/benchmark_vs_baseline.py`; needs real `[QRaMola_MAP]` + raw↔QRaMola pairs to prove semantic savings.  
+**QRaMola translation** `src/qramola_translate.py`: V1 codes are random numbers with no word mapping, so they cannot be translated to meaning. The V2 wire (`V=2|L=th|T=(<len_sup><escaped text>)`) is lossless and bidirectional — `translate_to_qramola` / `translate_from_qramola` round-trip Thai/English text exactly. Pairs: `python3 scripts/build_qramola_translation_pairs.py` → `data/qramola_translation_pairs.jsonl` (2,000 pairs from `data/train_full.jsonl` by default). **This V2 translator is a standalone `qramola-1b` compatibility experiment and is NOT used in insept V5 training — V5 uses QRaMola V1 lines only** (see V5 section). See `FORMAT.md` §QRaMola translation.  
 1M logical/literal requires RoPE + sliding-window + context extension + long-context training + paged attention + huge VRAM + offload + data.
 
 ---
@@ -385,6 +436,21 @@ real accuracy + factual + hallucination + calibration + relevance + safety + ref
 
 ---
 
+## Trainer scripts (training versions)
+
+| Script | V-era | Bug fixed? | Description |
+|--------|-------|------------|-------------|
+| `scripts/train_from_scratch_gpu*.py` | V1 | ✅ LM data already shifted | Plain LM batches (`data[i+1:i+1+SEQ]`) |
+| `scripts/train_qa_from_scratch.py` | V3 | ✅ **Fixed** | Chat data with `collate()` shift fix |
+| `scripts/train_v4.py` | V4 | ✅ **Fixed** | V4 chat + LM mixing; same shift fix |
+| `scripts/train_1b_from_scratch.py` | V1B | ✅ LM correctly shifted | 1B-param from-scratch trainer |
+| `scripts/train_moe_from_scratch.py` | V3 | ✅ LM correctly shifted | MoE trainer |
+| `scripts/train_lora.py` | N/A | ❌ N/A | Uses HuggingFace `model(**batch).loss` (handles shift internally) |
+
+The label-shift bug affected `train_qa_from_scratch.py` and `train_v4.py` where assistant-only masking was combined with padding in `collate()`. Plain-LM trainers (`train_from_scratch_gpu*.py`) were already correct because they shift targets inline: `y = data[i+1:i+seq+1]`.
+
+---
+
 ## Files
 ```text
 thai_roleplay/
@@ -397,5 +463,5 @@ thai_roleplay/
 │   scratch training + Q&A + LoRA + GGUF + evaluation + remote Colab
 └── HF insept + GitHub insept
 ```
-Key files `scripts/train_from_scratch_gpu_large.py`, `train_from_scratch_gpu.py`, `train_from_scratch_tiny.py`, `train_qa_from_scratch.py`, `train_lora.py`, `train_moe_router.py`, `evaluate_qa.py`, `build_qa_dataset.py`, `export_scratch_to_gguf.py`, `remote_exec.py`.  
+Key files `scripts/train_from_scratch_gpu_large.py`, `train_from_scratch_gpu.py`, `train_from_scratch_tiny.py`, `train_qa_from_scratch.py`, `train_lora.py`, `train_moe_router.py`, `train_v4.py`, `evaluate_qa.py`, `build_qa_dataset.py`, `export_scratch_to_gguf.py`, `remote_exec.py`, `test_overfit.py`, `tests/test_label_shift.py`.  
 **Everything described as “implemented” has tests/scaffolding where noted; real trained capability + safety remain unproven.**

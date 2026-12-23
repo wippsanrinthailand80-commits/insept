@@ -143,6 +143,37 @@ render_roleplay("code", "print(1)", metadata={"language": "python"})
 render_roleplay("dialogue", "สวัสดี", speaker="Aria", emotion="joy", lang="th")
 ```
 
+### QRaMola translation (V1 codes vs V2 wire)
+
+> ⚠️ **insept V5 uses QRaMola V1 only.** V2 is the `qramola-1b` wire format
+> designed for **code** (prefix registry `H1=1` Python imports, `H1=2` PyTorch,
+> …) — it is not used in insept training data. `src/qramola_translate.py` below
+> is a standalone translator / `qramola-1b` compatibility experiment, kept out
+> of V5's training set. An earlier V5 run that mixed V2 pairs in is superseded.
+
+`src/qramola_translate.py` translates between plain text and QRaMola:
+
+- **V1** `k1=1^2(1)|k2=4^3(2)` — legacy codes (`src/qramola_kv.py`). The numbers
+  are random training-corpus codes with no word mapping, so a V1 line **cannot**
+  be translated back to meaning; `decode_legacy()` only inspects the codes.
+- **V2** `V=2|L=th|T=(<len_sup><escaped text>)` — lossless wire format: the text
+  travels inside `T=(...)`, percent-escaped (Thai/emoji/newlines/`| = ( ) %`
+  survive), prefixed by its byte length in superscript digits.
+
+```python
+from src.qramola_translate import translate, translate_from_qramola, translate_to_qramola
+
+wire = translate_to_qramola("สวัสดีครับ 😊")   # V=2|L=th|T=(²⁹³%E0%B8... )
+assert translate_from_qramola(wire) == "สวัสดีครับ 😊"
+assert translate("hello") == translate_to_qramola("hello")  # auto-direction
+```
+
+Training pairs for the model (both directions, insept chat format):
+`scripts/build_qramola_translation_pairs.py` → `data/qramola_translation_pairs.jsonl`,
+usable as `--data` for `scripts/train_v4.py` / `train_qa_from_scratch.py`.
+Until trained on pairs like these the model only continues QRaMola-shaped
+text; it does not translate it.
+
 ## Important caveat
 
 The poems and compounds in `data/enriched_corpus.txt` are **mechanical word

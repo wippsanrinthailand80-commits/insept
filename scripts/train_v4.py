@@ -154,7 +154,9 @@ def collate(batch: list[dict], pad_id: int, device: str) -> dict[str, torch.Tens
         ids, lab = x["input_ids"], x["labels"]
         pad = maxlen - len(ids)
         inputs.append(ids + [pad_id] * pad)
-        labels.append(lab + [-100] * pad)
+        # Shift labels right by 1 for next-token prediction: logits[i] predicts token i+1
+        # lab contains assistant-only labels; shift ensures labels[i] = next_token_after_ids[i]
+        labels.append(lab[1:] + [-100] * (pad + 1))
     return {
         "input_ids": torch.tensor(inputs, dtype=torch.long, device=device),
         "labels": torch.tensor(labels, dtype=torch.long, device=device),

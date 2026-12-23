@@ -1,0 +1,62 @@
+{
+  "architecture": "ScratchGPT",
+  "version": "5.0",
+  "name": "insept-v5",
+  "vocab_size": 65636,
+  "dim": 768,
+  "layers": 12,
+  "heads": 12,
+  "seq": 2048,
+  "head_dim": 64,
+  "position_encoding": "learned absolute",
+  "output_head": "untied",
+  "activation": "gelu",
+  "norm": "LayerNorm (pre-norm)",
+  "training": {
+    "corpus": [
+      "data/train_full.jsonl",
+      "data/qramola_corpus.txt",
+      "data/seed_corpus.txt"
+    ],
+    "rows": 12047,
+    "objective": "next-token prediction with assistant-span supervision + plain-LM batches",
+    "optimizer": "AdamW(0.9,0.95)",
+    "schedule": "cosine + warmup + gradient clipping + gradient checkpointing",
+    "mixed_precision": "fp16 autocast",
+    "trainer": "scripts/train_v4.py",
+    "qramola_mix": 0.15,
+    "qramola_note": "Same as V3: QRaMola lines are mixed into plain-LM batches so the tokenizer/model keeps the format; KV reuse is verified by tests/test_qramola_kv.py.",
+    "note": "V5 = V4 recipe + collate label-shift fix. QRaMola is V1 ONLY (k1=Base^Vowel(Tone) lines via --lm-corpus data/qramola_corpus.txt, lm-prob 0.15, same as V3/V4). QRaMola V2 (qramola-1b wire for code, prefix registry H1=...) is NOT used in insept V5."
+  },
+  "context_difference_from_v3": {
+    "v3_seq": 512,
+    "v4_seq": 2048,
+    "reason": "Longer context for multi-turn QA and roleplay; users can override with --seq"
+  },
+  "prompts": {
+    "template_file": "data/prompts/prompts.json",
+    "custom": true,
+    "note": "Users may add templates in data/prompts/prompts.json without retraining"
+  },
+  "rag": {
+    "config": "configs/rag_v4.json",
+    "pipeline": "src/rag/",
+    "order": "retrieve -> build prompt -> text-to-text generate",
+    "demo_corpus": "data/rag_demo_corpus/",
+    "demo_eval": "data/rag_eval/demo_eval.jsonl",
+    "task": "text-to-text",
+    "not": "free-form text generation; retrieval runs before the generator"
+  },
+  "open_for": [
+    "lora",
+    "qlora",
+    "fine-tuning",
+    "pre-training"
+  ],
+  "license": "MIT",
+  "changes_from_v4": {
+    "label_shift_fix": "scripts/train_v4.py collate(): labels shifted right by 1 (lab[1:] + [-100]*(pad+1)); LM batches already shifted, unchanged",
+    "qramola": "V1 only. V2 translation pairs (src/qramola_translate.py) are a standalone qramola-1b compatibility experiment and are excluded from V5 training data; an earlier V5 run mixed them in and is superseded (insept_v5_mixedv2_superseded_fp16.pt)",
+    "architecture": "unchanged from V4 (dim=768 layers=12 heads=12 seq=2048 vocab=65636)"
+  }
+}
