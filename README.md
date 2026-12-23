@@ -18,6 +18,8 @@ See `tests/test_label_shift.py` for verification.
 All artifacts are public and not gated: `https://huggingface.co/Jjanklsmom/insept`
 
 ```bash
+hf download Jjanklsmom/insept insept_v5_f16.gguf --local-dir weights   # V5, llama.cpp / Ollama
+hf download Jjanklsmom/insept insept_v5_last_fp16.pt --local-dir weights  # V5 checkpoint (.pt)
 hf download Jjanklsmom/insept insept_v3.pt --local-dir weights
 hf download Jjanklsmom/insept insept_Q4_K_M.gguf --local-dir weights   # llama.cpp
 ```
@@ -25,6 +27,7 @@ hf download Jjanklsmom/insept insept_Q4_K_M.gguf --local-dir weights   # llama.c
 | File | Size | Notes |
 | --- | --- | --- |
 | `insept_v3.pt` | 356 MB | 186,266,112 params, seq 512, v2 tokenizer — loads with `src/scratch_kv_cache.load_kv_model` |
+| `insept_v5_f16.gguf` / `insept_v5_last_fp16.pt` | 381 MB / 375 MB | V5 (2026-12-23): 187,445,760 params, seq 2048, QRaMola V1 only, label-shift fix; Ollama: `ollama create insept-v5 -f Modelfile` with `FROM ./insept_v5_f16.gguf` |
 | `insept_Q4_K_M.gguf` / `insept_FP16.gguf` | 129 MB / 377 MB | llama.cpp GGUFs of the original scratch checkpoint |
 | `insept_v3_f16.gguf` | 377 MB | v3 as llama.cpp GGUF, ctx 512 |
 | `insept_1b.pt` / `insept_1b_f16.gguf` | ~2 GB | 1B dense scratch run, 30 SGD steps, toy |
@@ -68,8 +71,9 @@ log `checkpoints/insept_v5/train_v5_v1only.log`), converted to GGUF
 `checkpoints/insept_v5/insept_v5_f16.gguf` (364 MiB, 149 tensors, sha256
 `80c0a0bbfddb9035a560e32e33f057a6b6319174881d816e27c8c8a1f27209ca`) and installed
 in Ollama as `insept-v5:latest` (gpt2, ctx 2048, completion-only — no chat
-template, use raw completion with manual insept-format prompts). Not yet pushed
-to GitHub/HF.
+template, use raw completion with manual insept-format prompts). The FP16
+checkpoint and GGUF are published on HF (`Jjanklsmom/insept`:
+`insept_v5_last_fp16.pt`, `insept_v5_f16.gguf`); this run record is on GitHub.
 An earlier V5 run that mixed V2 translation pairs into the chat data (step 851,
 val_loss 2.493) is **superseded** — kept locally as
 `insept_v5_mixedv2_superseded_fp16.pt` for provenance only.
